@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style data-omelette-print-defaults>
+@media print {
+  @page { margin: 0; }
+  body { padding: 0.5in; box-sizing: border-box; }
+  h1, h2, h3, h4, h5, h6 { break-after: avoid; }
+  figure, table, pre, blockquote, img, svg, tr, [class~="card" i] { break-inside: avoid; }
+  img, svg { max-width: 100%; }
+  p { orphans: 3; widows: 3; }
+}
+</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:#f8fafc;color:#0f172a;-webkit-font-smoothing:antialiased;}
+  ::-webkit-scrollbar{width:10px;height:10px;}
+  ::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:8px;border:2px solid transparent;background-clip:content-box;}
+  ::-webkit-scrollbar-thumb:hover{background:#94a3b8;background-clip:content-box;}
+  input::placeholder{color:#94a3b8;}
+  select:focus,input:focus{outline:none;}
+  @keyframes revealIn{from{opacity:0;transform:translateY(-8px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</helmet>
+
+<div style="display:flex;min-height:100vh;width:100%;">
+
+  <!-- SIDEBAR -->
+  <aside style="width:240px;flex:none;background:#0f172a;color:#cbd5e1;display:flex;flex-direction:column;padding:0;position:sticky;top:0;height:100vh;">
+    <div style="display:flex;align-items:center;gap:10px;padding:22px 20px 20px;">
+      <div style="width:30px;height:30px;border-radius:8px;background:#f8fafc;color:#0f172a;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;">E</div>
+      <div style="font-weight:700;font-size:15px;color:#fff;letter-spacing:-0.01em;">EstiMate</div>
+    </div>
+    <div style="padding:4px 12px;display:flex;flex-direction:column;gap:2px;">
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:8px;color:#94a3b8;font-size:14px;font-weight:500;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Dashboard</div>
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:8px;color:#94a3b8;font-size:14px;font-weight:500;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-7L9 4H5a2 2 0 0 0-2 2z"/></svg>Projects</div>
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:8px;background:#1e293b;color:#fff;font-size:14px;font-weight:600;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Library</div>
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:8px;color:#94a3b8;font-size:14px;font-weight:500;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Reports</div>
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:8px;color:#94a3b8;font-size:14px;font-weight:500;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</div>
+    </div>
+    <div style="margin-top:auto;padding:16px;border-top:1px solid #1e293b;display:flex;align-items:center;gap:10px;">
+      <div style="width:32px;height:32px;border-radius:50%;background:#334155;color:#e2e8f0;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;">AK</div>
+      <div style="line-height:1.3;"><div style="font-size:13px;font-weight:600;color:#e2e8f0;">Amara Khan</div><div style="font-size:11px;color:#64748b;">Estimation Lead</div></div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main style="flex:1;min-width:0;display:flex;flex-direction:column;">
+    <header style="background:#fff;border-bottom:1px solid #e2e8f0;padding:0 32px;">
+      <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:#94a3b8;padding:16px 0 10px;">
+        <span>Library</span>
+        <span style="color:#cbd5e1;">/</span>
+        <span style="color:#475569;font-weight:500;">{{ activeLabel }}</span>
+      </div>
+      <div style="display:flex;gap:2px;">
+        <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
+          <button onClick="{{ t._onClick }}" style="{{ t._style }}">{{ t.label }}</button>
+        </sc-for>
+      </div>
+    </header>
+
+    <div style="flex:1;padding:28px 32px 60px;">
+
+      <!-- PEOPLE -->
+      <sc-if value="{{ isPeople }}" hint-placeholder-val="{{ true }}">
+        <div>
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:20px;">
+            <div>
+              <h1 style="margin:0;font-size:24px;font-weight:700;letter-spacing:-0.02em;color:#0f172a;">People Library</h1>
+              <p style="margin:5px 0 0;font-size:14px;color:#64748b;">Unified directory of management, engineers and labour.</p>
+            </div>
+            <button onClick="{{ openPeople }}" style="display:flex;align-items:center;gap:7px;background:#0f172a;color:#fff;border:none;border-radius:8px;padding:0 16px;height:40px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;white-space:nowrap;" style-hover="background:#1e293b;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>Add People</button>
+          </div>
+
+          <div style="display:flex;gap:12px;margin-bottom:16px;">
+            <div style="position:relative;flex:1;max-width:340px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" style="position:absolute;left:12px;top:50%;transform:translateY(-50%);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input value="{{ peopleSearch }}" onChange="{{ onPeopleSearch }}" placeholder="Search by name, ID or role" style="width:100%;height:40px;padding:0 12px 0 36px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);"/>
+            </div>
+            <select value="{{ deptFilter }}" onChange="{{ onDeptFilter }}" style="height:40px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;min-width:200px;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);">
+              <option value="">All Departments</option>
+              <sc-for list="{{ departments }}" as="d" hint-placeholder-count="5"><option value="{{ d }}">{{ d }}</option></sc-for>
+            </select>
+          </div>
+
+          <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#f8fafc;border-bottom:1px solid #e2e8f0;">
+                  <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;width:56px;">Sn.</th>
+                  <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Person ID</th>
+                  <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Name</th>
+                  <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Department</th>
+                  <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Role</th>
+                  <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Level</th>
+                  <th style="text-align:right;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Monthly Salary</th>
+                  <th style="text-align:right;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;width:96px;">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <sc-for list="{{ filteredPeople }}" as="p" hint-placeholder-count="6">
+                  <tr style="border-bottom:1px solid #f1f5f9;" style-hover="background:#f8fafc;">
+                    <td style="padding:13px 16px;color:#94a3b8;">{{ p._sn }}</td>
+                    <td style="padding:13px 16px;font-family:ui-monospace,monospace;font-size:13px;color:#475569;">{{ p.id }}</td>
+                    <td style="padding:13px 16px;font-weight:600;color:#0f172a;">{{ p.name }}</td>
+                    <td style="padding:13px 16px;"><span style="{{ p._deptStyle }}">{{ p.dept }}</span></td>
+                    <td style="padding:13px 16px;color:#334155;">{{ p.role }}</td>
+                    <td style="padding:13px 16px;"><span style="{{ p._levelStyle }}">{{ p.level }}</span></td>
+                    <td style="padding:13px 16px;text-align:right;font-weight:600;color:#0f172a;font-variant-numeric:tabular-nums;">{{ p._salary }}</td>
+                    <td style="padding:13px 16px;">
+                      <div style="display:flex;gap:6px;justify-content:flex-end;">
+                        <button onClick="{{ p._onEdit }}" title="Edit" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:7px;color:#475569;cursor:pointer;" style-hover="background:#f1f5f9;border-color:#cbd5e1;">
+                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg></button>
+                        <button onClick="{{ p._onDelete }}" title="Delete" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:7px;color:#ef4444;cursor:pointer;" style-hover="background:#fef2f2;border-color:#fecaca;">
+                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                      </div>
+                    </td>
+                  </tr>
+                </sc-for>
+              </tbody>
+            </table>
+            <sc-if value="{{ peopleEmpty }}" hint-placeholder-val="{{ false }}">
+              <div style="padding:48px;text-align:center;color:#94a3b8;font-size:14px;">No people match your filters.</div>
+            </sc-if>
+          </div>
+        </div>
+      </sc-if>
+
+      <!-- MATERIAL -->
+      <sc-if value="{{ isMaterial }}" hint-placeholder-val="{{ false }}">
+        <div>
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:20px;">
+            <div>
+              <h1 style="margin:0;font-size:24px;font-weight:700;letter-spacing:-0.02em;color:#0f172a;">Material List</h1>
+              <p style="margin:5px 0 0;font-size:14px;color:#64748b;">Material specifications by discipline and equipment system.</p>
+            </div>
+            <button onClick="{{ openMaterial }}" style="display:flex;align-items:center;gap:7px;background:#0f172a;color:#fff;border:none;border-radius:8px;padding:0 16px;height:40px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;white-space:nowrap;" style-hover="background:#1e293b;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>Add Material</button>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <sc-for list="{{ materialTree }}" as="D" hint-placeholder-count="3">
+              <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;">
+                <button onClick="{{ D._toggle }}" style="width:100%;display:flex;align-items:center;gap:12px;padding:14px 16px;border:none;background:#f8fafc;cursor:pointer;text-align:left;font-family:inherit;border-bottom:1px solid #e2e8f0;" style-hover="background:#f1f5f9;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.5" style="{{ D._caret }}"><path d="m9 6 6 6-6 6"/></svg>
+                  <span style="{{ D._discStyle }}">{{ D.discipline }}</span>
+                  <span style="font-size:13px;color:#94a3b8;">{{ D._eqCount }} · {{ D._count }}</span>
+                </button>
+                <sc-if value="{{ D._open }}" hint-placeholder-val="{{ true }}">
+                  <div>
+                    <sc-for list="{{ D.cats }}" as="C" hint-placeholder-count="2">
+                      <div style="border-bottom:1px solid #f1f5f9;">
+                        <button onClick="{{ C._toggle }}" style="width:100%;display:flex;align-items:center;gap:10px;padding:11px 16px 11px 24px;border:none;background:#fdfdfe;cursor:pointer;text-align:left;font-family:inherit;" style-hover="background:#f8fafc;">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2.5" style="{{ C._caret }}"><path d="m9 6 6 6-6 6"/></svg>
+                          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2"><path d="M7.5 3h9l4.5 7.5L12 21 3 10.5z"/></svg>
+                          <span style="font-size:13.5px;font-weight:600;color:#334155;">{{ C.category }}</span>
+                          <span style="font-size:12px;color:#94a3b8;">{{ C._count }}</span>
+                        </button>
+                        <sc-if value="{{ C._open }}" hint-placeholder-val="{{ true }}">
+                          <div>
+                            <sc-for list="{{ C.groups }}" as="E" hint-placeholder-count="2">
+                              <div style="border-top:1px solid #f5f7f9;">
+                                <button onClick="{{ E._toggle }}" style="width:100%;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 44px;border:none;background:#fff;cursor:pointer;text-align:left;font-family:inherit;" style-hover="background:#f8fafc;">
+                                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2.5" style="{{ E._caret }}"><path d="m9 6 6 6-6 6"/></svg>
+                                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                                  <span style="font-size:13px;font-weight:600;color:#0f172a;">{{ E.equipment }}</span>
+                                  <span style="font-size:12px;color:#94a3b8;">{{ E._count }}</span>
+                                </button>
+                                <sc-if value="{{ E._open }}" hint-placeholder-val="{{ true }}">
+                                  <table style="width:100%;border-collapse:collapse;font-size:14px;">
+                                    <thead><tr style="background:#fbfcfd;border-top:1px solid #f1f5f9;border-bottom:1px solid #f1f5f9;">
+                                      <th style="text-align:left;padding:8px 16px 8px 76px;font-size:11px;font-weight:600;color:#94a3b8;text-transform:uppercase;letter-spacing:0.04em;">Component (Material)</th>
+                                      <th style="text-align:left;padding:8px 16px;font-size:11px;font-weight:600;color:#94a3b8;text-transform:uppercase;letter-spacing:0.04em;">Size</th>
+                                      <th style="text-align:left;padding:8px 16px;font-size:11px;font-weight:600;color:#94a3b8;text-transform:uppercase;letter-spacing:0.04em;">Brand / Model</th>
+                                      <th style="text-align:right;padding:8px 16px;font-size:11px;font-weight:600;color:#94a3b8;text-transform:uppercase;letter-spacing:0.04em;width:96px;">Actions</th>
+                                    </tr></thead>
+                                    <tbody>
+                                      <sc-for list="{{ E.rows }}" as="m" hint-placeholder-count="2">
+                                        <tr style="border-bottom:1px solid #f7f9fb;" style-hover="background:#f8fafc;">
+                                          <td style="padding:12px 16px 12px 76px;font-weight:600;color:#0f172a;">{{ m.component }}</td>
+                                          <td style="padding:12px 16px;color:#475569;font-variant-numeric:tabular-nums;">{{ m.size }}</td>
+                                          <td style="padding:12px 16px;color:#475569;">{{ m._bm }}</td>
+                                          <td style="padding:12px 16px;"><div style="display:flex;gap:6px;justify-content:flex-end;">
+                                            <button onClick="{{ m._onEdit }}" title="Edit" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:7px;color:#475569;cursor:pointer;" style-hover="background:#f1f5f9;border-color:#cbd5e1;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg></button>
+                                            <button onClick="{{ m._onDelete }}" title="Delete" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:7px;color:#ef4444;cursor:pointer;" style-hover="background:#fef2f2;border-color:#fecaca;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                                          </div></td>
+                                        </tr>
+                                      </sc-for>
+                                    </tbody>
+                                  </table>
+                                </sc-if>
+                              </div>
+                            </sc-for>
+                          </div>
+                        </sc-if>
+                      </div>
+                    </sc-for>
+                  </div>
+                </sc-if>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </sc-if>
+
+      <!-- PRODUCTIVITY -->
+      <sc-if value="{{ isProductivity }}" hint-placeholder-val="{{ false }}">
+        <div>
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:20px;">
+            <div>
+              <h1 style="margin:0;font-size:24px;font-weight:700;letter-spacing:-0.02em;color:#0f172a;">Productivity List</h1>
+              <p style="margin:5px 0 0;font-size:14px;color:#64748b;">Activity productivity rates linked to labour.</p>
+            </div>
+            <button onClick="{{ openProductivity }}" style="display:flex;align-items:center;gap:7px;background:#0f172a;color:#fff;border:none;border-radius:8px;padding:0 16px;height:40px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;white-space:nowrap;" style-hover="background:#1e293b;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>Add Productivity</button>
+          </div>
+          <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead><tr style="background:#f8fafc;border-bottom:1px solid #e2e8f0;">
+                <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;width:56px;">Sn.</th>
+                <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Activity Code</th>
+                <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Activity Name</th>
+                <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">UOM</th>
+                <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Labour</th>
+                <th style="text-align:right;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;width:96px;">Actions</th>
+              </tr></thead>
+              <tbody>
+                <sc-for list="{{ productivitiesView }}" as="p" hint-placeholder-count="4">
+                  <tr style="border-bottom:1px solid #f1f5f9;" style-hover="background:#f8fafc;">
+                    <td style="padding:13px 16px;color:#94a3b8;">{{ p._sn }}</td>
+                    <td style="padding:13px 16px;font-family:ui-monospace,monospace;font-size:13px;color:#475569;">{{ p.code }}</td>
+                    <td style="padding:13px 16px;font-weight:600;color:#0f172a;">{{ p.name }}</td>
+                    <td style="padding:13px 16px;color:#475569;">{{ p.uom }}</td>
+                    <td style="padding:13px 16px;"><span style="{{ p._labourStyle }}">{{ p.labour }}</span></td>
+                    <td style="padding:13px 16px;"><div style="display:flex;gap:6px;justify-content:flex-end;">
+                      <button onClick="{{ p._onEdit }}" title="Edit" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:7px;color:#475569;cursor:pointer;" style-hover="background:#f1f5f9;border-color:#cbd5e1;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg></button>
+                      <button onClick="{{ p._onDelete }}" title="Delete" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:7px;color:#ef4444;cursor:pointer;" style-hover="background:#fef2f2;border-color:#fecaca;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                    </div></td>
+                  </tr>
+                </sc-for>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </sc-if>
+
+      <!-- MAPPING -->
+      <sc-if value="{{ isMapping }}" hint-placeholder-val="{{ false }}">
+        <div>
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:20px;">
+            <div>
+              <h1 style="margin:0;font-size:24px;font-weight:700;letter-spacing:-0.02em;color:#0f172a;">Productivity Mapping</h1>
+              <p style="margin:5px 0 0;font-size:14px;color:#64748b;">Link materials to their productivity activities.</p>
+            </div>
+            <button onClick="{{ openMapping }}" style="display:flex;align-items:center;gap:7px;background:#0f172a;color:#fff;border:none;border-radius:8px;padding:0 16px;height:40px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;white-space:nowrap;" style-hover="background:#1e293b;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>Add Mapping</button>
+          </div>
+          <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead><tr style="background:#f8fafc;border-bottom:1px solid #e2e8f0;">
+                <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;width:56px;">Sn.</th>
+                <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Material</th>
+                <th style="text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;">Linked Productivity</th>
+                <th style="text-align:right;padding:12px 16px;font-size:12px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:0.04em;width:96px;">Actions</th>
+              </tr></thead>
+              <tbody>
+                <sc-for list="{{ mappingsView }}" as="mp" hint-placeholder-count="4">
+                  <tr style="border-bottom:1px solid #f1f5f9;" style-hover="background:#f8fafc;">
+                    <td style="padding:13px 16px;color:#94a3b8;vertical-align:top;">{{ mp._sn }}</td>
+                    <td style="padding:13px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">{{ mp.material }}</div>
+                      <div style="font-size:12px;color:#94a3b8;margin-top:3px;">{{ mp._sub }}</div>
+                    </td>
+                    <td style="padding:13px 16px;">
+                      <div style="display:inline-flex;align-items:center;gap:8px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:6px 10px;">
+                        <span style="font-family:ui-monospace,monospace;font-size:12px;color:#6d28d9;font-weight:600;">{{ mp.prodCode }}</span>
+                        <span style="color:#334155;font-size:13px;">{{ mp.prodName }}</span>
+                      </div>
+                    </td>
+                    <td style="padding:13px 16px;vertical-align:top;"><div style="display:flex;gap:6px;justify-content:flex-end;">
+                      <button onClick="{{ mp._onEdit }}" title="Edit" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:7px;color:#475569;cursor:pointer;" style-hover="background:#f1f5f9;border-color:#cbd5e1;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg></button>
+                      <button onClick="{{ mp._onDelete }}" title="Delete" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:7px;color:#ef4444;cursor:pointer;" style-hover="background:#fef2f2;border-color:#fecaca;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                    </div></td>
+                  </tr>
+                </sc-for>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </sc-if>
+
+    </div>
+  </main>
+
+  <!-- SLIDE-OVER PANEL -->
+  <sc-if value="{{ panelOpen }}" hint-placeholder-val="{{ false }}">
+    <div>
+      <div onClick="{{ closePanel }}" style="{{ backdropStyle }}"></div>
+      <div style="{{ panelStyle }}">
+        <div style="padding:22px 24px;border-bottom:1px solid #e2e8f0;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex:none;">
+          <div>
+            <h2 style="margin:0;font-size:18px;font-weight:700;color:#0f172a;letter-spacing:-0.01em;">{{ panelTitle }}</h2>
+            <p style="margin:3px 0 0;font-size:13px;color:#64748b;">{{ panelSub }}</p>
+          </div>
+          <button onClick="{{ closePanel }}" style="width:32px;height:32px;flex:none;display:flex;align-items:center;justify-content:center;border:none;background:#f1f5f9;border-radius:8px;color:#475569;cursor:pointer;" style-hover="background:#e2e8f0;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+        </div>
+
+        <div style="flex:1;overflow-y:auto;padding:24px;">
+
+          <!-- PEOPLE FORM -->
+          <sc-if value="{{ isPeople }}" hint-placeholder-val="{{ true }}">
+            <div>
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Full Name <span style="color:#ef4444;">*</span></label>
+                <input value="{{ f.name }}" onChange="{{ h.name }}" placeholder="e.g. Sarah Chen" style="width:100%;height:40px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);"/>
+              </div>
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Department <span style="color:#ef4444;">*</span></label>
+                <select value="{{ f.dept }}" onChange="{{ h.dept }}" style="width:100%;height:40px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);">
+                  <option value="" disabled>Select department</option>
+                  <sc-for list="{{ departments }}" as="d" hint-placeholder-count="5"><option value="{{ d }}">{{ d }}</option></sc-for>
+                </select>
+              </div>
+
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Role <span style="color:#ef4444;">*</span></label>
+                <div style="display:flex;gap:8px;">
+                  <select value="{{ f.role }}" onChange="{{ h.role }}" style="flex:1;height:40px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);">
+                    <option value="" disabled>Select role</option>
+                    <sc-for list="{{ roleOptions }}" as="r" hint-placeholder-count="2"><option value="{{ r }}">{{ r }}</option></sc-for>
+                  </select>
+                  <button onClick="{{ start.role }}" title="Add role" style="width:40px;height:40px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:8px;color:#0f172a;cursor:pointer;" style-hover="background:#f1f5f9;border-color:#cbd5e1;"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+                </div>
+                <sc-if value="{{ adding.role }}" hint-placeholder-val="{{ false }}">
+                  <div style="display:flex;gap:6px;margin-top:8px;">
+                    <input value="{{ newText.role }}" onChange="{{ onNew.role }}" placeholder="New role name" style="flex:1;height:38px;padding:0 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;background:#f8fafc;font-family:inherit;" style-focus="border-color:#0f172a;background:#fff;"/>
+                    <button onClick="{{ confirm.role }}" title="Confirm" style="width:38px;height:38px;flex:none;display:flex;align-items:center;justify-content:center;border:none;background:#16a34a;border-radius:8px;color:#fff;cursor:pointer;" style-hover="background:#15803d;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></button>
+                    <button onClick="{{ cancel.role }}" title="Cancel" style="width:38px;height:38px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:8px;color:#64748b;cursor:pointer;" style-hover="background:#f1f5f9;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+                  </div>
+                </sc-if>
+              </div>
+
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Level <span style="color:#ef4444;">*</span></label>
+                <div style="display:flex;gap:8px;">
+                  <select value="{{ f.level }}" onChange="{{ h.level }}" style="flex:1;height:40px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);">
+                    <option value="" disabled>Select level</option>
+                    <sc-for list="{{ levelOptions }}" as="lv" hint-placeholder-count="3"><option value="{{ lv }}">{{ lv }}</option></sc-for>
+                  </select>
+                  <button onClick="{{ start.level }}" title="Add level" style="width:40px;height:40px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:8px;color:#0f172a;cursor:pointer;" style-hover="background:#f1f5f9;border-color:#cbd5e1;"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+                </div>
+                <sc-if value="{{ adding.level }}" hint-placeholder-val="{{ false }}">
+                  <div style="display:flex;gap:6px;margin-top:8px;">
+                    <input value="{{ newText.level }}" onChange="{{ onNew.level }}" placeholder="New level name" style="flex:1;height:38px;padding:0 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;background:#f8fafc;font-family:inherit;" style-focus="border-color:#0f172a;background:#fff;"/>
+                    <button onClick="{{ confirm.level }}" title="Confirm" style="width:38px;height:38px;flex:none;display:flex;align-items:center;justify-content:center;border:none;background:#16a34a;border-radius:8px;color:#fff;cursor:pointer;" style-hover="background:#15803d;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></button>
+                    <button onClick="{{ cancel.level }}" title="Cancel" style="width:38px;height:38px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:8px;color:#64748b;cursor:pointer;" style-hover="background:#f1f5f9;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+                  </div>
+                </sc-if>
+              </div>
+
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Monthly Salary <span style="color:#ef4444;">*</span></label>
+                <div style="position:relative;">
+                  <span style="position:absolute;left:12px;top:50%;transform:translateY(-50%);color:#64748b;font-size:14px;font-weight:600;">$</span>
+                  <input value="{{ f.salary }}" onChange="{{ h.salary }}" type="number" placeholder="0.00" style="width:100%;height:40px;padding:0 12px 0 28px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);"/>
+                </div>
+              </div>
+
+              <!-- Engineering conditional -->
+              <sc-if value="{{ showEng }}" hint-placeholder-val="{{ false }}">
+                <div style="border:1px solid #ddd6fe;background:#faf5ff;border-radius:10px;padding:16px;margin-bottom:18px;animation:revealIn .32s ease both;">
+                  <div style="font-size:13px;font-weight:700;color:#6d28d9;margin-bottom:14px;display:flex;align-items:center;gap:7px;">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Layout &amp; Document Hours</div>
+                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+                    <div><label style="display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:5px;">Hours / Normal Layout</label><input value="{{ f.hNormal }}" onChange="{{ h.hNormal }}" type="number" placeholder="0" style="width:100%;height:38px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;" style-focus="border-color:#6d28d9;box-shadow:0 0 0 3px rgba(109,40,217,0.08);"/></div>
+                    <div><label style="display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:5px;">Hours / Critical Layout</label><input value="{{ f.hCritical }}" onChange="{{ h.hCritical }}" type="number" placeholder="0" style="width:100%;height:38px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;" style-focus="border-color:#6d28d9;box-shadow:0 0 0 3px rgba(109,40,217,0.08);"/></div>
+                    <div><label style="display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:5px;">Hours / Very Critical Layout</label><input value="{{ f.hVeryCritical }}" onChange="{{ h.hVeryCritical }}" type="number" placeholder="0" style="width:100%;height:38px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;" style-focus="border-color:#6d28d9;box-shadow:0 0 0 3px rgba(109,40,217,0.08);"/></div>
+                    <div><label style="display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:5px;">Hours / Document</label><input value="{{ f.hDocument }}" onChange="{{ h.hDocument }}" type="number" placeholder="0" style="width:100%;height:38px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;" style-focus="border-color:#6d28d9;box-shadow:0 0 0 3px rgba(109,40,217,0.08);"/></div>
+                  </div>
+                </div>
+              </sc-if>
+
+              <!-- Project Department conditional -->
+              <sc-if value="{{ showProj }}" hint-placeholder-val="{{ false }}">
+                <div style="border:1px solid #bfdbfe;background:#eff6ff;border-radius:10px;padding:16px;margin-bottom:18px;animation:revealIn .32s ease both;">
+                  <div style="font-size:13px;font-weight:700;color:#1d4ed8;margin-bottom:14px;display:flex;align-items:center;gap:7px;">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Project Department Details</div>
+                  <div style="margin-bottom:14px;"><label style="display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:5px;">Trade <span style="color:#ef4444;">*</span></label><input value="{{ f.trade }}" onChange="{{ h.trade }}" placeholder="e.g. Mechanical Fitting" style="width:100%;height:38px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;" style-focus="border-color:#1d4ed8;box-shadow:0 0 0 3px rgba(29,78,216,0.08);"/></div>
+                  <div><label style="display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:5px;">Discipline <span style="color:#ef4444;">*</span></label>
+                    <select value="{{ f.discipline }}" onChange="{{ h.discipline }}" style="width:100%;height:38px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;" style-focus="border-color:#1d4ed8;box-shadow:0 0 0 3px rgba(29,78,216,0.08);">
+                      <option value="" disabled>Select discipline</option>
+                      <sc-for list="{{ disciplines }}" as="dc" hint-placeholder-count="3"><option value="{{ dc }}">{{ dc }}</option></sc-for>
+                    </select>
+                  </div>
+                </div>
+              </sc-if>
+            </div>
+          </sc-if>
+
+          <!-- MATERIAL FORM -->
+          <sc-if value="{{ isMaterial }}" hint-placeholder-val="{{ false }}">
+            <div>
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Discipline <span style="color:#ef4444;">*</span></label>
+                <select value="{{ f.discipline }}" onChange="{{ h.discipline }}" style="width:100%;height:40px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);">
+                  <option value="" disabled>Select discipline</option>
+                  <sc-for list="{{ disciplines }}" as="dc" hint-placeholder-count="3"><option value="{{ dc }}">{{ dc }}</option></sc-for>
+                </select>
+              </div>
+
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Category <span style="color:#ef4444;">*</span></label>
+                <div style="display:flex;gap:8px;">
+                  <select value="{{ f.category }}" onChange="{{ h.category }}" style="flex:1;height:40px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);">
+                    <option value="" disabled>Select category</option>
+                    <sc-for list="{{ categoryOptions }}" as="c" hint-placeholder-count="3"><option value="{{ c }}">{{ c }}</option></sc-for>
+                  </select>
+                  <button onClick="{{ start.category }}" title="Add category" style="width:40px;height:40px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:8px;color:#0f172a;cursor:pointer;" style-hover="background:#f1f5f9;border-color:#cbd5e1;"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+                </div>
+                <sc-if value="{{ adding.category }}" hint-placeholder-val="{{ false }}">
+                  <div style="display:flex;gap:6px;margin-top:8px;">
+                    <input value="{{ newText.category }}" onChange="{{ onNew.category }}" placeholder="New category name" style="flex:1;height:38px;padding:0 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;background:#f8fafc;font-family:inherit;" style-focus="border-color:#0f172a;background:#fff;"/>
+                    <button onClick="{{ confirm.category }}" title="Confirm" style="width:38px;height:38px;flex:none;display:flex;align-items:center;justify-content:center;border:none;background:#16a34a;border-radius:8px;color:#fff;cursor:pointer;" style-hover="background:#15803d;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></button>
+                    <button onClick="{{ cancel.category }}" title="Cancel" style="width:38px;height:38px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:8px;color:#64748b;cursor:pointer;" style-hover="background:#f1f5f9;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+                  </div>
+                </sc-if>
+              </div>
+
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Equipment System <span style="color:#ef4444;">*</span></label>
+                <div style="display:flex;gap:8px;">
+                  <select value="{{ f.equipment }}" onChange="{{ h.equipment }}" style="flex:1;height:40px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);">
+                    <option value="" disabled>Select equipment system</option>
+                    <sc-for list="{{ equipmentOptions }}" as="e" hint-placeholder-count="3"><option value="{{ e }}">{{ e }}</option></sc-for>
+                  </select>
+                  <button onClick="{{ start.equipment }}" title="Add equipment system" style="width:40px;height:40px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:8px;color:#0f172a;cursor:pointer;" style-hover="background:#f1f5f9;border-color:#cbd5e1;"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+                </div>
+                <sc-if value="{{ adding.equipment }}" hint-placeholder-val="{{ false }}">
+                  <div style="display:flex;gap:6px;margin-top:8px;">
+                    <input value="{{ newText.equipment }}" onChange="{{ onNew.equipment }}" placeholder="New equipment system" style="flex:1;height:38px;padding:0 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;background:#f8fafc;font-family:inherit;" style-focus="border-color:#0f172a;background:#fff;"/>
+                    <button onClick="{{ confirm.equipment }}" title="Confirm" style="width:38px;height:38px;flex:none;display:flex;align-items:center;justify-content:center;border:none;background:#16a34a;border-radius:8px;color:#fff;cursor:pointer;" style-hover="background:#15803d;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></button>
+                    <button onClick="{{ cancel.equipment }}" title="Cancel" style="width:38px;height:38px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:8px;color:#64748b;cursor:pointer;" style-hover="background:#f1f5f9;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+                  </div>
+                </sc-if>
+              </div>
+
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Component Type (Material) <span style="color:#ef4444;">*</span></label>
+                <input value="{{ f.component }}" onChange="{{ h.component }}" placeholder="e.g. Supply Air Duct" style="width:100%;height:40px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);"/>
+              </div>
+
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Size <span style="color:#ef4444;">*</span></label>
+                <input value="{{ f.size }}" onChange="{{ h.size }}" placeholder="e.g. 600x400mm" style="width:100%;height:40px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);"/>
+              </div>
+
+              <div style="margin-bottom:4px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:8px;">Attributes</label>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+                  <div><label style="display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:5px;">Brand</label><input value="{{ f.brand }}" onChange="{{ h.brand }}" placeholder="e.g. Trox" style="width:100%;height:38px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);"/></div>
+                  <div><label style="display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:5px;">Model</label><input value="{{ f.model }}" onChange="{{ h.model }}" placeholder="e.g. TVR-200" style="width:100%;height:38px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);"/></div>
+                </div>
+              </div>
+            </div>
+          </sc-if>
+
+          <!-- PRODUCTIVITY FORM -->
+          <sc-if value="{{ isProductivity }}" hint-placeholder-val="{{ false }}">
+            <div>
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Activity Code</label>
+                <div style="position:relative;">
+                  <input value="{{ f.code }}" readonly="readonly" style="width:100%;height:40px;padding:0 40px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#f1f5f9;font-family:ui-monospace,monospace;color:#475569;cursor:not-allowed;"/>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" style="position:absolute;right:13px;top:50%;transform:translateY(-50%);"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </div>
+                <div style="display:flex;align-items:center;gap:6px;margin-top:6px;">
+                  <span style="display:inline-flex;align-items:center;gap:4px;background:#eef2ff;color:#4f46e5;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m13 2-3 7h6l-3 7"/></svg>Auto-generated</span>
+                  <span style="font-size:12px;color:#94a3b8;">Assigned automatically on save.</span>
+                </div>
+              </div>
+
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Activity Name <span style="color:#ef4444;">*</span></label>
+                <input value="{{ f.name }}" onChange="{{ h.name }}" placeholder="e.g. Duct Installation" style="width:100%;height:40px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);"/>
+              </div>
+
+              <div style="margin-bottom:18px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">UOM (Unit of Measure) <span style="color:#ef4444;">*</span></label>
+                <select value="{{ f.uom }}" onChange="{{ h.uom }}" style="width:100%;height:40px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);">
+                  <option value="" disabled>Select unit</option>
+                  <sc-for list="{{ uomOptions }}" as="u" hint-placeholder-count="5"><option value="{{ u }}">{{ u }}</option></sc-for>
+                </select>
+              </div>
+
+              <div style="margin-bottom:4px;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Labour <span style="color:#ef4444;">*</span></label>
+                <select value="" onChange="{{ onAddLabour }}" style="width:100%;height:40px;padding:0 34px 0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);">
+                  <option value="">+ Add a labour role from People Library</option>
+                  <sc-for list="{{ labourOptions }}" as="l" hint-placeholder-count="5"><option value="{{ l }}">{{ l }}</option></sc-for>
+                </select>
+
+                <sc-if value="{{ hasLabour }}" hint-placeholder-val="{{ false }}">
+                  <div style="margin-top:12px;display:flex;flex-direction:column;gap:10px;">
+                    <sc-for list="{{ labourLinesView }}" as="L" hint-placeholder-count="1">
+                      <div style="border:1px solid #e2e8f0;background:#f8fafc;border-radius:10px;padding:16px;animation:revealIn .32s ease both;">
+                        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+                          <div style="display:flex;align-items:center;gap:10px;">
+                            <div style="width:36px;height:36px;border-radius:8px;background:#0f172a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;">{{ L._initial }}</div>
+                            <div><div style="font-size:14px;font-weight:700;color:#0f172a;">{{ L.role }}</div><div style="font-size:12px;color:#94a3b8;">Linked labour detail</div></div>
+                          </div>
+                          <div style="display:flex;align-items:center;gap:10px;">
+                            <span style="{{ L._levelStyle }}">{{ L._level }}</span>
+                            <button onClick="{{ L._onRemove }}" title="Remove" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;border-radius:7px;color:#ef4444;cursor:pointer;" style-hover="background:#fef2f2;border-color:#fecaca;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+                          </div>
+                        </div>
+                        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;">
+                          <div style="background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:10px 12px;"><div style="font-size:11px;color:#94a3b8;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;">Monthly Salary</div><div style="font-size:15px;font-weight:700;color:#0f172a;margin-top:2px;">{{ L._salary }}</div></div>
+                          <div style="background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:10px 12px;"><div style="font-size:11px;color:#94a3b8;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;">Hourly Rate</div><div style="font-size:15px;font-weight:700;color:#0f172a;margin-top:2px;">{{ L._hourly }}</div></div>
+                        </div>
+                        <div style="border-top:1px dashed #e2e8f0;padding-top:12px;display:flex;align-items:flex-end;gap:12px;">
+                          <div style="flex:1;">
+                            <label style="display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:5px;">{{ L._hrLabel }}</label>
+                            <input value="{{ L.hrPerUnit }}" onChange="{{ L._onHr }}" type="number" step="any" placeholder="e.g. 0.5" style="width:100%;height:38px;padding:0 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;" style-focus="border-color:#0f172a;box-shadow:0 0 0 3px rgba(15,23,42,0.06);"/>
+                          </div>
+                          <div style="flex:none;height:38px;display:flex;align-items:center;padding:0 12px;background:#eef2ff;border:1px solid #e0e7ff;border-radius:8px;color:#4338ca;font-size:13px;font-weight:600;white-space:nowrap;">= {{ L._rate }}</div>
+                        </div>
+                      </div>
+                    </sc-for>
+                  </div>
+
+                  <div style="margin-top:12px;background:#0f172a;border-radius:10px;padding:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;animation:revealIn .32s ease both;">
+                    <div>
+                      <div style="font-size:11px;color:#94a3b8;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;">Output Quantity</div>
+                      <div style="font-size:12px;color:#64748b;margin-top:4px;font-family:ui-monospace,monospace;">{{ outputFormula }}</div>
+                    </div>
+                    <div style="text-align:right;">
+                      <div style="font-size:24px;font-weight:800;color:#fff;letter-spacing:-0.02em;line-height:1;">{{ outputQty }}</div>
+                      <div style="font-size:12px;color:#94a3b8;margin-top:4px;">{{ outputUnit }}</div>
+                    </div>
+                  </div>
+                </sc-if>
+              </div>
+            </div>
+          </sc-if>
+
+          <!-- MAPPING FORM -->
+          <sc-if value="{{ isMapping }}" hint-placeholder-val="{{ false }}">
+            <div>
+              <div style="margin-bottom:18px;position:relative;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Material <span style="color:#ef4444;">*</span></label>
+                <button onClick="{{ toggleMaterialDD }}" style="width:100%;min-height:40px;padding:8px 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;" style-hover="border-color:#cbd5e1;">
+                  <span style="{{ ddMaterialLabelStyle }}">{{ ddMaterialLabel }}</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <sc-if value="{{ ddMaterialOpen }}" hint-placeholder-val="{{ false }}">
+                  <div style="position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;border:1px solid #e2e8f0;border-radius:10px;box-shadow:0 12px 30px rgba(15,23,42,0.12);z-index:10;overflow:hidden;">
+                    <div style="padding:8px;border-bottom:1px solid #f1f5f9;">
+                      <input value="{{ ddSearch }}" onChange="{{ onDDSearch }}" placeholder="Search materials..." autofocus="autofocus" style="width:100%;height:36px;padding:0 12px;border:1px solid #e2e8f0;border-radius:7px;font-size:14px;background:#f8fafc;font-family:inherit;" style-focus="border-color:#0f172a;background:#fff;"/>
+                    </div>
+                    <div style="max-height:240px;overflow-y:auto;">
+                      <sc-for list="{{ materialOpts }}" as="o" hint-placeholder-count="4">
+                        <button onClick="{{ o._onPick }}" style="width:100%;text-align:left;padding:10px 14px;border:none;background:none;cursor:pointer;border-bottom:1px solid #f1f5f9;display:block;" style-hover="background:#f8fafc;">
+                          <div style="font-size:14px;font-weight:600;color:#0f172a;">{{ o.component }}</div>
+                          <div style="font-size:12px;color:#94a3b8;margin-top:2px;">{{ o._sub }}</div>
+                        </button>
+                      </sc-for>
+                    </div>
+                  </div>
+                </sc-if>
+              </div>
+
+              <div style="margin-bottom:18px;position:relative;">
+                <label style="display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px;">Productivity Linking <span style="color:#ef4444;">*</span></label>
+                <button onClick="{{ toggleProdDD }}" style="width:100%;min-height:40px;padding:8px 12px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;background:#fff;font-family:inherit;color:#0f172a;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;" style-hover="border-color:#cbd5e1;">
+                  <span style="{{ ddProdLabelStyle }}">{{ ddProdLabel }}</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <sc-if value="{{ ddProdOpen }}" hint-placeholder-val="{{ false }}">
+                  <div style="position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;border:1px solid #e2e8f0;border-radius:10px;box-shadow:0 12px 30px rgba(15,23,42,0.12);z-index:10;overflow:hidden;">
+                    <div style="padding:8px;border-bottom:1px solid #f1f5f9;">
+                      <input value="{{ ddSearch }}" onChange="{{ onDDSearch }}" placeholder="Search activities..." autofocus="autofocus" style="width:100%;height:36px;padding:0 12px;border:1px solid #e2e8f0;border-radius:7px;font-size:14px;background:#f8fafc;font-family:inherit;" style-focus="border-color:#0f172a;background:#fff;"/>
+                    </div>
+                    <div style="max-height:240px;overflow-y:auto;">
+                      <sc-for list="{{ prodOpts }}" as="o" hint-placeholder-count="4">
+                        <button onClick="{{ o._onPick }}" style="width:100%;text-align:left;padding:10px 14px;border:none;background:none;cursor:pointer;border-bottom:1px solid #f1f5f9;display:flex;align-items:center;gap:10px;" style-hover="background:#f8fafc;">
+                          <span style="font-family:ui-monospace,monospace;font-size:12px;font-weight:600;color:#6d28d9;background:#f5f3ff;padding:2px 7px;border-radius:5px;flex:none;">{{ o.code }}</span>
+                          <span style="font-size:14px;color:#0f172a;font-weight:500;">{{ o.name }}</span>
+                        </button>
+                      </sc-for>
+                    </div>
+                  </div>
+                </sc-if>
+              </div>
+
+              <!-- Preview card -->
+              <sc-if value="{{ showPreview }}" hint-placeholder-val="{{ false }}">
+                <div style="margin-top:8px;animation:revealIn .32s ease both;">
+                  <div style="font-size:12px;font-weight:600;color:#94a3b8;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:8px;">Mapping Preview</div>
+                  <div style="display:flex;align-items:stretch;gap:10px;">
+                    <div style="flex:1;border:1px solid #e2e8f0;background:#fff;border-radius:10px;padding:14px;">
+                      <div style="font-size:11px;color:#94a3b8;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:6px;">Material</div>
+                      <div style="font-size:14px;font-weight:700;color:#0f172a;">{{ pvMaterial }}</div>
+                      <div style="font-size:12px;color:#94a3b8;margin-top:3px;">{{ pvMaterialSub }}</div>
+                    </div>
+                    <div style="flex:none;display:flex;align-items:center;color:#0f172a;">
+                      <div style="width:34px;height:34px;border-radius:50%;background:#0f172a;color:#fff;display:flex;align-items:center;justify-content:center;">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                      </div>
+                    </div>
+                    <div style="flex:1;border:1px solid #ddd6fe;background:#faf5ff;border-radius:10px;padding:14px;">
+                      <div style="font-size:11px;color:#a78bfa;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:6px;">Productivity</div>
+                      <div style="font-family:ui-monospace,monospace;font-size:12px;font-weight:600;color:#6d28d9;">{{ pvProdCode }}</div>
+                      <div style="font-size:14px;font-weight:700;color:#0f172a;margin-top:2px;">{{ pvProdName }}</div>
+                    </div>
+                  </div>
+                </div>
+              </sc-if>
+            </div>
+          </sc-if>
+
+        </div>
+
+        <div style="padding:16px 24px;border-top:1px solid #e2e8f0;display:flex;justify-content:flex-end;gap:10px;flex:none;background:#fff;">
+          <button onClick="{{ closePanel }}" style="height:40px;padding:0 18px;border:1px solid #e2e8f0;background:#fff;border-radius:8px;font-size:14px;font-weight:600;color:#334155;cursor:pointer;font-family:inherit;" style-hover="background:#f1f5f9;">Cancel</button>
+          <button onClick="{{ onSave }}" style="height:40px;padding:0 22px;border:none;background:#0f172a;color:#fff;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;" style-hover="background:#1e293b;">Save</button>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = {
+    activeTab: 'people',
+    collapsed: {},
+    panel: null,
+    panelIn: false,
+    form: {},
+    adding: {},
+    newText: {},
+    dd: { open: null, search: '' },
+    peopleSearch: '',
+    deptFilter: '',
+    roleOptions: ['Project Manager', 'Electrician'],
+    levelOptions: ['Senior', 'Mid', 'Junior'],
+    categoryOptions: ['HVAC Installer', 'Cable Tray', 'Pipe Fitter'],
+    equipmentOptions: ['HVAC System', 'LV Panel', 'Domestic Water'],
+    people: [
+      { id: 'EMP-001', name: 'Sarah Chen', dept: 'Engineering', role: 'Project Manager', level: 'Senior', salary: 9500 },
+      { id: 'EMP-002', name: 'Marcus Reid', dept: 'Engineering', role: 'Electrician', level: 'Mid', salary: 6200 },
+      { id: 'EMP-003', name: 'Priya Nair', dept: 'Project Department', role: 'Project Manager', level: 'Senior', salary: 8800 },
+      { id: 'EMP-004', name: 'Tom Becker', dept: 'QA/QC', role: 'Electrician', level: 'Junior', salary: 4200 },
+      { id: 'EMP-005', name: 'Lena Fischer', dept: 'Testing and Commission', role: 'Project Manager', level: 'Mid', salary: 7100 },
+      { id: 'EMP-006', name: 'David Okoro', dept: 'Project Cost', role: 'Project Manager', level: 'Senior', salary: 8200 },
+      { id: 'EMP-007', name: 'Yuki Tanaka', dept: 'Engineering', role: 'Electrician', level: 'Senior', salary: 7400 },
+      { id: 'EMP-008', name: 'Omar Haddad', dept: 'QA/QC', role: 'Project Manager', level: 'Mid', salary: 6600 },
+    ],
+    materials: [
+      { id: 'MAT-001', discipline: 'Mechanical', category: 'HVAC Installer', equipment: 'HVAC System', component: 'Supply Air Duct', size: '600x400mm', brand: 'Trox', model: 'TVR-200' },
+      { id: 'MAT-002', discipline: 'Electrical', category: 'Cable Tray', equipment: 'LV Panel', component: 'Perforated Cable Tray', size: '300mm', brand: 'Legrand', model: 'CT-300' },
+      { id: 'MAT-003', discipline: 'Plumbing', category: 'Pipe Fitter', equipment: 'Domestic Water', component: 'PPR Pipe', size: '50mm', brand: 'Aquatherm', model: 'PPR-50' },
+      { id: 'MAT-004', discipline: 'Mechanical', category: 'HVAC Installer', equipment: 'HVAC System', component: 'Fan Coil Unit', size: '2 TR', brand: 'Daikin', model: 'FWV-04' },
+      { id: 'MAT-005', discipline: 'Electrical', category: 'Cable Tray', equipment: 'LV Panel', component: 'XLPE Power Cable', size: '4C x 16mm²', brand: 'Ducab', model: 'XLP-16' },
+    ],
+    productivities: [
+      { code: 'ACT-0001', name: 'Duct Installation', uom: 'm²', labour: 'HVAC Installer' },
+      { code: 'ACT-0002', name: 'Cable Tray Mounting', uom: 'm', labour: 'Electrician' },
+      { code: 'ACT-0003', name: 'Pipe Laying', uom: 'm', labour: 'Pipe Fitter' },
+      { code: 'ACT-0004', name: 'Fan Coil Fixing', uom: 'nos', labour: 'HVAC Installer' },
+    ],
+    mappings: [
+      { matId: 'MAT-001', material: 'Supply Air Duct', discipline: 'Mechanical', category: 'HVAC Installer', prodCode: 'ACT-0001', prodName: 'Duct Installation' },
+      { matId: 'MAT-002', material: 'Perforated Cable Tray', discipline: 'Electrical', category: 'Cable Tray', prodCode: 'ACT-0002', prodName: 'Cable Tray Mounting' },
+      { matId: 'MAT-003', material: 'PPR Pipe', discipline: 'Plumbing', category: 'Pipe Fitter', prodCode: 'ACT-0003', prodName: 'Pipe Laying' },
+    ],
+  };
+
+  DEPARTMENTS = ['Project Department', 'QA/QC', 'Engineering', 'Testing and Commission', 'Project Cost'];
+  DISCIPLINES = ['Mechanical', 'Electrical', 'Plumbing'];
+  UOMS = ['m', 'm²', 'm³', 'nos', 'kg', 'ton', 'lot'];
+  FORM_DEFAULTS = { name: '', dept: '', role: '', level: '', salary: '', hNormal: '', hCritical: '', hVeryCritical: '', hDocument: '', trade: '', discipline: '', category: '', equipment: '', component: '', size: '', brand: '', model: '', uom: '', labour: '', code: '', material: '', productivity: '' };
+  labourPool = [
+    { role: 'HVAC Installer', level: 'Senior', salary: 5200 },
+    { role: 'Electrician', level: 'Mid', salary: 4600 },
+    { role: 'Pipe Fitter', level: 'Mid', salary: 4400 },
+    { role: 'Cable Puller', level: 'Junior', salary: 3600 },
+    { role: 'Welder', level: 'Senior', salary: 5000 },
+  ];
+
+  fmtMoney = (n) => '$' + Number(n || 0).toLocaleString('en-US');
+
+  base = { padding: '3px 10px', borderRadius: '999px', fontSize: '12px', fontWeight: 600, whiteSpace: 'nowrap', display: 'inline-block', lineHeight: 1.5 };
+
+  deptBadge = (d) => {
+    const c = {
+      'Project Department': ['#eff6ff', '#1d4ed8', '#bfdbfe'],
+      'QA/QC': ['#fffbeb', '#b45309', '#fde68a'],
+      'Engineering': ['#f5f3ff', '#6d28d9', '#ddd6fe'],
+      'Testing and Commission': ['#ecfeff', '#0e7490', '#a5f3fc'],
+      'Project Cost': ['#fff1f2', '#be123c', '#fecdd5'],
+    }[d] || ['#f1f5f9', '#475569', '#e2e8f0'];
+    return { ...this.base, background: c[0], color: c[1], border: '1px solid ' + c[2] };
+  };
+
+  discBadge = (d) => {
+    const c = {
+      'Mechanical': ['#eff6ff', '#1d4ed8', '#bfdbfe'],
+      'Electrical': ['#fffbeb', '#b45309', '#fde68a'],
+      'Plumbing': ['#ecfeff', '#0e7490', '#a5f3fc'],
+    }[d] || ['#f1f5f9', '#475569', '#e2e8f0'];
+    return { ...this.base, background: c[0], color: c[1], border: '1px solid ' + c[2] };
+  };
+
+  levelBadge = (l) => {
+    if (l === 'Senior') return { ...this.base, background: '#0f172a', color: '#fff', border: '1px solid #0f172a' };
+    if (l === 'Mid') return { ...this.base, background: '#f1f5f9', color: '#475569', border: '1px solid #e2e8f0' };
+    if (l === 'Junior') return { ...this.base, background: '#fff', color: '#475569', border: '1px solid #cbd5e1' };
+    return { ...this.base, background: '#f5f3ff', color: '#6d28d9', border: '1px solid #ddd6fe' };
+  };
+
+  labourBadge = () => ({ ...this.base, background: '#f8fafc', color: '#334155', border: '1px solid #e2e8f0' });
+
+  collapse = (open, gap) => ({
+    display: 'grid',
+    gridTemplateRows: open ? '1fr' : '0fr',
+    marginTop: open ? ((gap || 0) + 'px') : '0px',
+    opacity: open ? 1 : 0,
+    transition: 'grid-template-rows .35s ease, opacity .28s ease, margin-top .35s ease',
+  });
+
+  setTab = (k) => this.setState({ activeTab: k });
+  toggleNode = (k) => this.setState((s) => ({ collapsed: { ...s.collapsed, [k]: !s.collapsed[k] } }));
+
+  openPanel = (type, form) => {
+    const f = form || { ...this.FORM_DEFAULTS, labourLines: [] };
+    if (type === 'productivity' && !form) f.code = this.nextCode();
+    this.setState({ panel: type, panelIn: false, form: f, adding: {}, newText: {}, dd: { open: null, search: '' } }, () => {
+      requestAnimationFrame(() => requestAnimationFrame(() => this.setState({ panelIn: true })));
+    });
+  };
+  openPeople = () => this.openPanel('people');
+  openMaterial = () => this.openPanel('material');
+  openProductivity = () => this.openPanel('productivity');
+  openMapping = () => this.openPanel('mapping');
+
+  closePanel = () => {
+    this.setState({ panelIn: false });
+    setTimeout(() => this.setState({ panel: null }), 300);
+  };
+
+  nextCode = () => 'ACT-' + String(this.state.productivities.length + 1).padStart(4, '0');
+
+  setField = (k, v) => this.setState((s) => ({ form: { ...s.form, [k]: v } }));
+
+  startAdd = (k) => this.setState((s) => ({ adding: { ...s.adding, [k]: true }, newText: { ...s.newText, [k]: '' } }));
+  cancelAdd = (k) => this.setState((s) => ({ adding: { ...s.adding, [k]: false } }));
+  confirmAdd = (k) => {
+    const val = (this.state.newText[k] || '').trim();
+    if (!val) return;
+    const map = { role: 'roleOptions', level: 'levelOptions', category: 'categoryOptions', equipment: 'equipmentOptions' };
+    const lk = map[k];
+    this.setState((s) => ({
+      [lk]: s[lk].includes(val) ? s[lk] : [...s[lk], val],
+      adding: { ...s.adding, [k]: false },
+      form: { ...s.form, [k]: val },
+    }));
+  };
+
+  delPerson = (id) => this.setState((s) => ({ people: s.people.filter((p) => p.id !== id) }));
+  delMaterial = (id) => this.setState((s) => ({ materials: s.materials.filter((m) => m.id !== id) }));
+  delProd = (code) => this.setState((s) => ({ productivities: s.productivities.filter((p) => p.code !== code) }));
+  delMapping = (i) => this.setState((s) => ({ mappings: s.mappings.filter((_, idx) => idx !== i) }));
+
+  editPerson = (p) => this.openPanel('people', { ...this.FORM_DEFAULTS, _id: p.id, name: p.name, dept: p.dept, role: p.role, level: p.level, salary: p.salary, trade: p.trade || '', discipline: p.discipline || '' });
+  editMaterial = (m) => this.openPanel('material', { ...this.FORM_DEFAULTS, _id: m.id, discipline: m.discipline, category: m.category, equipment: m.equipment, component: m.component, size: m.size, brand: m.brand, model: m.model });
+  editProd = (p) => this.openPanel('productivity', { ...this.FORM_DEFAULTS, _code: p.code, code: p.code, name: p.name, uom: p.uom, labour: p.labour, labourLines: (p.labourLines && p.labourLines.length) ? p.labourLines.map((l) => ({ ...l })) : String(p.labour || '').split(',').map((s) => s.trim()).filter(Boolean).map((role) => ({ role, hrPerUnit: '' })) });
+
+  addLabourLine = (role) => {
+    if (!role) return;
+    this.setState((s) => {
+      const lines = s.form.labourLines || [];
+      if (lines.some((l) => l.role === role)) return null;
+      return { form: { ...s.form, labourLines: [...lines, { role, hrPerUnit: '' }] } };
+    });
+  };
+  setLineHr = (i, v) => this.setState((s) => ({ form: { ...s.form, labourLines: s.form.labourLines.map((l, idx) => (idx === i ? { ...l, hrPerUnit: v } : l)) } }));
+  removeLabourLine = (i) => this.setState((s) => ({ form: { ...s.form, labourLines: s.form.labourLines.filter((_, idx) => idx !== i) } }));
+
+  savePeople = () => {
+    const f = this.state.form;
+    if (!f.dept || !f.role || !f.level) return;
+    this.setState((s) => {
+      const row = { id: f._id || 'EMP-' + String(s.people.length + 1).padStart(3, '0'), name: f.name || 'Unnamed', dept: f.dept, role: f.role, level: f.level, salary: Number(f.salary) || 0, trade: f.trade, discipline: f.discipline };
+      const people = f._id ? s.people.map((p) => (p.id === f._id ? row : p)) : [...s.people, row];
+      return { people };
+    });
+    this.closePanel();
+  };
+  saveMaterial = () => {
+    const f = this.state.form;
+    if (!f.discipline || !f.category || !f.equipment) return;
+    this.setState((s) => {
+      const row = { id: f._id || 'MAT-' + String(s.materials.length + 1).padStart(3, '0'), discipline: f.discipline, category: f.category, equipment: f.equipment, component: f.component || 'New Material', size: f.size, brand: f.brand, model: f.model };
+      const materials = f._id ? s.materials.map((m) => (m.id === f._id ? row : m)) : [...s.materials, row];
+      return { materials };
+    });
+    this.closePanel();
+  };
+  saveProd = () => {
+    const f = this.state.form;
+    const lines = f.labourLines || [];
+    if (!f.name || !f.uom || !lines.length) return;
+    this.setState((s) => {
+      const row = { code: f._code || f.code, name: f.name, uom: f.uom, labour: lines.map((l) => l.role).join(', '), labourLines: lines.map((l) => ({ ...l })) };
+      const productivities = f._code ? s.productivities.map((p) => (p.code === f._code ? row : p)) : [...s.productivities, row];
+      return { productivities };
+    });
+    this.closePanel();
+  };
+  saveMapping = () => {
+    const f = this.state.form;
+    const m = this.state.materials.find((x) => x.id === f.material);
+    const p = this.state.productivities.find((x) => x.code === f.productivity);
+    if (!m || !p) return;
+    this.setState((s) => ({ mappings: [...s.mappings, { matId: m.id, material: m.component, discipline: m.discipline, category: m.category, prodCode: p.code, prodName: p.name }] }));
+    this.closePanel();
+  };
+
+  toggleDD = (key) => this.setState((s) => ({ dd: { open: s.dd.open === key ? null : key, search: '' } }));
+  setDDSearch = (v) => this.setState((s) => ({ dd: { ...s.dd, search: v } }));
+  pickMaterial = (m) => this.setState((s) => ({ form: { ...s.form, material: m.id }, dd: { open: null, search: '' } }));
+  pickProd = (p) => this.setState((s) => ({ form: { ...s.form, productivity: p.code }, dd: { open: null, search: '' } }));
+
+  renderVals() {
+    const s = this.state;
+    const f = s.form;
+
+    // handlers for every field
+    const h = {};
+    Object.keys(this.FORM_DEFAULTS).forEach((k) => { h[k] = (e) => this.setField(k, e.target.value); });
+
+    const start = {}, confirm = {}, cancel = {}, onNew = {};
+    ['role', 'level', 'category', 'equipment'].forEach((k) => {
+      start[k] = () => this.startAdd(k);
+      confirm[k] = () => this.confirmAdd(k);
+      cancel[k] = () => this.cancelAdd(k);
+      onNew[k] = (e) => this.setState((st) => ({ newText: { ...st.newText, [k]: e.target.value } }));
+    });
+
+    // tabs
+    const tabDefs = [['people', 'People List'], ['material', 'Material List'], ['productivity', 'Productivity List'], ['mapping', 'Productivity Mapping']];
+    const tabs = tabDefs.map(([key, label]) => {
+      const active = s.activeTab === key;
+      return {
+        key, label,
+        _onClick: () => this.setTab(key),
+        _style: { background: 'none', border: 'none', borderBottom: active ? '2px solid #0f172a' : '2px solid transparent', padding: '12px 4px', marginRight: '26px', fontSize: '14px', fontWeight: active ? 600 : 500, color: active ? '#0f172a' : '#64748b', cursor: 'pointer', fontFamily: 'inherit' },
+      };
+    });
+    const activeLabel = (tabDefs.find((t) => t[0] === s.activeTab) || [])[1] || '';
+
+    // people filtering
+    const q = s.peopleSearch.trim().toLowerCase();
+    const filteredPeople = s.people
+      .filter((p) => (!s.deptFilter || p.dept === s.deptFilter) && (!q || p.name.toLowerCase().includes(q) || p.id.toLowerCase().includes(q) || p.role.toLowerCase().includes(q)))
+      .map((p, i) => ({ ...p, _sn: i + 1, _salary: this.fmtMoney(p.salary), _deptStyle: this.deptBadge(p.dept), _levelStyle: this.levelBadge(p.level), _onEdit: () => this.editPerson(p), _onDelete: () => this.delPerson(p.id) }));
+
+    const materialsView = s.materials.map((m, i) => ({ ...m, _sn: i + 1, _discStyle: this.discBadge(m.discipline), _bm: [m.brand, m.model].filter(Boolean).join(' / ') || '—', _onEdit: () => this.editMaterial(m), _onDelete: () => this.delMaterial(m.id) }));
+
+    // hierarchical material tree: Discipline -> Equipment System -> Material rows
+    const isCollapsed = (k) => !!s.collapsed[k];
+    const caret = (open) => ({ transition: 'transform .2s ease', transform: open ? 'rotate(90deg)' : 'rotate(0deg)', flex: 'none' });
+    const discOrder = [...new Set(s.materials.map((m) => m.discipline))];
+    const materialTree = discOrder.map((disc) => {
+      const dMats = s.materials.filter((m) => m.discipline === disc);
+      const dKey = 'd:' + disc;
+      const dOpen = !isCollapsed(dKey);
+      const catOrder = [...new Set(dMats.map((m) => m.category))];
+      const cats = catOrder.map((cat) => {
+        const cMats = dMats.filter((m) => m.category === cat);
+        const cKey = dKey + '|c:' + cat;
+        const cOpen = !isCollapsed(cKey);
+        const eqOrder = [...new Set(cMats.map((m) => m.equipment))];
+        const groups = eqOrder.map((eq) => {
+          const eMats = cMats.filter((m) => m.equipment === eq);
+          const eKey = cKey + '|e:' + eq;
+          const eOpen = !isCollapsed(eKey);
+          return {
+            equipment: eq,
+            _count: eMats.length + (eMats.length === 1 ? ' material' : ' materials'),
+            _open: eOpen,
+            _caret: caret(eOpen),
+            _toggle: () => this.toggleNode(eKey),
+            rows: eMats.map((m) => ({ ...m, _bm: [m.brand, m.model].filter(Boolean).join(' / ') || '—', _onEdit: () => this.editMaterial(m), _onDelete: () => this.delMaterial(m.id) })),
+          };
+        });
+        return {
+          category: cat,
+          _count: cMats.length + (cMats.length === 1 ? ' material' : ' materials'),
+          _open: cOpen,
+          _caret: caret(cOpen),
+          _toggle: () => this.toggleNode(cKey),
+          groups,
+        };
+      });
+      return {
+        discipline: disc,
+        _discStyle: this.discBadge(disc),
+        _count: dMats.length + (dMats.length === 1 ? ' item' : ' items'),
+        _eqCount: catOrder.length + (catOrder.length === 1 ? ' category' : ' categories'),
+        _open: dOpen,
+        _caret: caret(dOpen),
+        _toggle: () => this.toggleNode(dKey),
+        cats,
+      };
+    });
+    const productivitiesView = s.productivities.map((p, i) => ({ ...p, _sn: i + 1, _labourStyle: this.labourBadge(), _onEdit: () => this.editProd(p), _onDelete: () => this.delProd(p.code) }));
+    const mappingsView = s.mappings.map((mp, i) => ({ ...mp, _sn: i + 1, _sub: mp.discipline + ' · ' + mp.category, _onEdit: () => this.openMapping(), _onDelete: () => this.delMapping(i) }));
+
+    // labour lines + output quantity
+    const lines = f.labourLines || [];
+    const uomUnit = f.uom || 'unit';
+    const labourLinesView = lines.map((l, i) => {
+      const pool = this.labourPool.find((p) => p.role === l.role) || { level: '', salary: 0 };
+      const hr = Number(l.hrPerUnit);
+      return {
+        role: l.role,
+        _initial: l.role.charAt(0),
+        _levelStyle: this.levelBadge(pool.level),
+        _level: pool.level,
+        _salary: this.fmtMoney(pool.salary),
+        _hourly: '$' + (pool.salary / 176).toFixed(2) + '/hr',
+        hrPerUnit: l.hrPerUnit,
+        _hrLabel: 'Hours / ' + uomUnit,
+        _rate: hr > 0 ? ((1 / hr).toFixed(2) + ' ' + uomUnit + '/hr') : ('— ' + uomUnit + '/hr'),
+        _onHr: (e) => this.setLineHr(i, e.target.value),
+        _onRemove: () => this.removeLabourLine(i),
+      };
+    });
+    const totalRate = lines.reduce((a, l) => { const hr = Number(l.hrPerUnit); return hr > 0 ? a + 1 / hr : a; }, 0);
+    const outputVal = 8 * totalRate;
+
+    // mapping dropdowns
+    const ddSearch = s.dd.search;
+    const sq = ddSearch.trim().toLowerCase();
+    const materialOpts = s.materials
+      .filter((m) => !sq || m.component.toLowerCase().includes(sq) || m.category.toLowerCase().includes(sq) || m.discipline.toLowerCase().includes(sq))
+      .map((m) => ({ ...m, _sub: m.discipline + ' · ' + m.category, _onPick: () => this.pickMaterial(m) }));
+    const prodOpts = s.productivities
+      .filter((p) => !sq || p.name.toLowerCase().includes(sq) || p.code.toLowerCase().includes(sq))
+      .map((p) => ({ ...p, _onPick: () => this.pickProd(p) }));
+
+    const selMaterial = s.materials.find((m) => m.id === f.material);
+    const selProd = s.productivities.find((p) => p.code === f.productivity);
+
+    const panelMeta = {
+      people: ['Add People', 'Create a new person record'],
+      material: ['Add Material', 'Define a material specification'],
+      productivity: ['Add Productivity', 'Create a productivity activity'],
+      mapping: ['Add Mapping', 'Link a material to a productivity'],
+    }[s.panel] || ['', ''];
+    if (f._id || f._code) panelMeta[0] = panelMeta[0].replace('Add', 'Edit');
+
+    const onSave = { people: this.savePeople, material: this.saveMaterial, productivity: this.saveProd, mapping: this.saveMapping }[s.panel];
+
+    return {
+      activeLabel, tabs,
+      isPeople: s.activeTab === 'people' || s.panel === 'people',
+      isMaterial: s.activeTab === 'material' || s.panel === 'material',
+      isProductivity: s.activeTab === 'productivity' || s.panel === 'productivity',
+      isMapping: s.activeTab === 'mapping' || s.panel === 'mapping',
+
+      filteredPeople, peopleEmpty: filteredPeople.length === 0,
+      peopleSearch: s.peopleSearch, onPeopleSearch: (e) => this.setState({ peopleSearch: e.target.value }),
+      deptFilter: s.deptFilter, onDeptFilter: (e) => this.setState({ deptFilter: e.target.value }),
+      departments: this.DEPARTMENTS, disciplines: this.DISCIPLINES, uomOptions: this.UOMS,
+
+      materialsView, productivitiesView, mappingsView, materialTree,
+
+      openPeople: this.openPeople, openMaterial: this.openMaterial, openProductivity: this.openProductivity, openMapping: this.openMapping,
+
+      panelOpen: !!s.panel,
+      panelTitle: panelMeta[0], panelSub: panelMeta[1],
+      closePanel: this.closePanel,
+      onSave,
+      backdropStyle: { position: 'fixed', inset: 0, background: 'rgba(15,23,42,0.45)', opacity: s.panelIn ? 1 : 0, transition: 'opacity .3s ease', zIndex: 40 },
+      panelStyle: { position: 'fixed', top: 0, right: 0, height: '100vh', width: '480px', maxWidth: '92vw', background: '#fff', boxShadow: '-10px 0 40px rgba(15,23,42,0.16)', transform: s.panelIn ? 'translateX(0)' : 'translateX(100%)', transition: 'transform .32s cubic-bezier(.4,0,.2,1)', display: 'flex', flexDirection: 'column', zIndex: 50 },
+
+      f, h,
+      roleOptions: s.roleOptions, levelOptions: s.levelOptions, categoryOptions: s.categoryOptions, equipmentOptions: s.equipmentOptions,
+      adding: s.adding, newText: s.newText, start, confirm, cancel, onNew,
+
+      showEng: f.dept === 'Engineering',
+      showProj: f.dept === 'Project Department',
+
+      labourOptions: this.labourPool.map((l) => l.role),
+      onAddLabour: (e) => this.addLabourLine(e.target.value),
+      hasLabour: lines.length > 0,
+      labourLinesView,
+      uomUnit,
+      outputQty: outputVal > 0 ? outputVal.toFixed(2) : '—',
+      outputUnit: f.uom ? (f.uom + ' / day') : '/ day',
+      outputFormula: '8 × Σ( 1 ÷ hr/' + uomUnit + ' )',
+
+      toggleMaterialDD: () => this.toggleDD('material'),
+      toggleProdDD: () => this.toggleDD('productivity'),
+      ddMaterialOpen: s.dd.open === 'material',
+      ddProdOpen: s.dd.open === 'productivity',
+      ddSearch, onDDSearch: (e) => this.setDDSearch(e.target.value),
+      materialOpts, prodOpts,
+      ddMaterialLabel: selMaterial ? selMaterial.component : 'Select material',
+      ddMaterialLabelStyle: { color: selMaterial ? '#0f172a' : '#94a3b8', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' },
+      ddProdLabel: selProd ? (selProd.code + ' · ' + selProd.name) : 'Select productivity activity',
+      ddProdLabelStyle: { color: selProd ? '#0f172a' : '#94a3b8', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' },
+
+      showPreview: !!(selMaterial && selProd),
+      pvMaterial: selMaterial ? selMaterial.component : '',
+      pvMaterialSub: selMaterial ? (selMaterial.discipline + ' · ' + selMaterial.category) : '',
+      pvProdCode: selProd ? selProd.code : '',
+      pvProdName: selProd ? selProd.name : '',
+    };
+  }
+}
+</script>
+<script>
+(async () => {
+  if (!document.title || !document.title.trim()) document.title = "Library";
+  // Prepend so page-supplied @page / break rules (deck-stage's margin:0,
+  // author CSS) keep source-order precedence over the baseline.
+  const baseCss = document.createElement('style');
+  baseCss.textContent = "@media print {\n  @page { margin: 0.5cm; }\n  figure, table { break-inside: avoid; }\n  *, *::before, *::after {\n    print-color-adjust: exact; -webkit-print-color-adjust: exact;\n    backdrop-filter: none !important; -webkit-backdrop-filter: none !important;\n    animation-delay: -99s !important; animation-duration: .001s !important;\n    animation-iteration-count: 1 !important; animation-fill-mode: both !important;\n    animation-play-state: running !important; transition-duration: 0s !important;\n  }\n}";
+  document.head.prepend(baseCss);
+  if (document.readyState === 'loading') {
+    await new Promise((r) => document.addEventListener('DOMContentLoaded', r, { once: true }));
+  }
+  let ds = document.querySelector('deck-stage');
+  // whenDefined never resolves when nothing registers the element, so only
+  // await it when a <deck-stage> tag exists (and race a timeout regardless).
+  if (ds && !customElements.get('deck-stage')) {
+    try {
+      await Promise.race([
+        customElements.whenDefined('deck-stage'),
+        new Promise((r) => setTimeout(r, 3000)),
+      ]);
+    } catch (e) {}
+    ds = document.querySelector('deck-stage');
+  }
+  // dc-runtime assigns window.DCLogic at init and mounts into #dc-root on
+  // DOMContentLoaded; settle on that subtree so React has rendered before
+  // print(). Non-DC pages fall through to weighing body.
+  const isDc = !ds && 'DCLogic' in window;
+  const settleRoot = ds || (isDc ? document.getElementById('dc-root') : null) || document.body;
+  if (settleRoot) {
+    // Weigh only content children — skip script/style/template so inline
+    // Babel/CSS doesn't register as stable "content" before the framework
+    // has mounted anything.
+    const MEDIA = 'img,svg,canvas,video,picture,iframe,embed,object';
+    const weigh = () => {
+      let text = 0, media = 0;
+      for (const c of settleRoot.children) {
+        const t = c.tagName;
+        if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEMPLATE') continue;
+        text += (c.textContent || '').trim().length;
+        media += c.querySelectorAll(MEDIA).length + (c.matches(MEDIA) ? 1 : 0);
+      }
+      return text + media * 100;
+    };
+    // "Non-zero and stable" alone is not sufficient to mean rendered: generic
+    // body can carry a static shell while async main content is pending, and
+    // #dc-root can carry the root DC's static text while child refs are still
+    // .sc-placeholder boxes. Gate generic on readyState 'complete', and never
+    // accept stability while a dc-runtime placeholder is present.
+    const isGeneric = settleRoot === document.body;
+    const deadline = Date.now() + 15000;
+    let last = -1, stable = 0;
+    while (Date.now() < deadline) {
+      const n = weigh();
+      const ready =
+        (!isGeneric || document.readyState === 'complete') &&
+        !settleRoot.querySelector('.sc-placeholder');
+      if (n > 0 && n === last && ready) { if (++stable >= 2) break; } else { stable = 0; }
+      last = n;
+      await new Promise((r) => setTimeout(r, 250));
+    }
+  }
+  // Reveal content gated on scroll or visibility before printing. Lazy <img>,
+  // IntersectionObserver fade-ins, and collapsed <details> don't render while
+  // off-screen, so a long page would print with them blank or closed. Open
+  // every <details>, force native-lazy images eager, and scroll the document
+  // through its full height to trip lazy-load + IO; then wait (bounded) for the
+  // newly-triggered images. Inert for deck-stage (slides aren't scroll-gated).
+  try {
+    for (const d of document.querySelectorAll('details')) d.open = true;
+    for (const img of document.querySelectorAll('img[loading="lazy"]'))
+      img.loading = 'eager';
+    const scroller = document.scrollingElement || document.documentElement;
+    const full = Math.max(scroller.scrollHeight, document.body.scrollHeight);
+    const step = window.innerHeight || 800;
+    for (let y = 0; y <= full; y += step) {
+      window.scrollTo(0, y);
+      await new Promise((r) => requestAnimationFrame(r));
+    }
+    window.scrollTo(0, 0);
+    await Promise.race([
+      Promise.all(
+        [...document.images].map((img) =>
+          img.complete
+            ? null
+            : new Promise((res) => {
+                img.addEventListener('load', res, { once: true });
+                img.addEventListener('error', res, { once: true });
+              })
+        )
+      ),
+      new Promise((r) => setTimeout(r, 4000)),
+    ]);
+  } catch (e) {}
+  try { await document.fonts.ready; } catch (e) {}
+  // Jump every animation to its end state so print() never captures a slide
+  // mid-entrance. Ordering matters: the 0s-transition style must be live
+  // BEFORE data-deck-active is set so attribute-keyed transitions don't
+  // start a (now-0s) run from the pre-active base.
+  const st = document.createElement('style');
+  st.textContent = '*,*::before,*::after{animation-delay:-99s !important;animation-duration:.001s !important;animation-iteration-count:1 !important;animation-fill-mode:both !important;animation-play-state:running !important;transition-duration:0s !important}';
+  document.head.appendChild(st);
+  for (const d of document.querySelectorAll('deck-stage')) {
+    for (const c of d.children) {
+      const t = c.tagName;
+      if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEMPLATE') continue;
+      c.setAttribute('data-deck-active', '');
+    }
+  }
+  // Re-append deck-stage's @page last so no author @page can add a margin and
+  // spill each full-bleed slide onto two sheets. Backstop for old copies.
+  if (ds) {
+    let pg = document.getElementById('deck-stage-print-page');
+    if (!pg) {
+      pg = document.createElement('style');
+      pg.textContent = '@page{size:' + (+ds.getAttribute('width') || 1920) +
+        'px ' + (+ds.getAttribute('height') || 1080) + 'px;margin:0}';
+    }
+    document.body.appendChild(pg);
+  }
+  try {
+    const sweep = () => {
+      for (const a of document.getAnimations()) {
+        try { a.finish(); } catch (e) {
+          try { a.currentTime = (a.effect && a.effect.getComputedTiming().duration) || 0; a.pause(); } catch (e2) {}
+        }
+      }
+    };
+    sweep();
+    await new Promise((r) => requestAnimationFrame(r));
+    sweep();
+    await new Promise((r) => requestAnimationFrame(r));
+  } catch (e) {}
+  // Relax break-inside on oversized elements. An element taller than a
+  // printable page can't honor break-inside: avoid — browsers either overflow
+  // it or push it whole to the next page, leaving a blank gap, then break it
+  // anyway at an arbitrary point. After the final layout (content revealed,
+  // animations jumped), find elements taller than a page that still compute
+  // break-inside: avoid and reset them to auto, so the browser breaks them at
+  // their children's boundaries instead (children keep their own avoid). PAGE_PX
+  // is a conservative portrait estimate at 96 CSS px/in — Letter/A4 usable
+  // height minus our 0.5in margins — so only clearly-oversized elements are
+  // touched and under-page elements still stay whole. Skipped for decks, whose
+  // slides are sized to the page.
+  try {
+    if (!document.querySelector('deck-stage')) {
+      const PAGE_PX = 1024;
+      // Our print defaults add a body padding inset only when we also zero the
+      // @page margin; computed style can't tell us (it reports screen media),
+      // so read the injected rule directly.
+      const defaults = document.querySelector('style[data-omelette-print-defaults]');
+      const pageInset = /body\s*\{[^}]*padding/.test(defaults ? defaults.textContent || '' : '');
+      const SEL = 'section,article,figure,table,pre,blockquote,[class~="card" i],[class~="page" i],[class~="sheet" i]';
+      for (const el of document.body.querySelectorAll(SEL)) {
+        if (el instanceof HTMLElement && el.offsetHeight > PAGE_PX) {
+          el.setAttribute('data-om-oversized', '');
+          // Fake-paged docs simulate sheets with over-tall break-after:page
+          // boxes; honoring the break spills half-blank pages and ends a
+          // colored box mid-sheet. Flow them, and (only when we own the page
+          // inset) drop the redundant padding/background via the rule below.
+          const cs = getComputedStyle(el);
+          if (cs.breakAfter === 'page' || cs.pageBreakAfter === 'always') {
+            el.setAttribute('data-om-fakepage', '');
+          }
+        }
+      }
+      const ost = document.createElement('style');
+      ost.textContent = '@media print{' +
+        '[data-om-oversized]{break-inside:auto !important;page-break-inside:auto !important}' +
+        '[data-om-fakepage]{break-after:auto !important;page-break-after:auto !important}' +
+        (pageInset ? '[data-om-fakepage]{padding:0 !important;background:none !important}' : '') +
+        '}';
+      document.head.appendChild(ost);
+    }
+  } catch (e) {}
+  // macOS Preview renders Skia-PDF Luminosity soft-masks as opaque grey boxes;
+  // swap the CSS that triggers them for Preview-safe forms.
+  try {
+    for (const el of document.body.querySelectorAll('*')) {
+      const cs = getComputedStyle(el);
+
+      if (cs.boxShadow !== 'none' && cs.filter === 'none') {
+        const outs = [], kept = [];
+        for (const s of cs.boxShadow.split(/,(?![^(]*[)])/)) {
+          const t = s.trim();
+          const m = t.match(/^(rgba?[(][^)]+[)]) (-?[0-9.]+px) (-?[0-9.]+px) ([0-9.]+px) -?[0-9.]+px$/);
+          if (m && parseFloat(m[4]) > 0) outs.push('drop-shadow(' + m[2] + ' ' + m[3] + ' ' + m[4] + ' ' + m[1] + ')');
+          else kept.push(t);
+        }
+        if (outs.length) {
+          el.style.setProperty('filter', outs.join(' '), 'important');
+          el.style.setProperty('box-shadow', kept.join(', ') || 'none', 'important');
+        }
+      }
+
+      const mask = cs.maskImage && cs.maskImage !== 'none' ? cs.maskImage : cs.webkitMaskImage;
+      if (mask && mask !== 'none' && cs.filter === 'none') el.style.setProperty('filter', 'opacity(1)', 'important');
+    }
+  } catch (e) {}
+  setTimeout(() => { try { window.print(); } catch (e) {} }, 200);
+})();
+</script>
+</body>
+</html>

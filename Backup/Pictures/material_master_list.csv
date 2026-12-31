@@ -1,0 +1,1134 @@
+Item Code,Item Name,Description,Brand,Model,UOM,Main Category,Sub Category,Stock Qty,Unit Price
+CC-10002,OPC Cement 42.5N 50kg Bag,Ordinary Portland cement for general concrete and masonry works.,Emirates Cement,OPC-42.5N-50KG,Pieces,Cement & Concrete,Cement,0,18.50
+CC-10003,Ready-Mix Concrete C30,"Ready-mixed grade C30 concrete for slabs, beams, and foundations.",CEMEX,RMC-C30,Pieces,Cement & Concrete,Ready-Mix Concrete,0,285.00
+CC-10004,Concrete Superplasticizer 20L,Water-reducing admixture to improve concrete workability.,Sika,VISCOCRETE-20L,Kilogram,Cement & Concrete,Concrete Admixtures,0,95.00
+CC-10005,Precast Concrete Kerbstone 1m,Precast concrete kerbstone for roads and landscape edging.,Local Precast Supplier,KERB-1000,Pieces,Cement & Concrete,Precast Concrete,0,22.00
+SM-20002,Reinforcement Steel Bar 16mm,Deformed steel reinforcement bar for reinforced concrete works.,Emirates Steel Arkan,REBAR-16MM,Metric Ton,Steel & Metal,Reinforcement Steel Bars,0,2450.00
+SM-20003,Structural Steel I-Beam,Structural steel I-beam for frames and support structures.,Jindal,ISMB-300,Kilogram,Steel & Metal,Structural Steel,0,185.00
+SM-20004,Carbon Steel Pipe 2in,Carbon steel pipe for approved mechanical and utility services.,Al Jazeera Steel,CS-PIPE-2IN,Kilogram,Steel & Metal,Steel Pipes,0,42.00
+SM-20005,Aluminium Window Section,Aluminium profile for window and façade fabrication.,Gulf Extrusions,AL-PROFILE-01,Kilogram,Steel & Metal,Aluminium Sections,0,28.00
+AE-30002,Washed Plaster Sand,Washed sand for approved plastering and mortar applications.,Local Aggregate Supplier,SAND-WASHED,Metric Ton,Aggregates & Earthworks,Washed Sand,0,45.00
+AE-30003,Crushed Coarse Aggregate 20mm,Crushed stone aggregate for concrete production.,Local Aggregate Supplier,AGG-20MM,Metric Ton,Aggregates & Earthworks,Coarse Aggregate,0,38.00
+AE-30004,Road Base Aggregate,Graded aggregate for road and pavement base layers.,Local Aggregate Supplier,ROADBASE-0375,Metric Ton,Aggregates & Earthworks,Road Base Material,0,32.00
+AE-30005,Selected Backfill Material,Approved granular fill for foundation and trench backfilling.,Local Earthworks Supplier,FILL-SELECTED,Kilogram,Aggregates & Earthworks,Backfilling Material,0,24.00
+MB-40002,Hollow Concrete Block 200mm,Hollow concrete masonry block for external and internal walls.,National Concrete Products,HCB-200,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,5.75
+MB-40003,Solid Concrete Block 100mm,Solid concrete block for partitions and selected masonry works.,National Concrete Products,SCB-100,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,3.25
+MB-40004,AAC Block 600x200x200mm,Lightweight autoclaved aerated concrete block for wall construction.,Xella,AAC-600-200-200,Pieces,Masonry & Blocks,AAC Blocks,0,8.50
+MB-40005,Premixed Cement Mortar 25kg,Premixed dry mortar for approved block-laying and masonry works.,Weber,MORTAR-25KG,Litre,Masonry & Blocks,Cement Mortar,0,16.00
+FF-50002,Porcelain Floor Tile 600x600mm,Porcelain floor tile for commercial interior flooring.,RAK Ceramics,POR-6060,Numbers,Finishes & Flooring,Porcelain Floor Tiles,0,68.00
+FF-50003,Ceramic Wall Tile 300x600mm,Glazed ceramic wall tile for bathrooms and service areas.,RAK Ceramics,CER-3060,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,42.00
+FF-50004,Marble Slab 20mm,Natural marble slab for approved interior finishes.,Stone Supplier UAE,MARBLE-20MM,Kilogram,Finishes & Flooring,Natural Marble,0,240.00
+FF-50005,Tile Adhesive 20kg,Cementitious tile adhesive for compatible tile installations.,Mapei,ADHESIVE-20KG,Litre,Finishes & Flooring,Tile Adhesive & Grout,0,32.00
+PD-60000,uPVC Drainage Pipe 110mm,uPVC pipe for gravity drainage applications.,Hepworth,UPVC-110,Numbers,Plumbing & Drainage,uPVC Pipes,0,19.00
+PD-60001,PPR Water Pipe 25mm,PPR pipe for hot and cold water distribution systems.,Aquatherm,PPR-25,Pieces,Plumbing & Drainage,PPR Pipes,0,8.50
+PD-60002,HDPE Water Pipe 160mm,HDPE pipe for approved water supply and utility networks.,Polypipe,HDPE-160,Pieces,Plumbing & Drainage,HDPE Pipes,0,72.00
+PD-60003,Brass Ball Valve 1in,Brass ball valve for isolation in compatible water services.,Pegler,BV-1IN,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,38.00
+EM-70002,Copper Power Cable 4C x 16mm²,Four-core copper power cable for approved building electrical circuits.,Ducab,CU-4C16,Kilogram,Electrical Materials,Copper Power Cables,0,38.00
+EM-70003,PVC Electrical Conduit 25mm,PVC conduit used to protect electrical wiring in building installations.,National Plastic,PVC-CON-25,Kilogram,Electrical Materials,Electrical Conduits,0,2.20
+EM-70004,Perforated Cable Tray 300mm,Perforated metal cable tray for routing and supporting electrical cables.,OBO Bettermann,TRAY-300,Metric Ton,Electrical Materials,Cable Trays,0,45.00
+EM-70005,LED Downlight 18W,LED downlight for commercial interior lighting installations.,Signify,LED-DL-18W,Pieces,Electrical Materials,Switches & Sockets,0,28.00
+HV-80002,GI HVAC Duct 500x300mm,Galvanized steel ductwork for air distribution systems.,Local HVAC Fabricator,GI-DUCT-500300,Pieces,HVAC Materials,GI Ducts,0,115.00
+HV-80003,HVAC Duct Insulation 25mm,Thermal insulation for HVAC ductwork to reduce heat gain and condensation.,K-Flex,DUCT-INS-25,Gram,HVAC Materials,Duct Insulation,0,145.00
+HV-80004,Ceiling Air Diffuser 600x600mm,Ceiling diffuser for supply-air distribution in conditioned spaces.,TROX,AD-600,Pieces,HVAC Materials,Air Diffusers & Grilles,0,95.00
+HV-80005,Copper Refrigerant Pipe 3/8in,Copper tube for refrigerant lines in compatible air-conditioning systems.,Mueller,CU-REF-38,Numbers,HVAC Materials,Copper Refrigerant Pipes,0,12.00
+WI-90002,Bituminous Waterproofing Membrane 4mm,Bituminous sheet membrane for approved roof and foundation waterproofing.,Sika,MEM-4MM,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,165.00
+WI-90003,Liquid Waterproofing Coating 20kg,Liquid-applied waterproof coating for compatible wet areas and substrates.,Fosroc,LIQ-WP-20KG,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,185.00
+WI-90004,XPS Thermal Insulation Board 50mm,Extruded polystyrene board for thermal insulation in building envelopes.,Dow,XPS-50,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,42.00
+WI-90005,Construction Silicone Sealant 300ml,Silicone sealant for compatible construction joints and perimeter sealing.,Sika,SIL-300,Numbers,Waterproofing & Insulation,Sealants,0,18.00
+PC-100002,Interior Emulsion Paint 18L,Water-based interior paint for walls and ceilings.,National Paints,INT-EM-18L,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,125.00
+PC-100003,Exterior Weatherproof Paint 18L,Exterior coating designed to protect building surfaces from weather exposure.,Jotun,EXT-WP-18L,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,185.00
+PC-100004,Anti-Corrosive Metal Primer 20L,Protective primer for compatible metal surfaces before topcoat application.,Jotun,MET-PRIMER-20L,Pieces,Paints & Chemicals,Metal Primer,0,240.00
+PC-100005,Concrete Curing Compound 20L,Curing compound applied to concrete to reduce moisture loss after placement.,Fosroc,CURING-20L,Numbers,Paints & Chemicals,Concrete Curing Compound,0,85.00
+FS-4,Firestop Mortar Compound,Cement-based firestop mortar for approved fire-rated wall and floor penetrations.,Hilti,N/A,Bag,Fire Stopping,Firestop Mortar,0,35.00
+VE-10003,Diesel Forklift 3 Ton,.,Toyota,Diesel Forklift 3 Ton,Days,Vehicles & Equipment,Material Handling,0,1500.00
+VE-10004,Steel Bar 001,High quality steel bar for construction use,Tata,Tata-SteelBar-1,Pieces,Vehicles & Equipment,Material Handling,0,112.65
+VE-10006,Brick 003,High quality brick for construction use,Ultratech,Ultratech-Brick-3,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,170.36
+VE-10007,Pipe 004,High quality pipe for construction use,ACC,ACC-Pipe-4,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,127.49
+FS-9,Tile 007,High quality tile for construction use,Kajaria,Kajaria-Tile-7,Pieces,Fire Stopping,Firestop Intumescent Collar,0,157.33
+FS-10,Wood 008,High quality wood for construction use,Asian Paints,Asian Paints-Wood-8,Pieces,Fire Stopping,Firestop Wrap Strip,0,103.18
+FS-11,Glass 009,High quality glass for construction use,Berger,Berger-Glass-9,Pieces,Fire Stopping,Firestop Putty Pads,0,166.78
+VE-10008,Aluminum 050,High quality aluminum for construction use,Nerolac,Nerolac-Aluminum-50,Pieces,Vehicles & Equipment,Material Handling,0,126.14
+VE-10009,ABC Dry Powder Fire Extinguisher 6 kg,"Portable ABC dry powder extinguisher for Class A, B and C fire risks.",NAFFCO,ABC-6KG,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,1850.00
+VE-10010,ABC Dry Powder Fire Extinguisher 9 kg,Portable ABC dry powder extinguisher for larger fire-risk areas.,NAFFCO,ABC-9KG,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,2450.00
+VE-10011,CO2 Fire Extinguisher 4.5 kg,Carbon dioxide extinguisher intended for suitable electrical and flammable-liquid fire risks.,SFFECO,CO2-4.5KG,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,3200.00
+VE-10005,Cement 002,High quality cement for construction use,JSW,JSW-Cement-2,Bag,Vehicles & Equipment,Fire Water Jockey Pump,0,477.58
+VE-10012,Fire Hose Reel 30 m,Wall-mounted fire hose reel assembly for first-aid firefighting.,NAFFCO,FHR-30M,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,14500.00
+VE-10013,Fire Hose Reel Nozzle,Shut-off nozzle for a compatible fire hose reel hose.,NAFFCO,FHR-NZ-25,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,650.00
+VE-10014,Fire Hose Reel Cabinet,Cabinet enclosure for a fire hose reel assembly.,NAFFCO,FHR-CAB-STD,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,5200.00
+VE-10016,Jockey Pump 10 GPM,Pressure-maintenance pump for a fire protection water network.,Grundfos,JP-10GPM,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,28500.00
+VE-10018,Fire Pump Controller Panel,Controller panel for monitoring and operating a compatible fire pump system.,NAFFCO,FPC-CTRL-STD,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,42000.00
+FS-14,Firestop Mortar 20 kg Bag,Cementitious firestop compound for sealing larger service openings in rated barriers.,Promat,PROMASTOP-MORTAR-20KG,Bag,Fire Stopping,Firestop Mortar,0,1850.00
+FS-15,Firestop Intumescent Pipe Collar 110 mm,Intumescent collar for protecting approved combustible pipe penetrations through fire-rated barriers.,Hilti,CFS-C P 110,Pieces,Fire Stopping,Firestop Intumescent Collar,0,1750.00
+FS-16,Firestop Intumescent Pipe Collar 160 mm,Intumescent collar for approved larger-diameter combustible pipe penetrations.,3M,CP-643N-160,Pieces,Fire Stopping,Firestop Intumescent Collar,0,2450.00
+FS-19,Firestop Putty Stick,Moldable fire-resistant putty for sealing approved small penetrations and openings.,Hilti,CFS-P BA,Pieces,Fire Stopping,Firestop Putty Pads,0,750.00
+FS-21,Firestop Mortar 10 kg Bag,Small-pack firestop mortar for sealing service penetrations in fire-rated construction.,Promat,PROMASTOP-MORTAR-10KG,Bag,Fire Stopping,Firestop Mortar,0,1100.00
+VE-10020,,Electric jockey pump for maintaining pressure in the fire protection sprinkler and hydrant system.,Toyota,JPM-10GPM-8BAR,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,4500.00
+BW-10010,U-Type / Cut Wire,,Sika,BW-U-2000,Meters,Binding Wires,Black Annealed Wire,0,100.00
+BW-10012,Galvanized iron 24,,Jindal,GEN100,Pieces,Binding Wires,Galvanized Iron (GI) Wire,0,
+MB-40007,AAC Blocks & Fly Ash Blocks,,Local Precast Supplier,MBA-BF-01,Pieces,Masonry & Blocks,AAC Blocks,0,
+PC-100007,Chemical Pour,,Al Jazeera Steel,N/A,Bag,Paints & Chemicals,Metal Primer,0,21.00
+VE-10021,Black Steel Fire Sprinkler Pipe 1 in,Schedule 40 black steel pipe for fire sprinkler branch lines.,Victaulic,FP-BSP-1IN,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,8.50
+VE-10023,Black Steel Fire Sprinkler Pipe 4 in,Steel pipe for main fire sprinkler distribution.,Wheatland,FP-BSP-4IN,ft,Vehicles & Equipment,Fire Water Jockey Pump,0,32.00
+VE-10024,Grooved 90 Degree Elbow 2 in,Grooved elbow for changing direction in fire protection pipework.,Victaulic,FP-GE-90-2IN,ft,Vehicles & Equipment,Fire Water Jockey Pump,0,18.00
+VE-10027,Threaded Reducer 2 in x 1 in,Reducer for connecting different pipe sizes.,Anvil,FP-TR-2X1,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,7.25
+VE-10028,Pipe Flange 4 in,Flange for fire pump or pipe connection where specified.,Anvil,FP-FLG-4IN,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,29.00
+VE-10029,Upright Sprinkler Head 5.6K,Upright automatic sprinkler head for approved areas.,Reliable,FP-SP-U-56,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,18.50
+VE-10030,Pendent Sprinkler Head 5.6K,Pendent automatic sprinkler head for ceiling installation.,Reliable,FP-SP-P-56,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,19.00
+VE-10031,Sidewall Sprinkler Head 5.6K,Sidewall sprinkler for locations approved by the fire protection design.,Reliable,FP-SP-SW-56,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,27.00
+VE-10032,Sprinkler Flexible Drop Assembly,Flexible sprinkler connection assembly for approved ceiling applications.,Victaulic,FP-FLEX-DROP,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,42.00
+VE-10033,Sprinkler Escutcheon Plate,Trim plate for sprinkler penetrations at finished ceilings.,Reliable,FP-ESC-STD,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,3.50
+VE-10036,Alarm Check Valve Assembly 4 in,Alarm check valve assembly for wet-pipe sprinkler system.,Reliable,FP-ACV-4IN,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,1250.00
+VE-10042,Fire Department Connection 4 in,Fire department connection for fire service access.,Elkhart Brass,FP-FDC-4IN,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,425.00
+VE-10043,Fire Hose Cabinet Assembly,Cabinet assembly for approved fire hose equipment.,Larsen's,FP-HOSE-CAB,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,390.00
+VE-10044,Fire Hose Reel Assembly,Hose reel assembly for locations requiring this system.,Potter Roemer,FP-HOSE-REEL,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,285.00
+VE-10034,Butterfly Valve 4 in Supervisory,Supervised butterfly valve for fire protection distribution.,Victaulic,FP-BFV-4IN,each,Vehicles & Equipment,Fire Water Jockey Pump,0,185.00
+VE-10039,Electric Fire Pump Assembly,Electric motor-driven fire pump package for the designed demand.,Peerless,FP-PUMP-ELEC,set,Vehicles & Equipment,Fire Water Jockey Pump,0,18500.00
+VE-10040,Jockey Pump Assembly,Pressure maintenance pump for the fire protection system.,Grundfos,FP-JOCKEY,set,Vehicles & Equipment,Fire Water Jockey Pump,0,3200.00
+VE-10041,Fire Pump Controller,Controller for the electric fire pump driver.,Tornatech,FP-CONTROL-E,each,Vehicles & Equipment,Fire Water Jockey Pump,0,7800.00
+VE-10035,Check Valve 4 in,Check valve for fire water piping.,NIBCO,FP-CV-4IN,each,Vehicles & Equipment,Fire Water Jockey Pump,0,240.00
+VE-10037,Water Flow Switch,Water flow switch for sprinkler system alarm monitoring.,Potter,FP-FLOW-SW,each,Vehicles & Equipment,Fire Water Jockey Pump,0,95.00
+VE-10038,Valve Supervisory Switch,Supervisory switch to monitor control valve position.,Potter,FP-TAMPER-SW,each,Vehicles & Equipment,N/A,0,72.00
+VE-10045,ABC Dry Chemical Fire Extinguisher 10 lb,Portable ABC dry chemical extinguisher for designated areas.,Amerex,FP-EXT-ABC10,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,85.00
+VE-10047,Seismic Brace Kit,Brace kit for fire protection piping where required by design.,Tolco,FP-SEISMIC-KIT,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,38.00
+VE-10048,Threaded Rod 3/8 in,Threaded rod for pipe support assemblies.,Unistrut,FP-ROD-3/8,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,1.20
+VE-10049,Concrete Anchor 3/8 in,Mechanical anchor for approved support attachment locations.,Hilti,FP-ANCHOR-3/8,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,1.85
+VE-10050,Addressable Monitor Module,Monitor module for interfacing sprinkler supervisory signals with fire alarm.,Notifier,FP-MON-MOD,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,68.00
+VE-10051,Fire Alarm Control Relay Module,Control relay module for approved fire protection interface functions.,Notifier,FP-CTRL-MOD,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,75.00
+VE-10052,Fire Alarm Cable 2 Core,Cable for fire alarm interface circuits where specified.,Belden,FP-FA-CBL-2C,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,0.85
+VE-10053,Pressure Gauge 0-300 PSI,Pressure gauge for system testing and monitoring.,Ashcroft,FP-GAUGE-300,Numbers,Vehicles & Equipment,Fire Water Jockey Pump,0,42.00
+VE-10022,Black Steel Fire Sprinkler Pipe 2 in,Schedule 40 black steel pipe for sprinkler distribution.,Victaulic,FP-BSP-2IN,ft,Vehicles & Equipment,Fire Water Jockey Pump,0,15.75
+VE-10025,Grooved Tee 2 in,Grooved tee for branch connections.,Victaulic,FP-GT-2IN,each,Vehicles & Equipment,Fire Water Jockey Pump,0,24.00
+VE-10026,Grooved Coupling 4 in,Rigid grooved coupling for joining fire protection pipe.,Victaulic,FP-GC-4IN,each,Vehicles & Equipment,Fire Water Jockey Pump,0,21.50
+VE-10046,Clevis Pipe Hanger 2 in,Clevis hanger for supporting fire protection piping.,Anvil,FP-HGR-2IN,each,Vehicles & Equipment,Fire Water Jockey Pump,0,4.25
+VE-10054,Test and Drain Valve 1 in,Test and drain valve assembly for sprinkler zone testing.,AGF,FP-TEST-DRAIN,each,Vehicles & Equipment,Fire Water Jockey Pump,0,115.00
+EM-70006,Steel Bar 001,High quality steel bar for construction use,generic,Tata-SteelBar-1,Pieces,Electrical Materials,Copper Power Cables,0,203.96
+EM-70007,Cement 002,High quality cement for construction use,generic,JSW-Cement-2,Bag,Electrical Materials,Copper Power Cables,0,359.02
+EM-70008,Brick 003,High quality brick for construction use,generic,Ultratech-Brick-3,Pieces,Electrical Materials,Switches & Sockets,0,281.91
+EM-70009,Pipe 004,High quality pipe for construction use,generic,ACC-Pipe-4,Pieces,Electrical Materials,Copper Power Cables,0,509.02
+EM-70010,Wire 005,High quality wire for construction use,generic,Birla-Wire-5,Meters,Electrical Materials,Copper Power Cables,0,367.69
+EM-70011,Paint 006,High quality paint for construction use,generic,Havells-Paint-6,Days,Electrical Materials,Switches & Sockets,0,213.52
+VE-10061,Fire Water Jockey Pump 5 HP,Electric jockey pump for fire water pressure maintenance,generic,JP-5HP,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,58000.00
+VE-10062,Fire Hose Reel Assembly 25 mm x 30 m,Wall mounted hose reel assembly for fire protection,generic,HR-2530,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,7500.00
+VE-10063,ABC Fire Extinguisher 6 kg,Portable dry powder fire extinguisher,generic,ABC-6KG,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,2400.00
+PD-60017,Water system valve - DN25 - AVK,Water system valve - DN25 - AVK,AVK,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50010,Porcelain floor tile - 300 x 300 mm - Saudi Ceramics,Porcelain floor tile - 300 x 300 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50011,Ceramic wall tile - 200 x 300 mm - Kajaria,Ceramic wall tile - 200 x 300 mm - Kajaria,Kajaria,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50012,Natural marble slab - 20 mm polished - Levantina,Natural marble slab - 20 mm polished - Levantina,Levantina,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50013,Tile installation compound - White adhesive - Weber,Tile installation compound - White adhesive - Weber,Weber,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40012,Hollow concrete masonry block - 100 mm - Masa,Hollow concrete masonry block - 100 mm - Masa,Masa,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40013,Solid concrete masonry block - 100 mm - Al Manaratain,Solid concrete masonry block - 100 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40014,Autoclaved aerated concrete block - 75 mm - H+H,Autoclaved aerated concrete block - 75 mm - H+H,H+H,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40015,Premixed cement mortar - M5 - Sika,Premixed cement mortar - M5 - Sika,Sika,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30010,Washed construction sand - Fine - RAK Rock,Washed construction sand - Fine - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30011,Crushed stone aggregate - 10 mm - RAK Rock,Crushed stone aggregate - 10 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30012,Graded crushed road base - 0-20 mm - RAK Rock,Graded crushed road base - 0-20 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30013,Selected granular fill - 0-10 mm - Al Jaber,Selected granular fill - 0-10 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20014,Deformed reinforcement bar - 8 mm - Hadeed,Deformed reinforcement bar - 8 mm - Hadeed,Hadeed,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20015,Structural steel section - IPE 100 - Hadeed,Structural steel section - IPE 100 - Hadeed,Hadeed,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20016,Carbon steel pipe - DN25 - Tenaris,Carbon steel pipe - DN25 - Tenaris,Tenaris,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20017,Aluminium extrusion profile - 25 x 25 mm - Gulf Extrusions,Aluminium extrusion profile - 25 x 25 mm - Gulf Extrusions,Gulf Extrusions,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10009,Bagged hydraulic cement - OPC 42.5 - Saudi Cement,Bagged hydraulic cement - OPC 42.5 - Saudi Cement,Saudi Cement,,Bag,Cement & Concrete,Cement,0,0.00
+SM-20008,MS Black Steel Pipe 80 mm,Mild steel pipe for fire water distribution,generic,MSP-80,Meters,Steel & Metal,Steel Pipes,0,850.00
+EM-70014,Fire Resistant Copper Power Cable 2.5 sq mm,Copper power cable for fire alarm panel supply,generic,FRPC-2.5,Meters,Electrical Materials,Copper Power Cables,0,95.00
+SM-20009,MS Black Steel Pipe 100 mm,Mild steel pipe for fire water distribution main,generic,MSP-100,Meters,Steel & Metal,Steel Pipes,0,1150.00
+EM-70015,GI Electrical Conduit 25 mm,Galvanized steel conduit for fire alarm power cable routing,generic,GIC-25,Meters,Electrical Materials,Electrical Conduits,0,85.00
+EM-70016,Perforated GI Cable Tray 100 mm,Perforated metal cable tray for electrical cable support,generic,CT-100,Meters,Electrical Materials,Cable Trays,0,380.00
+PD-60004,Grooved Butterfly Valve 100 mm,Isolation valve for fire water distribution piping,generic,BFV-100,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,8450.00
+PD-60005,Grooved Check Valve 100 mm,Non-return valve for fire water piping,generic,CV-100,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,7800.00
+PD-60006,Rigid Grooved Coupling 80 mm,Rigid mechanical coupling for grooved steel pipes,generic,GC-80,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,580.00
+PD-60007,Grooved 90 Degree Elbow 80 mm,90 degree pipe direction change fitting,generic,GE-80-90,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,820.00
+PD-60008,Grooved Equal Tee 100 mm,Equal tee for branching fire water pipework,generic,GT-100,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,1450.00
+PD-60009,Pendent Fire Sprinkler 68 C,Automatic pendent sprinkler for wet pipe suppression systems,generic,PS-68,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,420.00
+EM-70017,Fire Alarm Manual Call Point,Manual activation device for fire alarm system,generic,MCP-01,Pieces,Electrical Materials,Switches & Sockets,0,1150.00
+FS-22,Firestop Mortar 20 kg,Mortar for passive fire protection at service penetrations,generic,FSM-20,Bag,Fire Stopping,Firestop Mortar,0,2850.00
+FS-23,Firestop Sealant 310 ml,Sealant for passive fire protection at service penetrations,generic,FSS-310,Pieces,Fire Stopping,Firestop Sealant,0,680.00
+FS-24,Firestop Intumescent Collar 110 mm,Intumescent collar for plastic pipe penetrations,generic,FSC-110,Pieces,Fire Stopping,Firestop Intumescent Collar,0,1650.00
+FS-25,Firestop Intumescent Wrap Strip 50 mm,Intumescent wrap strip for service penetrations,generic,FSW-50,Meters,Fire Stopping,Firestop Wrap Strip,0,550.00
+FS-26,Firestop Putty Pad 170 x 170 mm,Moldable putty pads for electrical box penetrations,generic,FSP-170,Pieces,Fire Stopping,Firestop Putty Pads,0,420.00
+VE-10064,Material handling forklift - 1.5 tonne - Toyota,Material handling forklift - 1.5 tonne - Toyota,Toyota,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+FS-27,Firestop mortar - 10 kg - Hilti,Firestop mortar - 10 kg - Hilti,Hilti,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-29,Intumescent pipe collar - 32 mm - Hilti,Intumescent pipe collar - 32 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-31,Firestop electrical box putty pad - 100 x 100 mm - Hilti,Firestop electrical box putty pad - 100 x 100 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100010,Protective metal primer - 1 L - Jotun,Protective metal primer - 1 L - Jotun,Jotun,,Bag,Paints & Chemicals,Metal Primer,0,0.00
+WI-90006,Waterproofing sheet membrane - 1.2 mm - Soprema,Waterproofing sheet membrane - 1.2 mm - Soprema,Soprema,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90008,Thermal insulation board - 25 mm - Kingspan,Thermal insulation board - 25 mm - Kingspan,Kingspan,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+HV-80006,Galvanized steel duct section - 100 mm - Ductmate,Galvanized steel duct section - 100 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80008,Supply air diffuser - 150 x 150 mm - TROX,Supply air diffuser - 150 x 150 mm - TROX,TROX,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+EM-70018,Copper power cable - 2.5 mm2 - Ducab,Copper power cable - 2.5 mm2 - Ducab,Ducab,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70021,Wiring accessory - 1 gang switch - Schneider Electric,Wiring accessory - 1 gang switch - Schneider Electric,Schneider Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60011,PPR water supply pipe - 20 mm - Aquatherm,PPR water supply pipe - 20 mm - Aquatherm,Aquatherm,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60013,Water system valve - DN25 - Crane,Water system valve - DN25 - Crane,Crane,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50006,Porcelain floor tile - 300 x 300 mm - RAK Ceramics,Porcelain floor tile - 300 x 300 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50009,Tile installation compound - White adhesive - Mapei,Tile installation compound - White adhesive - Mapei,Mapei,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40008,Hollow concrete masonry block - 100 mm - Ducon,Hollow concrete masonry block - 100 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40009,Solid concrete masonry block - 100 mm - Ducon,Solid concrete masonry block - 100 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40010,Autoclaved aerated concrete block - 75 mm - Xella,Autoclaved aerated concrete block - 75 mm - Xella,Xella,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40011,Premixed cement mortar - M5 - Weber,Premixed cement mortar - M5 - Weber,Weber,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30006,Washed construction sand - Fine - Stevin Rock,Washed construction sand - Fine - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30007,Crushed stone aggregate - 10 mm - Stevin Rock,Crushed stone aggregate - 10 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30008,Graded crushed road base - 0-20 mm - Stevin Rock,Graded crushed road base - 0-20 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30009,Selected granular fill - 0-10 mm - Stevin Rock,Selected granular fill - 0-10 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20010,Deformed reinforcement bar - 8 mm - EMSTEEL,Deformed reinforcement bar - 8 mm - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20011,Structural steel section - IPE 100 - EMSTEEL,Structural steel section - IPE 100 - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20012,Carbon steel pipe - DN25 - Jindal SAW,Carbon steel pipe - DN25 - Jindal SAW,Jindal SAW,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20013,Aluminium extrusion profile - 25 x 25 mm - Hydro,Aluminium extrusion profile - 25 x 25 mm - Hydro,Hydro,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10006,Bagged hydraulic cement - OPC 42.5 - UltraTech,Bagged hydraulic cement - OPC 42.5 - UltraTech,Ultratech,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10007,Ready mix concrete - C20/25 - Unibeton,Ready mix concrete - C20/25 - Unibeton,Unibeton,,Bag,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10008,Concrete admixture - Water reducer - Sika,Concrete admixture - Water reducer - Sika,Sika,,Millilitre,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10015,Black annealed tying wire - 0.9 mm - Tata Wiron,Black annealed tying wire - 0.9 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10016,Galvanized steel wire - 0.8 mm - Tata Wiron,Galvanized steel wire - 0.8 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10068,Material handling forklift - 1.5 tonne - Hyster,Material handling forklift - 1.5 tonne - Hyster,Hyster,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10069,Vertical multistage jockey pump - 2 m3/h - Wilo,Vertical multistage jockey pump - 2 m3/h - Wilo,Wilo,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10070,Fire hose reel assembly - 19 mm x 20 m - SFFECO,Fire hose reel assembly - 19 mm x 20 m - SFFECO,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10071,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO,SFFECO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-32,Firestop mortar - 10 kg - Promat,Firestop mortar - 10 kg - Promat,Promat,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-33,Firestop joint sealant - 300 mL - 3M,Firestop joint sealant - 300 mL - 3M,3M,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-34,Intumescent pipe collar - 32 mm - Promat,Intumescent pipe collar - 32 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-35,Intumescent pipe wrap strip - 40 mm - Promat,Intumescent pipe wrap strip - 40 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-36,Firestop electrical box putty pad - 100 x 100 mm - 3M,Firestop electrical box putty pad - 100 x 100 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100012,Interior emulsion paint - White - National Paints,Interior emulsion paint - White - National Paints,National Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100013,Exterior weather resistant paint - White - National Paints,Exterior weather resistant paint - White - National Paints,National Paints,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100014,Protective metal primer - 1 L - Hempel,Protective metal primer - 1 L - Hempel,Hempel,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100015,Concrete curing compound - 5 L - Fosroc,Concrete curing compound - 5 L - Fosroc,Fosroc,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90010,Waterproofing sheet membrane - 1.2 mm - Sika,Waterproofing sheet membrane - 1.2 mm - Sika,Sika,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90011,Liquid applied waterproofing coating - 5 kg - Fosroc,Liquid applied waterproofing coating - 5 kg - Fosroc,Fosroc,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90012,Thermal insulation board - 25 mm - Rockwool,Thermal insulation board - 25 mm - Rockwool,Rockwool,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90013,Construction joint sealant - White - Dow,Construction joint sealant - White - Dow,Dow,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80010,Galvanized steel duct section - 100 mm - Lindab,Galvanized steel duct section - 100 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80011,HVAC duct insulation - 13 mm - K-Flex,HVAC duct insulation - 13 mm - K-Flex,K-Flex,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80012,Supply air diffuser - 150 x 150 mm - Price Industries,Supply air diffuser - 150 x 150 mm - Price Industries,Price Industries,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80013,ACR copper tube - 1/4 in - KME,ACR copper tube - 1/4 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70022,Copper power cable - 2.5 mm2 - Riyadh Cables,Copper power cable - 2.5 mm2 - Riyadh Cables,Riyadh Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70023,Electrical conduit - 20 mm - Schneider Electric,Electrical conduit - 20 mm - Schneider Electric,Schneider Electric,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70024,Metal cable tray - 100 mm - Legrand,Metal cable tray - 100 mm - Legrand,Legrand,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70025,Wiring accessory - 1 gang switch - Legrand,Wiring accessory - 1 gang switch - Legrand,Legrand,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60014,uPVC drainage pipe - 32 mm - Marley,uPVC drainage pipe - 32 mm - Marley,Marley,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60015,PPR water supply pipe - 20 mm - Wavin,PPR water supply pipe - 20 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60016,HDPE pressure pipe - 32 mm - Wavin,HDPE pressure pipe - 32 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+CC-10010,Ready mix concrete - C20/25 - CEMEX,Ready mix concrete - C20/25 - CEMEX,CEMEX,,Bag,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10011,Concrete admixture - Water reducer - Fosroc,Concrete admixture - Water reducer - Fosroc,Fosroc,,Metric Ton,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10017,Black annealed tying wire - 1.0 mm - Bekaert,Black annealed tying wire - 1.0 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10018,Galvanized steel wire - 1.0 mm - Bekaert,Galvanized steel wire - 1.0 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10072,Material handling forklift - 1.5 tonne - Jungheinrich,Material handling forklift - 1.5 tonne - Jungheinrich,Jungheinrich,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10073,Vertical multistage jockey pump - 2 m3/h - KSB,Vertical multistage jockey pump - 2 m3/h - KSB,KSB,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10074,Fire hose reel assembly - 19 mm x 25 m - NAFFCO,Fire hose reel assembly - 19 mm x 25 m - NAFFCO,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10075,ABC dry powder extinguisher 6 kg - 6 kg - Amerex,ABC dry powder extinguisher 6 kg - 6 kg - Amerex,Amerex,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-37,Firestop mortar - 10 kg - Sika,Firestop mortar - 10 kg - Sika,Sika,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-38,Firestop joint sealant - 300 mL - Sika,Firestop joint sealant - 300 mL - Sika,Sika,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-39,Intumescent pipe collar - 40 mm - Hilti,Intumescent pipe collar - 40 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-40,Intumescent pipe wrap strip - 40 mm - 3M,Intumescent pipe wrap strip - 40 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-41,Firestop electrical box putty pad - 100 x 100 mm - Promat,Firestop electrical box putty pad - 100 x 100 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100016,Interior emulsion paint - White - Dulux,Interior emulsion paint - White - Dulux,Dulux,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100017,Exterior weather resistant paint - White - Dulux,Exterior weather resistant paint - White - Dulux,Dulux,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100018,Protective metal primer - 1 L - International,Protective metal primer - 1 L - International,International,,Days,Paints & Chemicals,Metal Primer,0,0.00
+PC-100019,Concrete curing compound - 5 L - Mapei,Concrete curing compound - 5 L - Mapei,Mapei,,Kilogram,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90014,Waterproofing sheet membrane - 1.2 mm - Index,Waterproofing sheet membrane - 1.2 mm - Index,Index,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90015,Liquid applied waterproofing coating - 5 kg - Mapei,Liquid applied waterproofing coating - 5 kg - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90016,Thermal insulation board - 25 mm - Knauf Insulation,Thermal insulation board - 25 mm - Knauf Insulation,Knauf Insulation,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90017,Construction joint sealant - White - Bostik,Construction joint sealant - White - Bostik,Bostik,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80014,Galvanized steel duct section - 125 mm - Ductmate,Galvanized steel duct section - 125 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80015,HVAC duct insulation - 13 mm - Knauf Insulation,HVAC duct insulation - 13 mm - Knauf Insulation,Knauf Insulation,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80016,Supply air diffuser - 150 x 150 mm - Nailor,Supply air diffuser - 150 x 150 mm - Nailor,Nailor,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80017,ACR copper tube - 3/8 in - Mueller Streamline,ACR copper tube - 3/8 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70026,Copper power cable - 2.5 mm2 - Elsewedy Electric,Copper power cable - 2.5 mm2 - Elsewedy Electric,Elsewedy Electric,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70027,Electrical conduit - 20 mm - Atkore,Electrical conduit - 20 mm - Atkore,Atkore,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70028,Metal cable tray - 100 mm - Eaton,Metal cable tray - 100 mm - Eaton,Eaton,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70029,Wiring accessory - 1 gang switch - ABB,Wiring accessory - 1 gang switch - ABB,ABB,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60018,uPVC drainage pipe - 32 mm - National Plastic,uPVC drainage pipe - 32 mm - National Plastic,National Plastic,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60019,PPR water supply pipe - 20 mm - FV Plast,PPR water supply pipe - 20 mm - FV Plast,FV Plast,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60020,HDPE pressure pipe - 32 mm - Aliaxis,HDPE pressure pipe - 32 mm - Aliaxis,Aliaxis,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60021,Water system valve - DN25 - KITZ,Water system valve - DN25 - KITZ,KITZ,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50014,Porcelain floor tile - 300 x 300 mm - Marazzi,Porcelain floor tile - 300 x 300 mm - Marazzi,Marazzi,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50015,Ceramic wall tile - 200 x 300 mm - Saudi Ceramics,Ceramic wall tile - 200 x 300 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50016,Natural marble slab - 20 mm polished - Margraf,Natural marble slab - 20 mm polished - Margraf,Margraf,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50017,Tile installation compound - White adhesive - Laticrete,Tile installation compound - White adhesive - Laticrete,Laticrete,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40016,Hollow concrete masonry block - 100 mm - Al Manaratain,Hollow concrete masonry block - 100 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40017,Solid concrete masonry block - 100 mm - Emirates Blocks,Solid concrete masonry block - 100 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40018,Autoclaved aerated concrete block - 75 mm - ACICO,Autoclaved aerated concrete block - 75 mm - ACICO,ACICO,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40019,Premixed cement mortar - M5 - Mapei,Premixed cement mortar - M5 - Mapei,Mapei,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30014,Washed construction sand - Fine - Al Jaber,Washed construction sand - Fine - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30015,Crushed stone aggregate - 10 mm - Al Jaber,Crushed stone aggregate - 10 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30016,Graded crushed road base - 0-20 mm - Al Jaber,Graded crushed road base - 0-20 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30017,Selected granular fill - 0-10 mm - Qatar Primary Materials Company,Selected granular fill - 0-10 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20018,Deformed reinforcement bar - 8 mm - Qatar Steel,Deformed reinforcement bar - 8 mm - Qatar Steel,Qatar Steel,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20019,Structural steel section - IPE 100 - ArcelorMittal,Structural steel section - IPE 100 - ArcelorMittal,ArcelorMittal,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20020,Carbon steel pipe - DN25 - Vallourec,Carbon steel pipe - DN25 - Vallourec,Vallourec,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20021,Aluminium extrusion profile - 25 x 25 mm - Balexco,Aluminium extrusion profile - 25 x 25 mm - Balexco,Balexco,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10012,Bagged hydraulic cement - OPC 42.5 - Raysut Cement,Bagged hydraulic cement - OPC 42.5 - Raysut Cement,Raysut Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10013,Ready mix concrete - C20/25 - Readymix Abu Dhabi,Ready mix concrete - C20/25 - Readymix Abu Dhabi,Readymix Abu Dhabi,,Litre,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10014,Concrete admixture - Water reducer - Mapei,Concrete admixture - Water reducer - Mapei,Mapei,,Numbers,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10019,Black annealed tying wire - 1.0 mm - Tata Wiron,Black annealed tying wire - 1.0 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10020,Galvanized steel wire - 1.0 mm - Tata Wiron,Galvanized steel wire - 1.0 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10076,Material handling forklift - 1.5 tonne - Crown,Material handling forklift - 1.5 tonne - Crown,Crown,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10077,Vertical multistage jockey pump - 2 m3/h - Lowara,Vertical multistage jockey pump - 2 m3/h - Lowara,Lowara,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10078,Fire hose reel assembly - 19 mm x 25 m - SFFECO,Fire hose reel assembly - 19 mm x 25 m - SFFECO,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10079,ABC dry powder extinguisher 6 kg - 6 kg - Gloria,ABC dry powder extinguisher 6 kg - 6 kg - Gloria,Gloria,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-42,Firestop mortar - 10 kg - Fosroc,Firestop mortar - 10 kg - Fosroc,Fosroc,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-43,Firestop joint sealant - 300 mL - Promat,Firestop joint sealant - 300 mL - Promat,Promat,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-44,Intumescent pipe collar - 40 mm - Promat,Intumescent pipe collar - 40 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-45,Intumescent pipe wrap strip - 40 mm - Rockwool,Intumescent pipe wrap strip - 40 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-46,Firestop electrical box putty pad - 100 x 100 mm - Rockwool,Firestop electrical box putty pad - 100 x 100 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100020,Interior emulsion paint - White - Asian Paints,Interior emulsion paint - White - Asian Paints,Asian Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100021,Exterior weather resistant paint - White - Asian Paints,Exterior weather resistant paint - White - Asian Paints,Asian Paints,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100022,Protective metal primer - 1 L - PPG,Protective metal primer - 1 L - PPG,PPG,,Kilogram,Paints & Chemicals,Metal Primer,0,0.00
+PC-100023,Concrete curing compound - 5 L - Master Builders Solutions,Concrete curing compound - 5 L - Master Builders Solutions,Master Builders Solutions,,Numbers,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90018,Waterproofing sheet membrane - 1.2 mm - Polybit,Waterproofing sheet membrane - 1.2 mm - Polybit,Polybit,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90019,Liquid applied waterproofing coating - 5 kg - Weber,Liquid applied waterproofing coating - 5 kg - Weber,Weber,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90020,Thermal insulation board - 25 mm - Owens Corning,Thermal insulation board - 25 mm - Owens Corning,Owens Corning,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90021,Construction joint sealant - White - Mapei,Construction joint sealant - White - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80018,Galvanized steel duct section - 125 mm - Lindab,Galvanized steel duct section - 125 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80019,HVAC duct insulation - 13 mm - Rockwool,HVAC duct insulation - 13 mm - Rockwool,Rockwool,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80020,Supply air diffuser - 150 x 150 mm - Systemair,Supply air diffuser - 150 x 150 mm - Systemair,Systemair,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80021,ACR copper tube - 3/8 in - KME,ACR copper tube - 3/8 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70030,Copper power cable - 2.5 mm2 - Oman Cables,Copper power cable - 2.5 mm2 - Oman Cables,Oman Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70031,Electrical conduit - 20 mm - Hager,Electrical conduit - 20 mm - Hager,Hager,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70032,Metal cable tray - 100 mm - Atkore,Metal cable tray - 100 mm - Atkore,Atkore,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70033,Wiring accessory - 1 gang switch - MK Electric,Wiring accessory - 1 gang switch - MK Electric,MK Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60022,uPVC drainage pipe - 32 mm - Hepworth,uPVC drainage pipe - 32 mm - Hepworth,Hepworth,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60023,PPR water supply pipe - 20 mm - Banninger,PPR water supply pipe - 20 mm - Banninger,Banninger,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60024,HDPE pressure pipe - 32 mm - Borouge,HDPE pressure pipe - 32 mm - Borouge,Borouge,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60025,Water system valve - DN25 - Victaulic,Water system valve - DN25 - Victaulic,Victaulic,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50018,Porcelain floor tile - 300 x 300 mm - Atlas Concorde,Porcelain floor tile - 300 x 300 mm - Atlas Concorde,Atlas Concorde,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50019,Ceramic wall tile - 200 x 300 mm - Porcelanosa,Ceramic wall tile - 200 x 300 mm - Porcelanosa,Porcelanosa,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50020,Natural marble slab - 20 mm polished - Marmi Bruno Zanet,Natural marble slab - 20 mm polished - Marmi Bruno Zanet,Marmi Bruno Zanet,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50021,Tile installation compound - White adhesive - Sika,Tile installation compound - White adhesive - Sika,Sika,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40020,Hollow concrete masonry block - 100 mm - Emirates Blocks,Hollow concrete masonry block - 100 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40021,Solid concrete masonry block - 100 mm - Al Amaar,Solid concrete masonry block - 100 mm - Al Amaar,Al Amaar,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40022,Autoclaved aerated concrete block - 75 mm - Biltech,Autoclaved aerated concrete block - 75 mm - Biltech,Biltech,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40023,Premixed cement mortar - M5 - Fosroc,Premixed cement mortar - M5 - Fosroc,Fosroc,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30018,Washed construction sand - Fine - Qatar Primary Materials Company,Washed construction sand - Fine - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30019,Crushed stone aggregate - 10 mm - Qatar Primary Materials Company,Crushed stone aggregate - 10 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30020,Graded crushed road base - 0-20 mm - Qatar Primary Materials Company,Graded crushed road base - 0-20 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30021,Selected granular fill - 0-10 mm - Al Rashed,Selected granular fill - 0-10 mm - Al Rashed,Al Rashed,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20022,Deformed reinforcement bar - 8 mm - Tata Tiscon,Deformed reinforcement bar - 8 mm - Tata Tiscon,Tata Tiscon,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20023,Structural steel section - IPE 100 - Tata Steel,Structural steel section - IPE 100 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20024,Carbon steel pipe - DN25 - Tata Steel,Carbon steel pipe - DN25 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20025,Aluminium extrusion profile - 25 x 25 mm - Emirates Extrusion,Aluminium extrusion profile - 25 x 25 mm - Emirates Extrusion,Emirates Extrusion,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10015,Bagged hydraulic cement - OPC 42.5 - Union Cement,Bagged hydraulic cement - OPC 42.5 - Union Cement,Union Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10016,Ready mix concrete - C20/25 - Saudi Readymix,Ready mix concrete - C20/25 - Saudi Readymix,Saudi Readymix,,Days,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10017,Concrete admixture - Water reducer - Master Builders Solutions,Concrete admixture - Water reducer - Master Builders Solutions,Master Builders Solutions,,Numbers,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10021,Black annealed tying wire - 1.2 mm - Bekaert,Black annealed tying wire - 1.2 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10022,Galvanized steel wire - 1.2 mm - Bekaert,Galvanized steel wire - 1.2 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10080,Material handling forklift - 2 tonne - Toyota,Material handling forklift - 2 tonne - Toyota,Toyota,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10081,Vertical multistage jockey pump - 3 m3/h - Grundfos,Vertical multistage jockey pump - 3 m3/h - Grundfos,Grundfos,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10082,Fire hose reel assembly - 19 mm x 30 m - NAFFCO,Fire hose reel assembly - 19 mm x 30 m - NAFFCO,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10083,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO - wall bracket kit,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO - wall bracket kit,NAFFCO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-47,Firestop mortar - 15 kg - Hilti,Firestop mortar - 15 kg - Hilti,Hilti,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-48,Firestop joint sealant - 310 mL - Hilti,Firestop joint sealant - 310 mL - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-49,Intumescent pipe collar - 50 mm - Hilti,Intumescent pipe collar - 50 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-50,Intumescent pipe wrap strip - 50 mm - Hilti,Intumescent pipe wrap strip - 50 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-51,Firestop electrical box putty pad - 150 x 150 mm - Hilti,Firestop electrical box putty pad - 150 x 150 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100024,Interior emulsion paint - Ivory - Jotun,Interior emulsion paint - Ivory - Jotun,Jotun,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100025,Exterior weather resistant paint - Ivory - Jotun,Exterior weather resistant paint - Ivory - Jotun,Jotun,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100026,Protective metal primer - 4 L - Jotun,Protective metal primer - 4 L - Jotun,Jotun,,Days,Paints & Chemicals,Metal Primer,0,0.00
+PC-100027,Concrete curing compound - 10 L - Sika,Concrete curing compound - 10 L - Sika,Sika,,Litre,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90022,Waterproofing sheet membrane - 1.5 mm - Soprema,Waterproofing sheet membrane - 1.5 mm - Soprema,Soprema,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90023,Liquid applied waterproofing coating - 10 kg - Sika,Liquid applied waterproofing coating - 10 kg - Sika,Sika,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90024,Thermal insulation board - 40 mm - Kingspan,Thermal insulation board - 40 mm - Kingspan,Kingspan,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90025,Construction joint sealant - Grey - Sika,Construction joint sealant - Grey - Sika,Sika,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80022,Galvanized steel duct section - 150 mm - Ductmate,Galvanized steel duct section - 150 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80023,HVAC duct insulation - 19 mm - Armacell,HVAC duct insulation - 19 mm - Armacell,Armacell,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80024,Supply air diffuser - 225 x 225 mm - TROX,Supply air diffuser - 225 x 225 mm - TROX,TROX,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80025,ACR copper tube - 1/2 in - Mueller Streamline,ACR copper tube - 1/2 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70034,Copper power cable - 4 mm2 - Ducab,Copper power cable - 4 mm2 - Ducab,Ducab,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70035,Electrical conduit - 25 mm - Legrand,Electrical conduit - 25 mm - Legrand,Legrand,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70036,Metal cable tray - 150 mm - OBO Bettermann,Metal cable tray - 150 mm - OBO Bettermann,OBO Bettermann,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70037,Wiring accessory - 2 gang switch - Schneider Electric,Wiring accessory - 2 gang switch - Schneider Electric,Schneider Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60026,uPVC drainage pipe - 40 mm - Wavin,uPVC drainage pipe - 40 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60027,PPR water supply pipe - 25 mm - Aquatherm,PPR water supply pipe - 25 mm - Aquatherm,Aquatherm,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60028,HDPE pressure pipe - 50 mm - GF Piping Systems,HDPE pressure pipe - 50 mm - GF Piping Systems,GF Piping Systems,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60029,Water system valve - DN40 - Crane,Water system valve - DN40 - Crane,Crane,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50022,Porcelain floor tile - 450 x 450 mm - RAK Ceramics,Porcelain floor tile - 450 x 450 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50023,Ceramic wall tile - 250 x 400 mm - RAK Ceramics,Ceramic wall tile - 250 x 400 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50024,Natural marble slab - 30 mm polished - Antolini,Natural marble slab - 30 mm polished - Antolini,Antolini,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50025,Tile installation compound - Grey adhesive - Mapei,Tile installation compound - Grey adhesive - Mapei,Mapei,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40024,Hollow concrete masonry block - 125 mm - Ducon,Hollow concrete masonry block - 125 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40025,Solid concrete masonry block - 125 mm - Ducon,Solid concrete masonry block - 125 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40026,Autoclaved aerated concrete block - 100 mm - Xella,Autoclaved aerated concrete block - 100 mm - Xella,Xella,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40027,Premixed cement mortar - M10 - Weber,Premixed cement mortar - M10 - Weber,Weber,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30022,Washed construction sand - Medium - Stevin Rock,Washed construction sand - Medium - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30023,Crushed stone aggregate - 14 mm - Stevin Rock,Crushed stone aggregate - 14 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30024,Graded crushed road base - 0-25 mm - Stevin Rock,Graded crushed road base - 0-25 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30025,Selected granular fill - 0-20 mm - Stevin Rock,Selected granular fill - 0-20 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20026,Deformed reinforcement bar - 10 mm - EMSTEEL,Deformed reinforcement bar - 10 mm - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20027,Structural steel section - IPE 200 - EMSTEEL,Structural steel section - IPE 200 - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20028,Carbon steel pipe - DN40 - Jindal SAW,Carbon steel pipe - DN40 - Jindal SAW,Jindal SAW,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20029,Aluminium extrusion profile - 40 x 40 mm - Hydro,Aluminium extrusion profile - 40 x 40 mm - Hydro,Hydro,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10018,Bagged hydraulic cement - OPC 52.5 - UltraTech,Bagged hydraulic cement - OPC 52.5 - UltraTech,Ultratech,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10019,Ready mix concrete - C25/30 - Unibeton,Ready mix concrete - C25/30 - Unibeton,Unibeton,,Kilogram,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10020,Concrete admixture - Superplasticizer - Sika,Concrete admixture - Superplasticizer - Sika,Sika,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10023,Black annealed tying wire - 1.2 mm - Tata Wiron,Black annealed tying wire - 1.2 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10024,Galvanized steel wire - 1.2 mm - Tata Wiron,Galvanized steel wire - 1.2 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10084,Material handling forklift - 2 tonne - Hyster,Material handling forklift - 2 tonne - Hyster,Hyster,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10085,Vertical multistage jockey pump - 3 m3/h - Wilo,Vertical multistage jockey pump - 3 m3/h - Wilo,Wilo,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10086,Fire hose reel assembly - 19 mm x 30 m - SFFECO,Fire hose reel assembly - 19 mm x 30 m - SFFECO,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10087,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO - floor stand kit,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO - floor stand kit,NAFFCO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-52,Firestop mortar - 15 kg - Promat,Firestop mortar - 15 kg - Promat,Promat,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-53,Firestop joint sealant - 310 mL - 3M,Firestop joint sealant - 310 mL - 3M,3M,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-54,Intumescent pipe collar - 50 mm - Promat,Intumescent pipe collar - 50 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-55,Intumescent pipe wrap strip - 50 mm - Promat,Intumescent pipe wrap strip - 50 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-56,Firestop electrical box putty pad - 150 x 150 mm - 3M,Firestop electrical box putty pad - 150 x 150 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100028,Interior emulsion paint - Ivory - National Paints,Interior emulsion paint - Ivory - National Paints,National Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100029,Exterior weather resistant paint - Ivory - National Paints,Exterior weather resistant paint - Ivory - National Paints,National Paints,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100030,Protective metal primer - 4 L - Hempel,Protective metal primer - 4 L - Hempel,Hempel,,Gram,Paints & Chemicals,Metal Primer,0,0.00
+PC-100031,Concrete curing compound - 10 L - Fosroc,Concrete curing compound - 10 L - Fosroc,Fosroc,,Kilogram,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90026,Waterproofing sheet membrane - 1.5 mm - Sika,Waterproofing sheet membrane - 1.5 mm - Sika,Sika,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90027,Liquid applied waterproofing coating - 10 kg - Fosroc,Liquid applied waterproofing coating - 10 kg - Fosroc,Fosroc,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90028,Thermal insulation board - 40 mm - Rockwool,Thermal insulation board - 40 mm - Rockwool,Rockwool,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90029,Construction joint sealant - Grey - Dow,Construction joint sealant - Grey - Dow,Dow,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80026,Galvanized steel duct section - 150 mm - Lindab,Galvanized steel duct section - 150 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80027,HVAC duct insulation - 19 mm - K-Flex,HVAC duct insulation - 19 mm - K-Flex,K-Flex,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80028,Supply air diffuser - 225 x 225 mm - Price Industries,Supply air diffuser - 225 x 225 mm - Price Industries,Price Industries,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80029,ACR copper tube - 1/2 in - KME,ACR copper tube - 1/2 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70038,Copper power cable - 4 mm2 - Riyadh Cables,Copper power cable - 4 mm2 - Riyadh Cables,Riyadh Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70039,Electrical conduit - 25 mm - Schneider Electric,Electrical conduit - 25 mm - Schneider Electric,Schneider Electric,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70040,Metal cable tray - 150 mm - Legrand,Metal cable tray - 150 mm - Legrand,Legrand,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70041,Wiring accessory - 2 gang switch - Legrand,Wiring accessory - 2 gang switch - Legrand,Legrand,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60030,uPVC drainage pipe - 40 mm - Marley,uPVC drainage pipe - 40 mm - Marley,Marley,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60031,PPR water supply pipe - 25 mm - Wavin,PPR water supply pipe - 25 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60032,HDPE pressure pipe - 50 mm - Wavin,HDPE pressure pipe - 50 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60033,Water system valve - DN40 - AVK,Water system valve - DN40 - AVK,AVK,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50026,Porcelain floor tile - 450 x 450 mm - Saudi Ceramics,Porcelain floor tile - 450 x 450 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50027,Ceramic wall tile - 250 x 400 mm - Kajaria,Ceramic wall tile - 250 x 400 mm - Kajaria,Kajaria,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50028,Natural marble slab - 30 mm polished - Levantina,Natural marble slab - 30 mm polished - Levantina,Levantina,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50029,Tile installation compound - Grey adhesive - Weber,Tile installation compound - Grey adhesive - Weber,Weber,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40028,Hollow concrete masonry block - 125 mm - Masa,Hollow concrete masonry block - 125 mm - Masa,Masa,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40029,Solid concrete masonry block - 125 mm - Al Manaratain,Solid concrete masonry block - 125 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40030,Autoclaved aerated concrete block - 100 mm - H+H,Autoclaved aerated concrete block - 100 mm - H+H,H+H,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40031,Premixed cement mortar - M10 - Sika,Premixed cement mortar - M10 - Sika,Sika,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30026,Washed construction sand - Medium - RAK Rock,Washed construction sand - Medium - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30027,Crushed stone aggregate - 14 mm - RAK Rock,Crushed stone aggregate - 14 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30028,Graded crushed road base - 0-25 mm - RAK Rock,Graded crushed road base - 0-25 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30029,Selected granular fill - 0-20 mm - Al Jaber,Selected granular fill - 0-20 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20030,Deformed reinforcement bar - 10 mm - Hadeed,Deformed reinforcement bar - 10 mm - Hadeed,Hadeed,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20031,Structural steel section - IPE 200 - Hadeed,Structural steel section - IPE 200 - Hadeed,Hadeed,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20032,Carbon steel pipe - DN40 - Tenaris,Carbon steel pipe - DN40 - Tenaris,Tenaris,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20033,Aluminium extrusion profile - 40 x 40 mm - Gulf Extrusions,Aluminium extrusion profile - 40 x 40 mm - Gulf Extrusions,Gulf Extrusions,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10021,Bagged hydraulic cement - OPC 52.5 - Saudi Cement,Bagged hydraulic cement - OPC 52.5 - Saudi Cement,Saudi Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10022,Ready mix concrete - C25/30 - CEMEX,Ready mix concrete - C25/30 - CEMEX,CEMEX,,Numbers,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10023,Concrete admixture - Superplasticizer - Fosroc,Concrete admixture - Superplasticizer - Fosroc,Fosroc,,Numbers,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10025,Black annealed tying wire - 1.4 mm - Bekaert,Black annealed tying wire - 1.4 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10026,Galvanized steel wire - 1.4 mm - Bekaert,Galvanized steel wire - 1.4 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10088,Material handling forklift - 2 tonne - Jungheinrich,Material handling forklift - 2 tonne - Jungheinrich,Jungheinrich,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10089,Vertical multistage jockey pump - 3 m3/h - KSB,Vertical multistage jockey pump - 3 m3/h - KSB,KSB,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10090,Fire hose reel assembly - 25 mm x 20 m - NAFFCO,Fire hose reel assembly - 25 mm x 20 m - NAFFCO,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10091,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO - weatherproof cabinet kit,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO - weatherproof cabinet kit,NAFFCO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-57,Firestop mortar - 15 kg - Sika,Firestop mortar - 15 kg - Sika,Sika,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-58,Firestop joint sealant - 310 mL - Sika,Firestop joint sealant - 310 mL - Sika,Sika,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-59,Intumescent pipe collar - 63 mm - Hilti,Intumescent pipe collar - 63 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-60,Intumescent pipe wrap strip - 50 mm - 3M,Intumescent pipe wrap strip - 50 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-61,Firestop electrical box putty pad - 150 x 150 mm - Promat,Firestop electrical box putty pad - 150 x 150 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100032,Interior emulsion paint - Ivory - Dulux,Interior emulsion paint - Ivory - Dulux,Dulux,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100033,Exterior weather resistant paint - Ivory - Dulux,Exterior weather resistant paint - Ivory - Dulux,Dulux,,Numbers,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100034,Protective metal primer - 4 L - International,Protective metal primer - 4 L - International,International,,Numbers,Paints & Chemicals,Metal Primer,0,0.00
+PC-100035,Concrete curing compound - 10 L - Mapei,Concrete curing compound - 10 L - Mapei,Mapei,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90030,Waterproofing sheet membrane - 1.5 mm - Index,Waterproofing sheet membrane - 1.5 mm - Index,Index,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90031,Liquid applied waterproofing coating - 10 kg - Mapei,Liquid applied waterproofing coating - 10 kg - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90032,Thermal insulation board - 40 mm - Knauf Insulation,Thermal insulation board - 40 mm - Knauf Insulation,Knauf Insulation,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90033,Construction joint sealant - Grey - Bostik,Construction joint sealant - Grey - Bostik,Bostik,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80030,Galvanized steel duct section - 160 mm - Ductmate,Galvanized steel duct section - 160 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80031,HVAC duct insulation - 19 mm - Knauf Insulation,HVAC duct insulation - 19 mm - Knauf Insulation,Knauf Insulation,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80032,Supply air diffuser - 225 x 225 mm - Nailor,Supply air diffuser - 225 x 225 mm - Nailor,Nailor,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80033,ACR copper tube - 5/8 in - Mueller Streamline,ACR copper tube - 5/8 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70042,Copper power cable - 4 mm2 - Elsewedy Electric,Copper power cable - 4 mm2 - Elsewedy Electric,Elsewedy Electric,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70043,Electrical conduit - 25 mm - Atkore,Electrical conduit - 25 mm - Atkore,Atkore,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70044,Metal cable tray - 150 mm - Eaton,Metal cable tray - 150 mm - Eaton,Eaton,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70045,Wiring accessory - 2 gang switch - ABB,Wiring accessory - 2 gang switch - ABB,ABB,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60034,uPVC drainage pipe - 40 mm - National Plastic,uPVC drainage pipe - 40 mm - National Plastic,National Plastic,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60035,PPR water supply pipe - 25 mm - FV Plast,PPR water supply pipe - 25 mm - FV Plast,FV Plast,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60036,HDPE pressure pipe - 50 mm - Aliaxis,HDPE pressure pipe - 50 mm - Aliaxis,Aliaxis,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60037,Water system valve - DN40 - KITZ,Water system valve - DN40 - KITZ,KITZ,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50030,Porcelain floor tile - 450 x 450 mm - Marazzi,Porcelain floor tile - 450 x 450 mm - Marazzi,Marazzi,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50031,Ceramic wall tile - 250 x 400 mm - Saudi Ceramics,Ceramic wall tile - 250 x 400 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50032,Natural marble slab - 30 mm polished - Margraf,Natural marble slab - 30 mm polished - Margraf,Margraf,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50033,Tile installation compound - Grey adhesive - Laticrete,Tile installation compound - Grey adhesive - Laticrete,Laticrete,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40032,Hollow concrete masonry block - 125 mm - Al Manaratain,Hollow concrete masonry block - 125 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40033,Solid concrete masonry block - 125 mm - Emirates Blocks,Solid concrete masonry block - 125 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40034,Autoclaved aerated concrete block - 100 mm - ACICO,Autoclaved aerated concrete block - 100 mm - ACICO,ACICO,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40035,Premixed cement mortar - M10 - Mapei,Premixed cement mortar - M10 - Mapei,Mapei,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30030,Washed construction sand - Medium - Al Jaber,Washed construction sand - Medium - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30031,Crushed stone aggregate - 14 mm - Al Jaber,Crushed stone aggregate - 14 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30032,Graded crushed road base - 0-25 mm - Al Jaber,Graded crushed road base - 0-25 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30033,Selected granular fill - 0-20 mm - Qatar Primary Materials Company,Selected granular fill - 0-20 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20034,Deformed reinforcement bar - 10 mm - Qatar Steel,Deformed reinforcement bar - 10 mm - Qatar Steel,Qatar Steel,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20035,Structural steel section - IPE 200 - ArcelorMittal,Structural steel section - IPE 200 - ArcelorMittal,ArcelorMittal,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20036,Carbon steel pipe - DN40 - Vallourec,Carbon steel pipe - DN40 - Vallourec,Vallourec,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20037,Aluminium extrusion profile - 40 x 40 mm - Balexco,Aluminium extrusion profile - 40 x 40 mm - Balexco,Balexco,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10024,Bagged hydraulic cement - OPC 52.5 - Raysut Cement,Bagged hydraulic cement - OPC 52.5 - Raysut Cement,Raysut Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10025,Ready mix concrete - C25/30 - Readymix Abu Dhabi,Ready mix concrete - C25/30 - Readymix Abu Dhabi,Readymix Abu Dhabi,,Numbers,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10026,Concrete admixture - Superplasticizer - Mapei,Concrete admixture - Superplasticizer - Mapei,Mapei,,Numbers,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10027,Black annealed tying wire - 1.4 mm - Tata Wiron,Black annealed tying wire - 1.4 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10028,Galvanized steel wire - 1.4 mm - Tata Wiron,Galvanized steel wire - 1.4 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10092,Material handling forklift - 2 tonne - Crown,Material handling forklift - 2 tonne - Crown,Crown,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10093,Vertical multistage jockey pump - 3 m3/h - Lowara,Vertical multistage jockey pump - 3 m3/h - Lowara,Lowara,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10094,Fire hose reel assembly - 25 mm x 20 m - SFFECO,Fire hose reel assembly - 25 mm x 20 m - SFFECO,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10095,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO - vehicle bracket kit,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO - vehicle bracket kit,NAFFCO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-62,Firestop mortar - 15 kg - Fosroc,Firestop mortar - 15 kg - Fosroc,Fosroc,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-63,Firestop joint sealant - 310 mL - Promat,Firestop joint sealant - 310 mL - Promat,Promat,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-64,Intumescent pipe collar - 63 mm - Promat,Intumescent pipe collar - 63 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-65,Intumescent pipe wrap strip - 50 mm - Rockwool,Intumescent pipe wrap strip - 50 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-66,Firestop electrical box putty pad - 150 x 150 mm - Rockwool,Firestop electrical box putty pad - 150 x 150 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100036,Interior emulsion paint - Ivory - Asian Paints,Interior emulsion paint - Ivory - Asian Paints,Asian Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100037,Exterior weather resistant paint - Ivory - Asian Paints,Exterior weather resistant paint - Ivory - Asian Paints,Asian Paints,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100038,Protective metal primer - 4 L - PPG,Protective metal primer - 4 L - PPG,PPG,,Numbers,Paints & Chemicals,Metal Primer,0,0.00
+PC-100039,Concrete curing compound - 10 L - Master Builders Solutions,Concrete curing compound - 10 L - Master Builders Solutions,Master Builders Solutions,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90034,Waterproofing sheet membrane - 1.5 mm - Polybit,Waterproofing sheet membrane - 1.5 mm - Polybit,Polybit,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90035,Liquid applied waterproofing coating - 10 kg - Weber,Liquid applied waterproofing coating - 10 kg - Weber,Weber,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90036,Thermal insulation board - 40 mm - Owens Corning,Thermal insulation board - 40 mm - Owens Corning,Owens Corning,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90037,Construction joint sealant - Grey - Mapei,Construction joint sealant - Grey - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80034,Galvanized steel duct section - 160 mm - Lindab,Galvanized steel duct section - 160 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80035,HVAC duct insulation - 19 mm - Rockwool,HVAC duct insulation - 19 mm - Rockwool,Rockwool,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80036,Supply air diffuser - 225 x 225 mm - Systemair,Supply air diffuser - 225 x 225 mm - Systemair,Systemair,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80037,ACR copper tube - 5/8 in - KME,ACR copper tube - 5/8 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70046,Copper power cable - 4 mm2 - Oman Cables,Copper power cable - 4 mm2 - Oman Cables,Oman Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70047,Electrical conduit - 25 mm - Hager,Electrical conduit - 25 mm - Hager,Hager,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70048,Metal cable tray - 150 mm - Atkore,Metal cable tray - 150 mm - Atkore,Atkore,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70049,Wiring accessory - 2 gang switch - MK Electric,Wiring accessory - 2 gang switch - MK Electric,MK Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60038,uPVC drainage pipe - 40 mm - Hepworth,uPVC drainage pipe - 40 mm - Hepworth,Hepworth,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60039,PPR water supply pipe - 25 mm - Banninger,PPR water supply pipe - 25 mm - Banninger,Banninger,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60040,HDPE pressure pipe - 50 mm - Borouge,HDPE pressure pipe - 50 mm - Borouge,Borouge,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60041,Water system valve - DN40 - Victaulic,Water system valve - DN40 - Victaulic,Victaulic,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50034,Porcelain floor tile - 450 x 450 mm - Atlas Concorde,Porcelain floor tile - 450 x 450 mm - Atlas Concorde,Atlas Concorde,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50035,Ceramic wall tile - 250 x 400 mm - Porcelanosa,Ceramic wall tile - 250 x 400 mm - Porcelanosa,Porcelanosa,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50036,Natural marble slab - 30 mm polished - Marmi Bruno Zanet,Natural marble slab - 30 mm polished - Marmi Bruno Zanet,Marmi Bruno Zanet,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50037,Tile installation compound - Grey adhesive - Sika,Tile installation compound - Grey adhesive - Sika,Sika,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40036,Hollow concrete masonry block - 125 mm - Emirates Blocks,Hollow concrete masonry block - 125 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40037,Solid concrete masonry block - 125 mm - Al Amaar,Solid concrete masonry block - 125 mm - Al Amaar,Al Amaar,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40038,Autoclaved aerated concrete block - 100 mm - Biltech,Autoclaved aerated concrete block - 100 mm - Biltech,Biltech,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40039,Premixed cement mortar - M10 - Fosroc,Premixed cement mortar - M10 - Fosroc,Fosroc,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30034,Washed construction sand - Medium - Qatar Primary Materials Company,Washed construction sand - Medium - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30035,Crushed stone aggregate - 14 mm - Qatar Primary Materials Company,Crushed stone aggregate - 14 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30036,Graded crushed road base - 0-25 mm - Qatar Primary Materials Company,Graded crushed road base - 0-25 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30037,Selected granular fill - 0-20 mm - Al Rashed,Selected granular fill - 0-20 mm - Al Rashed,Al Rashed,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20038,Deformed reinforcement bar - 10 mm - Tata Tiscon,Deformed reinforcement bar - 10 mm - Tata Tiscon,Tata Tiscon,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20039,Structural steel section - IPE 200 - Tata Steel,Structural steel section - IPE 200 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20040,Carbon steel pipe - DN40 - Tata Steel,Carbon steel pipe - DN40 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20041,Aluminium extrusion profile - 40 x 40 mm - Emirates Extrusion,Aluminium extrusion profile - 40 x 40 mm - Emirates Extrusion,Emirates Extrusion,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10027,Bagged hydraulic cement - OPC 52.5 - Union Cement,Bagged hydraulic cement - OPC 52.5 - Union Cement,Union Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10028,Ready mix concrete - C25/30 - Saudi Readymix,Ready mix concrete - C25/30 - Saudi Readymix,Saudi Readymix,,Numbers,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10029,Concrete admixture - Superplasticizer - Master Builders Solutions,Concrete admixture - Superplasticizer - Master Builders Solutions,Master Builders Solutions,,Numbers,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10029,Black annealed tying wire - 1.6 mm - Bekaert,Black annealed tying wire - 1.6 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10030,Galvanized steel wire - 1.6 mm - Bekaert,Galvanized steel wire - 1.6 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10096,Material handling forklift - 2.5 tonne - Toyota,Material handling forklift - 2.5 tonne - Toyota,Toyota,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10097,Vertical multistage jockey pump - 4 m3/h - Grundfos,Vertical multistage jockey pump - 4 m3/h - Grundfos,Grundfos,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10098,Fire hose reel assembly - 25 mm x 30 m - NAFFCO,Fire hose reel assembly - 25 mm x 30 m - NAFFCO,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10099,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO - wall bracket kit,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO - wall bracket kit,SFFECO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-67,Firestop mortar - 20 kg - Hilti,Firestop mortar - 20 kg - Hilti,Hilti,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-68,Firestop joint sealant - 400 mL - Hilti,Firestop joint sealant - 400 mL - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-69,Intumescent pipe collar - 75 mm - Hilti,Intumescent pipe collar - 75 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-70,Intumescent pipe wrap strip - 75 mm - Hilti,Intumescent pipe wrap strip - 75 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-71,Firestop electrical box putty pad - 170 x 170 mm - Hilti,Firestop electrical box putty pad - 170 x 170 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100040,Interior emulsion paint - Cream - Jotun,Interior emulsion paint - Cream - Jotun,Jotun,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100041,Exterior weather resistant paint - Sand - Jotun,Exterior weather resistant paint - Sand - Jotun,Jotun,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100042,Protective metal primer - 5 L - Jotun,Protective metal primer - 5 L - Jotun,Jotun,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100043,Concrete curing compound - 20 L - Sika,Concrete curing compound - 20 L - Sika,Sika,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90038,Waterproofing sheet membrane - 2 mm - Soprema,Waterproofing sheet membrane - 2 mm - Soprema,Soprema,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90039,Liquid applied waterproofing coating - 15 kg - Sika,Liquid applied waterproofing coating - 15 kg - Sika,Sika,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90040,Thermal insulation board - 50 mm - Kingspan,Thermal insulation board - 50 mm - Kingspan,Kingspan,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90041,Construction joint sealant - Black - Sika,Construction joint sealant - Black - Sika,Sika,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+SM-20043,Structural steel section - IPE 300 - EMSTEEL,Structural steel section - IPE 300 - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Structural Steel,0,0.00
+HV-80038,Galvanized steel duct section - 200 mm - Ductmate,Galvanized steel duct section - 200 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80039,HVAC duct insulation - 25 mm - Armacell,HVAC duct insulation - 25 mm - Armacell,Armacell,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80040,Supply air diffuser - 300 x 300 mm - TROX,Supply air diffuser - 300 x 300 mm - TROX,TROX,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80041,ACR copper tube - 3/4 in - Mueller Streamline,ACR copper tube - 3/4 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70050,Copper power cable - 6 mm2 - Ducab,Copper power cable - 6 mm2 - Ducab,Ducab,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70051,Electrical conduit - 32 mm - Legrand,Electrical conduit - 32 mm - Legrand,Legrand,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70052,Metal cable tray - 200 mm - OBO Bettermann,Metal cable tray - 200 mm - OBO Bettermann,OBO Bettermann,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70053,Wiring accessory - 3 gang switch - Schneider Electric,Wiring accessory - 3 gang switch - Schneider Electric,Schneider Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60042,uPVC drainage pipe - 50 mm - Wavin,uPVC drainage pipe - 50 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60043,PPR water supply pipe - 32 mm - Aquatherm,PPR water supply pipe - 32 mm - Aquatherm,Aquatherm,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60044,HDPE pressure pipe - 63 mm - GF Piping Systems,HDPE pressure pipe - 63 mm - GF Piping Systems,GF Piping Systems,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60045,Water system valve - DN50 - Crane,Water system valve - DN50 - Crane,Crane,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50038,Porcelain floor tile - 600 x 600 mm - RAK Ceramics,Porcelain floor tile - 600 x 600 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50039,Ceramic wall tile - 300 x 450 mm - RAK Ceramics,Ceramic wall tile - 300 x 450 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50040,Natural marble slab - 20 mm honed - Antolini,Natural marble slab - 20 mm honed - Antolini,Antolini,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50041,Tile installation compound - White grout - Mapei,Tile installation compound - White grout - Mapei,Mapei,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40040,Hollow concrete masonry block - 150 mm - Ducon,Hollow concrete masonry block - 150 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40041,Solid concrete masonry block - 150 mm - Ducon,Solid concrete masonry block - 150 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40042,Autoclaved aerated concrete block - 150 mm - Xella,Autoclaved aerated concrete block - 150 mm - Xella,Xella,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40043,Premixed cement mortar - M15 - Weber,Premixed cement mortar - M15 - Weber,Weber,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30038,Washed construction sand - Coarse - Stevin Rock,Washed construction sand - Coarse - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30039,Crushed stone aggregate - 20 mm - Stevin Rock,Crushed stone aggregate - 20 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30040,Graded crushed road base - 0-32 mm - Stevin Rock,Graded crushed road base - 0-32 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30041,Selected granular fill - 0-40 mm - Stevin Rock,Selected granular fill - 0-40 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20042,Deformed reinforcement bar - 12 mm - EMSTEEL,Deformed reinforcement bar - 12 mm - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20044,Carbon steel pipe - DN50 - Jindal SAW,Carbon steel pipe - DN50 - Jindal SAW,Jindal SAW,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20045,Aluminium extrusion profile - 50 x 50 mm - Hydro,Aluminium extrusion profile - 50 x 50 mm - Hydro,Hydro,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10030,Bagged hydraulic cement - SRC - UltraTech,Bagged hydraulic cement - SRC - UltraTech,Ultratech,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10031,Ready mix concrete - C30/37 - Unibeton,Ready mix concrete - C30/37 - Unibeton,Unibeton,,Numbers,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10032,Concrete admixture - Retarder - Sika,Concrete admixture - Retarder - Sika,Sika,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10031,Black annealed tying wire - 1.6 mm - Tata Wiron,Black annealed tying wire - 1.6 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10032,Galvanized steel wire - 1.6 mm - Tata Wiron,Galvanized steel wire - 1.6 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10100,Material handling forklift - 2.5 tonne - Hyster,Material handling forklift - 2.5 tonne - Hyster,Hyster,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10101,Vertical multistage jockey pump - 4 m3/h - Wilo,Vertical multistage jockey pump - 4 m3/h - Wilo,Wilo,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10102,Fire hose reel assembly - 25 mm x 30 m - SFFECO,Fire hose reel assembly - 25 mm x 30 m - SFFECO,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10103,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO - floor stand kit,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO - floor stand kit,SFFECO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-72,Firestop mortar - 20 kg - Promat,Firestop mortar - 20 kg - Promat,Promat,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-73,Firestop joint sealant - 400 mL - 3M,Firestop joint sealant - 400 mL - 3M,3M,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-74,Intumescent pipe collar - 75 mm - Promat,Intumescent pipe collar - 75 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-75,Intumescent pipe wrap strip - 75 mm - Promat,Intumescent pipe wrap strip - 75 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-76,Firestop electrical box putty pad - 170 x 170 mm - 3M,Firestop electrical box putty pad - 170 x 170 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100044,Interior emulsion paint - Cream - National Paints,Interior emulsion paint - Cream - National Paints,National Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100045,Exterior weather resistant paint - Sand - National Paints,Exterior weather resistant paint - Sand - National Paints,National Paints,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100046,Protective metal primer - 5 L - Hempel,Protective metal primer - 5 L - Hempel,Hempel,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100047,Concrete curing compound - 20 L - Fosroc,Concrete curing compound - 20 L - Fosroc,Fosroc,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90042,Waterproofing sheet membrane - 2 mm - Sika,Waterproofing sheet membrane - 2 mm - Sika,Sika,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90043,Liquid applied waterproofing coating - 15 kg - Fosroc,Liquid applied waterproofing coating - 15 kg - Fosroc,Fosroc,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90044,Thermal insulation board - 50 mm - Rockwool,Thermal insulation board - 50 mm - Rockwool,Rockwool,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90045,Construction joint sealant - Black - Dow,Construction joint sealant - Black - Dow,Dow,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80042,Galvanized steel duct section - 200 mm - Lindab,Galvanized steel duct section - 200 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80043,HVAC duct insulation - 25 mm - K-Flex,HVAC duct insulation - 25 mm - K-Flex,K-Flex,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80044,Supply air diffuser - 300 x 300 mm - Price Industries,Supply air diffuser - 300 x 300 mm - Price Industries,Price Industries,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80045,ACR copper tube - 3/4 in - KME,ACR copper tube - 3/4 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70054,Copper power cable - 6 mm2 - Riyadh Cables,Copper power cable - 6 mm2 - Riyadh Cables,Riyadh Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70055,Electrical conduit - 32 mm - Schneider Electric,Electrical conduit - 32 mm - Schneider Electric,Schneider Electric,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70056,Metal cable tray - 200 mm - Legrand,Metal cable tray - 200 mm - Legrand,Legrand,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70057,Wiring accessory - 3 gang switch - Legrand,Wiring accessory - 3 gang switch - Legrand,Legrand,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60046,uPVC drainage pipe - 50 mm - Marley,uPVC drainage pipe - 50 mm - Marley,Marley,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60047,PPR water supply pipe - 32 mm - Wavin,PPR water supply pipe - 32 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60048,HDPE pressure pipe - 63 mm - Wavin,HDPE pressure pipe - 63 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60049,Water system valve - DN50 - AVK,Water system valve - DN50 - AVK,AVK,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50042,Porcelain floor tile - 600 x 600 mm - Saudi Ceramics,Porcelain floor tile - 600 x 600 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50043,Ceramic wall tile - 300 x 450 mm - Kajaria,Ceramic wall tile - 300 x 450 mm - Kajaria,Kajaria,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50044,Natural marble slab - 20 mm honed - Levantina,Natural marble slab - 20 mm honed - Levantina,Levantina,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50045,Tile installation compound - White grout - Weber,Tile installation compound - White grout - Weber,Weber,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40044,Hollow concrete masonry block - 150 mm - Masa,Hollow concrete masonry block - 150 mm - Masa,Masa,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40045,Solid concrete masonry block - 150 mm - Al Manaratain,Solid concrete masonry block - 150 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40046,Autoclaved aerated concrete block - 150 mm - H+H,Autoclaved aerated concrete block - 150 mm - H+H,H+H,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40047,Premixed cement mortar - M15 - Sika,Premixed cement mortar - M15 - Sika,Sika,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30042,Washed construction sand - Coarse - RAK Rock,Washed construction sand - Coarse - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30043,Crushed stone aggregate - 20 mm - RAK Rock,Crushed stone aggregate - 20 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30044,Graded crushed road base - 0-32 mm - RAK Rock,Graded crushed road base - 0-32 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30045,Selected granular fill - 0-40 mm - Al Jaber,Selected granular fill - 0-40 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20046,Deformed reinforcement bar - 12 mm - Hadeed,Deformed reinforcement bar - 12 mm - Hadeed,Hadeed,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20047,Structural steel section - IPE 300 - Hadeed,Structural steel section - IPE 300 - Hadeed,Hadeed,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20048,Carbon steel pipe - DN50 - Tenaris,Carbon steel pipe - DN50 - Tenaris,Tenaris,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20049,Aluminium extrusion profile - 50 x 50 mm - Gulf Extrusions,Aluminium extrusion profile - 50 x 50 mm - Gulf Extrusions,Gulf Extrusions,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10033,Bagged hydraulic cement - SRC - Saudi Cement,Bagged hydraulic cement - SRC - Saudi Cement,Saudi Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10034,Ready mix concrete - C30/37 - CEMEX,Ready mix concrete - C30/37 - CEMEX,CEMEX,,Numbers,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10035,Concrete admixture - Retarder - Fosroc,Concrete admixture - Retarder - Fosroc,Fosroc,,Numbers,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10033,Black annealed tying wire - 1.8 mm - Bekaert,Black annealed tying wire - 1.8 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10034,Galvanized steel wire - 1.8 mm - Bekaert,Galvanized steel wire - 1.8 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10104,Material handling forklift - 2.5 tonne - Jungheinrich,Material handling forklift - 2.5 tonne - Jungheinrich,Jungheinrich,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10105,Vertical multistage jockey pump - 4 m3/h - KSB,Vertical multistage jockey pump - 4 m3/h - KSB,KSB,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10106,Fire hose reel assembly - 19 mm x 20 m - NAFFCO - cabinet mounted,Fire hose reel assembly - 19 mm x 20 m - NAFFCO - cabinet mounted,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10107,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO - weatherproof cabinet kit,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO - weatherproof cabinet kit,SFFECO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-77,Firestop mortar - 20 kg - Sika,Firestop mortar - 20 kg - Sika,Sika,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-78,Firestop joint sealant - 400 mL - Sika,Firestop joint sealant - 400 mL - Sika,Sika,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-79,Intumescent pipe collar - 90 mm - Hilti,Intumescent pipe collar - 90 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-80,Intumescent pipe wrap strip - 75 mm - 3M,Intumescent pipe wrap strip - 75 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-81,Firestop electrical box putty pad - 170 x 170 mm - Promat,Firestop electrical box putty pad - 170 x 170 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100048,Interior emulsion paint - Cream - Dulux,Interior emulsion paint - Cream - Dulux,Dulux,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100049,Exterior weather resistant paint - Sand - Dulux,Exterior weather resistant paint - Sand - Dulux,Dulux,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100050,Protective metal primer - 5 L - International,Protective metal primer - 5 L - International,International,,Numbers,Paints & Chemicals,Metal Primer,0,0.00
+PC-100051,Concrete curing compound - 20 L - Mapei,Concrete curing compound - 20 L - Mapei,Mapei,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90046,Waterproofing sheet membrane - 2 mm - Index,Waterproofing sheet membrane - 2 mm - Index,Index,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90047,Liquid applied waterproofing coating - 15 kg - Mapei,Liquid applied waterproofing coating - 15 kg - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90048,Thermal insulation board - 50 mm - Knauf Insulation,Thermal insulation board - 50 mm - Knauf Insulation,Knauf Insulation,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90049,Construction joint sealant - Black - Bostik,Construction joint sealant - Black - Bostik,Bostik,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80046,Galvanized steel duct section - 250 mm - Ductmate,Galvanized steel duct section - 250 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80047,HVAC duct insulation - 25 mm - Knauf Insulation,HVAC duct insulation - 25 mm - Knauf Insulation,Knauf Insulation,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80048,Supply air diffuser - 300 x 300 mm - Nailor,Supply air diffuser - 300 x 300 mm - Nailor,Nailor,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80049,ACR copper tube - 7/8 in - Mueller Streamline,ACR copper tube - 7/8 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70058,Copper power cable - 6 mm2 - Elsewedy Electric,Copper power cable - 6 mm2 - Elsewedy Electric,Elsewedy Electric,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70059,Electrical conduit - 32 mm - Atkore,Electrical conduit - 32 mm - Atkore,Atkore,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70060,Metal cable tray - 200 mm - Eaton,Metal cable tray - 200 mm - Eaton,Eaton,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70061,Wiring accessory - 3 gang switch - ABB,Wiring accessory - 3 gang switch - ABB,ABB,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60050,uPVC drainage pipe - 50 mm - National Plastic,uPVC drainage pipe - 50 mm - National Plastic,National Plastic,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60051,PPR water supply pipe - 32 mm - FV Plast,PPR water supply pipe - 32 mm - FV Plast,FV Plast,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60052,HDPE pressure pipe - 63 mm - Aliaxis,HDPE pressure pipe - 63 mm - Aliaxis,Aliaxis,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60053,Water system valve - DN50 - KITZ,Water system valve - DN50 - KITZ,KITZ,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50046,Porcelain floor tile - 600 x 600 mm - Marazzi,Porcelain floor tile - 600 x 600 mm - Marazzi,Marazzi,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50047,Ceramic wall tile - 300 x 450 mm - Saudi Ceramics,Ceramic wall tile - 300 x 450 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50048,Natural marble slab - 20 mm honed - Margraf,Natural marble slab - 20 mm honed - Margraf,Margraf,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50049,Tile installation compound - White grout - Laticrete,Tile installation compound - White grout - Laticrete,Laticrete,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40048,Hollow concrete masonry block - 150 mm - Al Manaratain,Hollow concrete masonry block - 150 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40049,Solid concrete masonry block - 150 mm - Emirates Blocks,Solid concrete masonry block - 150 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40050,Autoclaved aerated concrete block - 150 mm - ACICO,Autoclaved aerated concrete block - 150 mm - ACICO,ACICO,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40051,Premixed cement mortar - M15 - Mapei,Premixed cement mortar - M15 - Mapei,Mapei,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30046,Washed construction sand - Coarse - Al Jaber,Washed construction sand - Coarse - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30047,Crushed stone aggregate - 20 mm - Al Jaber,Crushed stone aggregate - 20 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30048,Graded crushed road base - 0-32 mm - Al Jaber,Graded crushed road base - 0-32 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30049,Selected granular fill - 0-40 mm - Qatar Primary Materials Company,Selected granular fill - 0-40 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20050,Deformed reinforcement bar - 12 mm - Qatar Steel,Deformed reinforcement bar - 12 mm - Qatar Steel,Qatar Steel,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20051,Structural steel section - IPE 300 - ArcelorMittal,Structural steel section - IPE 300 - ArcelorMittal,ArcelorMittal,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20052,Carbon steel pipe - DN50 - Vallourec,Carbon steel pipe - DN50 - Vallourec,Vallourec,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20053,Aluminium extrusion profile - 50 x 50 mm - Balexco,Aluminium extrusion profile - 50 x 50 mm - Balexco,Balexco,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10036,Bagged hydraulic cement - SRC - Raysut Cement,Bagged hydraulic cement - SRC - Raysut Cement,Raysut Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10037,Ready mix concrete - C30/37 - Readymix Abu Dhabi,Ready mix concrete - C30/37 - Readymix Abu Dhabi,Readymix Abu Dhabi,,Pieces,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10038,Concrete admixture - Retarder - Mapei,Concrete admixture - Retarder - Mapei,Mapei,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10035,Black annealed tying wire - 1.8 mm - Tata Wiron,Black annealed tying wire - 1.8 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10036,Galvanized steel wire - 1.8 mm - Tata Wiron,Galvanized steel wire - 1.8 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10108,Material handling forklift - 2.5 tonne - Crown,Material handling forklift - 2.5 tonne - Crown,Crown,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10109,Vertical multistage jockey pump - 4 m3/h - Lowara,Vertical multistage jockey pump - 4 m3/h - Lowara,Lowara,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10110,Fire hose reel assembly - 19 mm x 20 m - SFFECO - cabinet mounted,Fire hose reel assembly - 19 mm x 20 m - SFFECO - cabinet mounted,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10111,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO - vehicle bracket kit,ABC dry powder extinguisher 6 kg - 6 kg - SFFECO - vehicle bracket kit,SFFECO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-82,Firestop mortar - 20 kg - Fosroc,Firestop mortar - 20 kg - Fosroc,Fosroc,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-83,Firestop joint sealant - 400 mL - Promat,Firestop joint sealant - 400 mL - Promat,Promat,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-84,Intumescent pipe collar - 90 mm - Promat,Intumescent pipe collar - 90 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-85,Intumescent pipe wrap strip - 75 mm - Rockwool,Intumescent pipe wrap strip - 75 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-86,Firestop electrical box putty pad - 170 x 170 mm - Rockwool,Firestop electrical box putty pad - 170 x 170 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100052,Interior emulsion paint - Cream - Asian Paints,Interior emulsion paint - Cream - Asian Paints,Asian Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100053,Exterior weather resistant paint - Sand - Asian Paints,Exterior weather resistant paint - Sand - Asian Paints,Asian Paints,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100054,Protective metal primer - 5 L - PPG,Protective metal primer - 5 L - PPG,PPG,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100055,Concrete curing compound - 20 L - Master Builders Solutions,Concrete curing compound - 20 L - Master Builders Solutions,Master Builders Solutions,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90050,Waterproofing sheet membrane - 2 mm - Polybit,Waterproofing sheet membrane - 2 mm - Polybit,Polybit,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90051,Liquid applied waterproofing coating - 15 kg - Weber,Liquid applied waterproofing coating - 15 kg - Weber,Weber,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90052,Thermal insulation board - 50 mm - Owens Corning,Thermal insulation board - 50 mm - Owens Corning,Owens Corning,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90053,Construction joint sealant - Black - Mapei,Construction joint sealant - Black - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80050,Galvanized steel duct section - 250 mm - Lindab,Galvanized steel duct section - 250 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80051,HVAC duct insulation - 25 mm - Rockwool,HVAC duct insulation - 25 mm - Rockwool,Rockwool,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80052,Supply air diffuser - 300 x 300 mm - Systemair,Supply air diffuser - 300 x 300 mm - Systemair,Systemair,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80053,ACR copper tube - 7/8 in - KME,ACR copper tube - 7/8 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70062,Copper power cable - 6 mm2 - Oman Cables,Copper power cable - 6 mm2 - Oman Cables,Oman Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70063,Electrical conduit - 32 mm - Hager,Electrical conduit - 32 mm - Hager,Hager,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70064,Metal cable tray - 200 mm - Atkore,Metal cable tray - 200 mm - Atkore,Atkore,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70065,Wiring accessory - 3 gang switch - MK Electric,Wiring accessory - 3 gang switch - MK Electric,MK Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60054,uPVC drainage pipe - 50 mm - Hepworth,uPVC drainage pipe - 50 mm - Hepworth,Hepworth,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60055,PPR water supply pipe - 32 mm - Banninger,PPR water supply pipe - 32 mm - Banninger,Banninger,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60056,HDPE pressure pipe - 63 mm - Borouge,HDPE pressure pipe - 63 mm - Borouge,Borouge,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60057,Water system valve - DN50 - Victaulic,Water system valve - DN50 - Victaulic,Victaulic,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50050,Porcelain floor tile - 600 x 600 mm - Atlas Concorde,Porcelain floor tile - 600 x 600 mm - Atlas Concorde,Atlas Concorde,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50051,Ceramic wall tile - 300 x 450 mm - Porcelanosa,Ceramic wall tile - 300 x 450 mm - Porcelanosa,Porcelanosa,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50052,Natural marble slab - 20 mm honed - Marmi Bruno Zanet,Natural marble slab - 20 mm honed - Marmi Bruno Zanet,Marmi Bruno Zanet,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50053,Tile installation compound - White grout - Sika,Tile installation compound - White grout - Sika,Sika,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40052,Hollow concrete masonry block - 150 mm - Emirates Blocks,Hollow concrete masonry block - 150 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40053,Solid concrete masonry block - 150 mm - Al Amaar,Solid concrete masonry block - 150 mm - Al Amaar,Al Amaar,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40054,Autoclaved aerated concrete block - 150 mm - Biltech,Autoclaved aerated concrete block - 150 mm - Biltech,Biltech,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40055,Premixed cement mortar - M15 - Fosroc,Premixed cement mortar - M15 - Fosroc,Fosroc,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30050,Washed construction sand - Coarse - Qatar Primary Materials Company,Washed construction sand - Coarse - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30051,Crushed stone aggregate - 20 mm - Qatar Primary Materials Company,Crushed stone aggregate - 20 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30052,Graded crushed road base - 0-32 mm - Qatar Primary Materials Company,Graded crushed road base - 0-32 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30053,Selected granular fill - 0-40 mm - Al Rashed,Selected granular fill - 0-40 mm - Al Rashed,Al Rashed,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20054,Deformed reinforcement bar - 12 mm - Tata Tiscon,Deformed reinforcement bar - 12 mm - Tata Tiscon,Tata Tiscon,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20055,Structural steel section - IPE 300 - Tata Steel,Structural steel section - IPE 300 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20056,Carbon steel pipe - DN50 - Tata Steel,Carbon steel pipe - DN50 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20057,Aluminium extrusion profile - 50 x 50 mm - Emirates Extrusion,Aluminium extrusion profile - 50 x 50 mm - Emirates Extrusion,Emirates Extrusion,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10039,Bagged hydraulic cement - SRC - Union Cement,Bagged hydraulic cement - SRC - Union Cement,Union Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10040,Ready mix concrete - C30/37 - Saudi Readymix,Ready mix concrete - C30/37 - Saudi Readymix,Saudi Readymix,,Pieces,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10041,Concrete admixture - Retarder - Master Builders Solutions,Concrete admixture - Retarder - Master Builders Solutions,Master Builders Solutions,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10037,Black annealed tying wire - 2.0 mm - Bekaert,Black annealed tying wire - 2.0 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10038,Galvanized steel wire - 2.0 mm - Bekaert,Galvanized steel wire - 2.0 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10112,Material handling forklift - 3 tonne - Toyota,Material handling forklift - 3 tonne - Toyota,Toyota,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10113,Vertical multistage jockey pump - 5 m3/h - Grundfos,Vertical multistage jockey pump - 5 m3/h - Grundfos,Grundfos,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10114,Fire hose reel assembly - 19 mm x 25 m - NAFFCO - cabinet mounted,Fire hose reel assembly - 19 mm x 25 m - NAFFCO - cabinet mounted,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10115,ABC dry powder extinguisher 6 kg - 6 kg - Amerex - wall bracket kit,ABC dry powder extinguisher 6 kg - 6 kg - Amerex - wall bracket kit,Amerex,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-87,Firestop mortar - 25 kg - Hilti,Firestop mortar - 25 kg - Hilti,Hilti,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-88,Firestop joint sealant - 600 mL - Hilti,Firestop joint sealant - 600 mL - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-89,Intumescent pipe collar - 110 mm - Hilti,Intumescent pipe collar - 110 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-90,Intumescent pipe wrap strip - 100 mm - Hilti,Intumescent pipe wrap strip - 100 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-91,Firestop electrical box putty pad - 200 x 200 mm - Hilti,Firestop electrical box putty pad - 200 x 200 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100056,Interior emulsion paint - Grey - Jotun,Interior emulsion paint - Grey - Jotun,Jotun,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100057,Exterior weather resistant paint - Grey - Jotun,Exterior weather resistant paint - Grey - Jotun,Jotun,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100058,Protective metal primer - 18 L - Jotun,Protective metal primer - 18 L - Jotun,Jotun,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100059,Concrete curing compound - 25 L - Sika,Concrete curing compound - 25 L - Sika,Sika,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90054,Waterproofing sheet membrane - 3 mm - Soprema,Waterproofing sheet membrane - 3 mm - Soprema,Soprema,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90055,Liquid applied waterproofing coating - 20 kg - Sika,Liquid applied waterproofing coating - 20 kg - Sika,Sika,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90056,Thermal insulation board - 75 mm - Kingspan,Thermal insulation board - 75 mm - Kingspan,Kingspan,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90057,Construction joint sealant - Clear - Sika,Construction joint sealant - Clear - Sika,Sika,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80054,Galvanized steel duct section - 315 mm - Ductmate,Galvanized steel duct section - 315 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80055,HVAC duct insulation - 38 mm - Armacell,HVAC duct insulation - 38 mm - Armacell,Armacell,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80056,Supply air diffuser - 450 x 450 mm - TROX,Supply air diffuser - 450 x 450 mm - TROX,TROX,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80057,ACR copper tube - 1-1/8 in - Mueller Streamline,ACR copper tube - 1-1/8 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70066,Copper power cable - 10 mm2 - Ducab,Copper power cable - 10 mm2 - Ducab,Ducab,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70067,Electrical conduit - 40 mm - Legrand,Electrical conduit - 40 mm - Legrand,Legrand,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70068,Metal cable tray - 300 mm - OBO Bettermann,Metal cable tray - 300 mm - OBO Bettermann,OBO Bettermann,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70069,Wiring accessory - 13 A socket - Schneider Electric,Wiring accessory - 13 A socket - Schneider Electric,Schneider Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60058,uPVC drainage pipe - 75 mm - Wavin,uPVC drainage pipe - 75 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60059,PPR water supply pipe - 40 mm - Aquatherm,PPR water supply pipe - 40 mm - Aquatherm,Aquatherm,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60060,HDPE pressure pipe - 90 mm - GF Piping Systems,HDPE pressure pipe - 90 mm - GF Piping Systems,GF Piping Systems,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60061,Water system valve - DN80 - Crane,Water system valve - DN80 - Crane,Crane,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50054,Porcelain floor tile - 600 x 1200 mm - RAK Ceramics,Porcelain floor tile - 600 x 1200 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50055,Ceramic wall tile - 300 x 600 mm - RAK Ceramics,Ceramic wall tile - 300 x 600 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50056,Natural marble slab - 30 mm honed - Antolini,Natural marble slab - 30 mm honed - Antolini,Antolini,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50057,Tile installation compound - Grey grout - Mapei,Tile installation compound - Grey grout - Mapei,Mapei,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40056,Hollow concrete masonry block - 200 mm - Ducon,Hollow concrete masonry block - 200 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40057,Solid concrete masonry block - 200 mm - Ducon,Solid concrete masonry block - 200 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40058,Autoclaved aerated concrete block - 200 mm - Xella,Autoclaved aerated concrete block - 200 mm - Xella,Xella,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40059,Premixed cement mortar - M20 - Weber,Premixed cement mortar - M20 - Weber,Weber,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30054,Washed construction sand - 0-2 mm - Stevin Rock,Washed construction sand - 0-2 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30055,Crushed stone aggregate - 25 mm - Stevin Rock,Crushed stone aggregate - 25 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30056,Graded crushed road base - 0-40 mm - Stevin Rock,Graded crushed road base - 0-40 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30057,Selected granular fill - 0-50 mm - Stevin Rock,Selected granular fill - 0-50 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20058,Deformed reinforcement bar - 16 mm - EMSTEEL,Deformed reinforcement bar - 16 mm - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20059,Structural steel section - HEA 200 - EMSTEEL,Structural steel section - HEA 200 - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20060,Carbon steel pipe - DN80 - Jindal SAW,Carbon steel pipe - DN80 - Jindal SAW,Jindal SAW,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20061,Aluminium extrusion profile - 60 x 40 mm - Hydro,Aluminium extrusion profile - 60 x 40 mm - Hydro,Hydro,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10042,Bagged hydraulic cement - Portland limestone cement - UltraTech,Bagged hydraulic cement - Portland limestone cement - UltraTech,Ultratech,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10043,Ready mix concrete - C35/45 - Unibeton,Ready mix concrete - C35/45 - Unibeton,Unibeton,,Pieces,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10044,Concrete admixture - Accelerator - Sika,Concrete admixture - Accelerator - Sika,Sika,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10039,Black annealed tying wire - 2.0 mm - Tata Wiron,Black annealed tying wire - 2.0 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10040,Galvanized steel wire - 2.0 mm - Tata Wiron,Galvanized steel wire - 2.0 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10116,Material handling forklift - 3 tonne - Hyster,Material handling forklift - 3 tonne - Hyster,Hyster,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10117,Vertical multistage jockey pump - 5 m3/h - Wilo,Vertical multistage jockey pump - 5 m3/h - Wilo,Wilo,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10118,Fire hose reel assembly - 19 mm x 25 m - SFFECO - cabinet mounted,Fire hose reel assembly - 19 mm x 25 m - SFFECO - cabinet mounted,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10119,ABC dry powder extinguisher 6 kg - 6 kg - Amerex - floor stand kit,ABC dry powder extinguisher 6 kg - 6 kg - Amerex - floor stand kit,Amerex,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-92,Firestop mortar - 25 kg - Promat,Firestop mortar - 25 kg - Promat,Promat,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-93,Firestop joint sealant - 600 mL - 3M,Firestop joint sealant - 600 mL - 3M,3M,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-94,Intumescent pipe collar - 110 mm - Promat,Intumescent pipe collar - 110 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-95,Intumescent pipe wrap strip - 100 mm - Promat,Intumescent pipe wrap strip - 100 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-96,Firestop electrical box putty pad - 200 x 200 mm - 3M,Firestop electrical box putty pad - 200 x 200 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100060,Interior emulsion paint - Grey - National Paints,Interior emulsion paint - Grey - National Paints,National Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100061,Exterior weather resistant paint - Grey - National Paints,Exterior weather resistant paint - Grey - National Paints,National Paints,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100062,Protective metal primer - 18 L - Hempel,Protective metal primer - 18 L - Hempel,Hempel,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100063,Concrete curing compound - 25 L - Fosroc,Concrete curing compound - 25 L - Fosroc,Fosroc,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90058,Waterproofing sheet membrane - 3 mm - Sika,Waterproofing sheet membrane - 3 mm - Sika,Sika,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90059,Liquid applied waterproofing coating - 20 kg - Fosroc,Liquid applied waterproofing coating - 20 kg - Fosroc,Fosroc,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90060,Thermal insulation board - 75 mm - Rockwool,Thermal insulation board - 75 mm - Rockwool,Rockwool,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90061,Construction joint sealant - Clear - Dow,Construction joint sealant - Clear - Dow,Dow,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80058,Galvanized steel duct section - 315 mm - Lindab,Galvanized steel duct section - 315 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80059,HVAC duct insulation - 38 mm - K-Flex,HVAC duct insulation - 38 mm - K-Flex,K-Flex,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80060,Supply air diffuser - 450 x 450 mm - Price Industries,Supply air diffuser - 450 x 450 mm - Price Industries,Price Industries,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80061,ACR copper tube - 1-1/8 in - KME,ACR copper tube - 1-1/8 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70070,Copper power cable - 10 mm2 - Riyadh Cables,Copper power cable - 10 mm2 - Riyadh Cables,Riyadh Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70071,Electrical conduit - 40 mm - Schneider Electric,Electrical conduit - 40 mm - Schneider Electric,Schneider Electric,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70072,Metal cable tray - 300 mm - Legrand,Metal cable tray - 300 mm - Legrand,Legrand,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70073,Wiring accessory - 13 A socket - Legrand,Wiring accessory - 13 A socket - Legrand,Legrand,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60062,uPVC drainage pipe - 75 mm - Marley,uPVC drainage pipe - 75 mm - Marley,Marley,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60063,PPR water supply pipe - 40 mm - Wavin,PPR water supply pipe - 40 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60064,HDPE pressure pipe - 90 mm - Wavin,HDPE pressure pipe - 90 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60065,Water system valve - DN80 - AVK,Water system valve - DN80 - AVK,AVK,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50058,Porcelain floor tile - 600 x 1200 mm - Saudi Ceramics,Porcelain floor tile - 600 x 1200 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50059,Ceramic wall tile - 300 x 600 mm - Kajaria,Ceramic wall tile - 300 x 600 mm - Kajaria,Kajaria,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50060,Natural marble slab - 30 mm honed - Levantina,Natural marble slab - 30 mm honed - Levantina,Levantina,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50061,Tile installation compound - Grey grout - Weber,Tile installation compound - Grey grout - Weber,Weber,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40060,Hollow concrete masonry block - 200 mm - Masa,Hollow concrete masonry block - 200 mm - Masa,Masa,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40061,Solid concrete masonry block - 200 mm - Al Manaratain,Solid concrete masonry block - 200 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40062,Autoclaved aerated concrete block - 200 mm - H+H,Autoclaved aerated concrete block - 200 mm - H+H,H+H,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40063,Premixed cement mortar - M20 - Sika,Premixed cement mortar - M20 - Sika,Sika,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30058,Washed construction sand - 0-2 mm - RAK Rock,Washed construction sand - 0-2 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30059,Crushed stone aggregate - 25 mm - RAK Rock,Crushed stone aggregate - 25 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30060,Graded crushed road base - 0-40 mm - RAK Rock,Graded crushed road base - 0-40 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30061,Selected granular fill - 0-50 mm - Al Jaber,Selected granular fill - 0-50 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20062,Deformed reinforcement bar - 16 mm - Hadeed,Deformed reinforcement bar - 16 mm - Hadeed,Hadeed,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20063,Structural steel section - HEA 200 - Hadeed,Structural steel section - HEA 200 - Hadeed,Hadeed,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20064,Carbon steel pipe - DN80 - Tenaris,Carbon steel pipe - DN80 - Tenaris,Tenaris,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20065,Aluminium extrusion profile - 60 x 40 mm - Gulf Extrusions,Aluminium extrusion profile - 60 x 40 mm - Gulf Extrusions,Gulf Extrusions,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10045,Bagged hydraulic cement - Portland limestone cement - Saudi Cement,Bagged hydraulic cement - Portland limestone cement - Saudi Cement,Saudi Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10046,Ready mix concrete - C35/45 - CEMEX,Ready mix concrete - C35/45 - CEMEX,CEMEX,,Pieces,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10047,Concrete admixture - Accelerator - Fosroc,Concrete admixture - Accelerator - Fosroc,Fosroc,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10041,Black annealed tying wire - 2.2 mm - Bekaert,Black annealed tying wire - 2.2 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10042,Galvanized steel wire - 2.5 mm - Bekaert,Galvanized steel wire - 2.5 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10120,Material handling forklift - 3 tonne - Jungheinrich,Material handling forklift - 3 tonne - Jungheinrich,Jungheinrich,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10121,Vertical multistage jockey pump - 5 m3/h - KSB,Vertical multistage jockey pump - 5 m3/h - KSB,KSB,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10122,Fire hose reel assembly - 19 mm x 30 m - NAFFCO - cabinet mounted,Fire hose reel assembly - 19 mm x 30 m - NAFFCO - cabinet mounted,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10123,ABC dry powder extinguisher 6 kg - 6 kg - Amerex - weatherproof cabinet kit,ABC dry powder extinguisher 6 kg - 6 kg - Amerex - weatherproof cabinet kit,Amerex,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-97,Firestop mortar - 25 kg - Sika,Firestop mortar - 25 kg - Sika,Sika,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-98,Firestop joint sealant - 600 mL - Sika,Firestop joint sealant - 600 mL - Sika,Sika,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-99,Intumescent pipe collar - 125 mm - Hilti,Intumescent pipe collar - 125 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-100,Intumescent pipe wrap strip - 100 mm - 3M,Intumescent pipe wrap strip - 100 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-101,Firestop electrical box putty pad - 200 x 200 mm - Promat,Firestop electrical box putty pad - 200 x 200 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100064,Interior emulsion paint - Grey - Dulux,Interior emulsion paint - Grey - Dulux,Dulux,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100065,Exterior weather resistant paint - Grey - Dulux,Exterior weather resistant paint - Grey - Dulux,Dulux,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100066,Protective metal primer - 18 L - International,Protective metal primer - 18 L - International,International,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100067,Concrete curing compound - 25 L - Mapei,Concrete curing compound - 25 L - Mapei,Mapei,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90062,Waterproofing sheet membrane - 3 mm - Index,Waterproofing sheet membrane - 3 mm - Index,Index,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90063,Liquid applied waterproofing coating - 20 kg - Mapei,Liquid applied waterproofing coating - 20 kg - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90064,Thermal insulation board - 75 mm - Knauf Insulation,Thermal insulation board - 75 mm - Knauf Insulation,Knauf Insulation,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90065,Construction joint sealant - Clear - Bostik,Construction joint sealant - Clear - Bostik,Bostik,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80062,Galvanized steel duct section - 400 mm - Ductmate,Galvanized steel duct section - 400 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80063,HVAC duct insulation - 38 mm - Knauf Insulation,HVAC duct insulation - 38 mm - Knauf Insulation,Knauf Insulation,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80064,Supply air diffuser - 450 x 450 mm - Nailor,Supply air diffuser - 450 x 450 mm - Nailor,Nailor,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80065,ACR copper tube - 1-3/8 in - Mueller Streamline,ACR copper tube - 1-3/8 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70074,Copper power cable - 10 mm2 - Elsewedy Electric,Copper power cable - 10 mm2 - Elsewedy Electric,Elsewedy Electric,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70075,Electrical conduit - 40 mm - Atkore,Electrical conduit - 40 mm - Atkore,Atkore,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70076,Metal cable tray - 300 mm - Eaton,Metal cable tray - 300 mm - Eaton,Eaton,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70077,Wiring accessory - 13 A socket - ABB,Wiring accessory - 13 A socket - ABB,ABB,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60066,uPVC drainage pipe - 75 mm - National Plastic,uPVC drainage pipe - 75 mm - National Plastic,National Plastic,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60067,PPR water supply pipe - 40 mm - FV Plast,PPR water supply pipe - 40 mm - FV Plast,FV Plast,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60068,HDPE pressure pipe - 90 mm - Aliaxis,HDPE pressure pipe - 90 mm - Aliaxis,Aliaxis,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60069,Water system valve - DN80 - KITZ,Water system valve - DN80 - KITZ,KITZ,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50062,Porcelain floor tile - 600 x 1200 mm - Marazzi,Porcelain floor tile - 600 x 1200 mm - Marazzi,Marazzi,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50063,Ceramic wall tile - 300 x 600 mm - Saudi Ceramics,Ceramic wall tile - 300 x 600 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50064,Natural marble slab - 30 mm honed - Margraf,Natural marble slab - 30 mm honed - Margraf,Margraf,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50065,Tile installation compound - Grey grout - Laticrete,Tile installation compound - Grey grout - Laticrete,Laticrete,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40064,Hollow concrete masonry block - 200 mm - Al Manaratain,Hollow concrete masonry block - 200 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40065,Solid concrete masonry block - 200 mm - Emirates Blocks,Solid concrete masonry block - 200 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40066,Autoclaved aerated concrete block - 200 mm - ACICO,Autoclaved aerated concrete block - 200 mm - ACICO,ACICO,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40067,Premixed cement mortar - M20 - Mapei,Premixed cement mortar - M20 - Mapei,Mapei,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30062,Washed construction sand - 0-2 mm - Al Jaber,Washed construction sand - 0-2 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30063,Crushed stone aggregate - 25 mm - Al Jaber,Crushed stone aggregate - 25 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30064,Graded crushed road base - 0-40 mm - Al Jaber,Graded crushed road base - 0-40 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30065,Selected granular fill - 0-50 mm - Qatar Primary Materials Company,Selected granular fill - 0-50 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20066,Deformed reinforcement bar - 16 mm - Qatar Steel,Deformed reinforcement bar - 16 mm - Qatar Steel,Qatar Steel,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20067,Structural steel section - HEA 200 - ArcelorMittal,Structural steel section - HEA 200 - ArcelorMittal,ArcelorMittal,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20068,Carbon steel pipe - DN80 - Vallourec,Carbon steel pipe - DN80 - Vallourec,Vallourec,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20069,Aluminium extrusion profile - 60 x 40 mm - Balexco,Aluminium extrusion profile - 60 x 40 mm - Balexco,Balexco,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10048,Bagged hydraulic cement - Portland limestone cement - Raysut Cement,Bagged hydraulic cement - Portland limestone cement - Raysut Cement,Raysut Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10049,Ready mix concrete - C35/45 - Readymix Abu Dhabi,Ready mix concrete - C35/45 - Readymix Abu Dhabi,Readymix Abu Dhabi,,Pieces,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10050,Concrete admixture - Accelerator - Mapei,Concrete admixture - Accelerator - Mapei,Mapei,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10043,Black annealed tying wire - 2.2 mm - Tata Wiron,Black annealed tying wire - 2.2 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10044,Galvanized steel wire - 2.5 mm - Tata Wiron,Galvanized steel wire - 2.5 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10124,Material handling forklift - 3 tonne - Crown,Material handling forklift - 3 tonne - Crown,Crown,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10125,Vertical multistage jockey pump - 5 m3/h - Lowara,Vertical multistage jockey pump - 5 m3/h - Lowara,Lowara,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10126,Fire hose reel assembly - 19 mm x 30 m - SFFECO - cabinet mounted,Fire hose reel assembly - 19 mm x 30 m - SFFECO - cabinet mounted,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10127,ABC dry powder extinguisher 6 kg - 6 kg - Amerex - vehicle bracket kit,ABC dry powder extinguisher 6 kg - 6 kg - Amerex - vehicle bracket kit,Amerex,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-102,Firestop mortar - 25 kg - Fosroc,Firestop mortar - 25 kg - Fosroc,Fosroc,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-103,Firestop joint sealant - 600 mL - Promat,Firestop joint sealant - 600 mL - Promat,Promat,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-104,Intumescent pipe collar - 125 mm - Promat,Intumescent pipe collar - 125 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-105,Intumescent pipe wrap strip - 100 mm - Rockwool,Intumescent pipe wrap strip - 100 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-106,Firestop electrical box putty pad - 200 x 200 mm - Rockwool,Firestop electrical box putty pad - 200 x 200 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100068,Interior emulsion paint - Grey - Asian Paints,Interior emulsion paint - Grey - Asian Paints,Asian Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100069,Exterior weather resistant paint - Grey - Asian Paints,Exterior weather resistant paint - Grey - Asian Paints,Asian Paints,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100070,Protective metal primer - 18 L - PPG,Protective metal primer - 18 L - PPG,PPG,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100071,Concrete curing compound - 25 L - Master Builders Solutions,Concrete curing compound - 25 L - Master Builders Solutions,Master Builders Solutions,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90066,Waterproofing sheet membrane - 3 mm - Polybit,Waterproofing sheet membrane - 3 mm - Polybit,Polybit,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90067,Liquid applied waterproofing coating - 20 kg - Weber,Liquid applied waterproofing coating - 20 kg - Weber,Weber,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90068,Thermal insulation board - 75 mm - Owens Corning,Thermal insulation board - 75 mm - Owens Corning,Owens Corning,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90069,Construction joint sealant - Clear - Mapei,Construction joint sealant - Clear - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80066,Galvanized steel duct section - 400 mm - Lindab,Galvanized steel duct section - 400 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80067,HVAC duct insulation - 38 mm - Rockwool,HVAC duct insulation - 38 mm - Rockwool,Rockwool,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80068,Supply air diffuser - 450 x 450 mm - Systemair,Supply air diffuser - 450 x 450 mm - Systemair,Systemair,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80069,ACR copper tube - 1-3/8 in - KME,ACR copper tube - 1-3/8 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70078,Copper power cable - 10 mm2 - Oman Cables,Copper power cable - 10 mm2 - Oman Cables,Oman Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70079,Electrical conduit - 40 mm - Hager,Electrical conduit - 40 mm - Hager,Hager,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70080,Metal cable tray - 300 mm - Atkore,Metal cable tray - 300 mm - Atkore,Atkore,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70081,Wiring accessory - 13 A socket - MK Electric,Wiring accessory - 13 A socket - MK Electric,MK Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60070,uPVC drainage pipe - 75 mm - Hepworth,uPVC drainage pipe - 75 mm - Hepworth,Hepworth,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60071,PPR water supply pipe - 40 mm - Banninger,PPR water supply pipe - 40 mm - Banninger,Banninger,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60072,HDPE pressure pipe - 90 mm - Borouge,HDPE pressure pipe - 90 mm - Borouge,Borouge,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60073,Water system valve - DN80 - Victaulic,Water system valve - DN80 - Victaulic,Victaulic,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50066,Porcelain floor tile - 600 x 1200 mm - Atlas Concorde,Porcelain floor tile - 600 x 1200 mm - Atlas Concorde,Atlas Concorde,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50067,Ceramic wall tile - 300 x 600 mm - Porcelanosa,Ceramic wall tile - 300 x 600 mm - Porcelanosa,Porcelanosa,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50068,Natural marble slab - 30 mm honed - Marmi Bruno Zanet,Natural marble slab - 30 mm honed - Marmi Bruno Zanet,Marmi Bruno Zanet,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50069,Tile installation compound - Grey grout - Sika,Tile installation compound - Grey grout - Sika,Sika,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40068,Hollow concrete masonry block - 200 mm - Emirates Blocks,Hollow concrete masonry block - 200 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40069,Solid concrete masonry block - 200 mm - Al Amaar,Solid concrete masonry block - 200 mm - Al Amaar,Al Amaar,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40070,Autoclaved aerated concrete block - 200 mm - Biltech,Autoclaved aerated concrete block - 200 mm - Biltech,Biltech,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40071,Premixed cement mortar - M20 - Fosroc,Premixed cement mortar - M20 - Fosroc,Fosroc,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30066,Washed construction sand - 0-2 mm - Qatar Primary Materials Company,Washed construction sand - 0-2 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30067,Crushed stone aggregate - 25 mm - Qatar Primary Materials Company,Crushed stone aggregate - 25 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30068,Graded crushed road base - 0-40 mm - Qatar Primary Materials Company,Graded crushed road base - 0-40 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30069,Selected granular fill - 0-50 mm - Al Rashed,Selected granular fill - 0-50 mm - Al Rashed,Al Rashed,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20070,Deformed reinforcement bar - 16 mm - Tata Tiscon,Deformed reinforcement bar - 16 mm - Tata Tiscon,Tata Tiscon,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20071,Structural steel section - HEA 200 - Tata Steel,Structural steel section - HEA 200 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20072,Carbon steel pipe - DN80 - Tata Steel,Carbon steel pipe - DN80 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20073,Aluminium extrusion profile - 60 x 40 mm - Emirates Extrusion,Aluminium extrusion profile - 60 x 40 mm - Emirates Extrusion,Emirates Extrusion,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10051,Bagged hydraulic cement - Portland limestone cement - Union Cement,Bagged hydraulic cement - Portland limestone cement - Union Cement,Union Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10052,Ready mix concrete - C35/45 - Saudi Readymix,Ready mix concrete - C35/45 - Saudi Readymix,Saudi Readymix,,Pieces,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10053,Concrete admixture - Accelerator - Master Builders Solutions,Concrete admixture - Accelerator - Master Builders Solutions,Master Builders Solutions,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10045,Black annealed tying wire - 2.5 mm - Bekaert,Black annealed tying wire - 2.5 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10046,Galvanized steel wire - 3.0 mm - Bekaert,Galvanized steel wire - 3.0 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10128,Material handling forklift - 3.5 tonne - Toyota,Material handling forklift - 3.5 tonne - Toyota,Toyota,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10129,Vertical multistage jockey pump - 6 m3/h - Grundfos,Vertical multistage jockey pump - 6 m3/h - Grundfos,Grundfos,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10130,Fire hose reel assembly - 25 mm x 20 m - NAFFCO - cabinet mounted,Fire hose reel assembly - 25 mm x 20 m - NAFFCO - cabinet mounted,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10131,ABC dry powder extinguisher 6 kg - 6 kg - Gloria - wall bracket kit,ABC dry powder extinguisher 6 kg - 6 kg - Gloria - wall bracket kit,Gloria,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-107,Firestop mortar - 30 kg - Hilti,Firestop mortar - 30 kg - Hilti,Hilti,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-108,Firestop joint sealant - 1 L - Hilti,Firestop joint sealant - 1 L - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-109,Intumescent pipe collar - 160 mm - Hilti,Intumescent pipe collar - 160 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-110,Intumescent pipe wrap strip - 150 mm - Hilti,Intumescent pipe wrap strip - 150 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-111,Firestop electrical box putty pad - 230 x 230 mm - Hilti,Firestop electrical box putty pad - 230 x 230 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100072,Interior emulsion paint - Beige - Jotun,Interior emulsion paint - Beige - Jotun,Jotun,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100073,Exterior weather resistant paint - Beige - Jotun,Exterior weather resistant paint - Beige - Jotun,Jotun,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100074,Protective metal primer - 20 L - Jotun,Protective metal primer - 20 L - Jotun,Jotun,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100075,Concrete curing compound - 200 L - Sika,Concrete curing compound - 200 L - Sika,Sika,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90070,Waterproofing sheet membrane - 4 mm - Soprema,Waterproofing sheet membrane - 4 mm - Soprema,Soprema,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90071,Liquid applied waterproofing coating - 25 kg - Sika,Liquid applied waterproofing coating - 25 kg - Sika,Sika,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90072,Thermal insulation board - 100 mm - Kingspan,Thermal insulation board - 100 mm - Kingspan,Kingspan,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90073,Construction joint sealant - Beige - Sika,Construction joint sealant - Beige - Sika,Sika,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80070,Galvanized steel duct section - 500 mm - Ductmate,Galvanized steel duct section - 500 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80071,HVAC duct insulation - 50 mm - Armacell,HVAC duct insulation - 50 mm - Armacell,Armacell,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80072,Supply air diffuser - 600 x 600 mm - TROX,Supply air diffuser - 600 x 600 mm - TROX,TROX,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80073,ACR copper tube - 1-5/8 in - Mueller Streamline,ACR copper tube - 1-5/8 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70082,Copper power cable - 16 mm2 - Ducab,Copper power cable - 16 mm2 - Ducab,Ducab,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70083,Electrical conduit - 50 mm - Legrand,Electrical conduit - 50 mm - Legrand,Legrand,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70084,Metal cable tray - 600 mm - OBO Bettermann,Metal cable tray - 600 mm - OBO Bettermann,OBO Bettermann,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70085,Wiring accessory - Double 13 A socket - Schneider Electric,Wiring accessory - Double 13 A socket - Schneider Electric,Schneider Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60074,uPVC drainage pipe - 110 mm - Wavin,uPVC drainage pipe - 110 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60075,PPR water supply pipe - 50 mm - Aquatherm,PPR water supply pipe - 50 mm - Aquatherm,Aquatherm,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60076,HDPE pressure pipe - 110 mm - GF Piping Systems,HDPE pressure pipe - 110 mm - GF Piping Systems,GF Piping Systems,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60077,Water system valve - DN100 - Crane,Water system valve - DN100 - Crane,Crane,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50070,Porcelain floor tile - 800 x 800 mm - RAK Ceramics,Porcelain floor tile - 800 x 800 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50071,Ceramic wall tile - 400 x 800 mm - RAK Ceramics,Ceramic wall tile - 400 x 800 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50072,Natural marble slab - 20 mm brushed - Antolini,Natural marble slab - 20 mm brushed - Antolini,Antolini,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50073,Tile installation compound - Beige grout - Mapei,Tile installation compound - Beige grout - Mapei,Mapei,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40072,Hollow concrete masonry block - 250 mm - Ducon,Hollow concrete masonry block - 250 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40073,Solid concrete masonry block - 250 mm - Ducon,Solid concrete masonry block - 250 mm - Ducon,Ducon,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40074,Autoclaved aerated concrete block - 250 mm - Xella,Autoclaved aerated concrete block - 250 mm - Xella,Xella,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40075,Premixed cement mortar - M25 - Weber,Premixed cement mortar - M25 - Weber,Weber,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30070,Washed construction sand - 0-4 mm - Stevin Rock,Washed construction sand - 0-4 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30071,Crushed stone aggregate - 40 mm - Stevin Rock,Crushed stone aggregate - 40 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30072,Graded crushed road base - 0-50 mm - Stevin Rock,Graded crushed road base - 0-50 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30073,Selected granular fill - 0-75 mm - Stevin Rock,Selected granular fill - 0-75 mm - Stevin Rock,Stevin Rock,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20074,Deformed reinforcement bar - 20 mm - EMSTEEL,Deformed reinforcement bar - 20 mm - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20075,Structural steel section - HEB 200 - EMSTEEL,Structural steel section - HEB 200 - EMSTEEL,EMSTEEL,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20076,Carbon steel pipe - DN100 - Jindal SAW,Carbon steel pipe - DN100 - Jindal SAW,Jindal SAW,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20077,Aluminium extrusion profile - 100 x 50 mm - Hydro,Aluminium extrusion profile - 100 x 50 mm - Hydro,Hydro,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10054,Bagged hydraulic cement - Blended cement - UltraTech,Bagged hydraulic cement - Blended cement - UltraTech,Ultratech,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10055,Ready mix concrete - C40/50 - Unibeton,Ready mix concrete - C40/50 - Unibeton,Unibeton,,Gram,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10056,Concrete admixture - Air entrainer - Sika,Concrete admixture - Air entrainer - Sika,Sika,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10047,Black annealed tying wire - 2.5 mm - Tata Wiron,Black annealed tying wire - 2.5 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10048,Galvanized steel wire - 3.0 mm - Tata Wiron,Galvanized steel wire - 3.0 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10132,Material handling forklift - 3.5 tonne - Hyster,Material handling forklift - 3.5 tonne - Hyster,Hyster,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10133,Vertical multistage jockey pump - 6 m3/h - Wilo,Vertical multistage jockey pump - 6 m3/h - Wilo,Wilo,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10134,Fire hose reel assembly - 25 mm x 20 m - SFFECO - cabinet mounted,Fire hose reel assembly - 25 mm x 20 m - SFFECO - cabinet mounted,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10135,ABC dry powder extinguisher 6 kg - 6 kg - Gloria - floor stand kit,ABC dry powder extinguisher 6 kg - 6 kg - Gloria - floor stand kit,Gloria,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-112,Firestop mortar - 30 kg - Promat,Firestop mortar - 30 kg - Promat,Promat,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-113,Firestop joint sealant - 1 L - 3M,Firestop joint sealant - 1 L - 3M,3M,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-114,Intumescent pipe collar - 160 mm - Promat,Intumescent pipe collar - 160 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-115,Intumescent pipe wrap strip - 150 mm - Promat,Intumescent pipe wrap strip - 150 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-116,Firestop electrical box putty pad - 230 x 230 mm - 3M,Firestop electrical box putty pad - 230 x 230 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100076,Interior emulsion paint - Beige - National Paints,Interior emulsion paint - Beige - National Paints,National Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100077,Exterior weather resistant paint - Beige - National Paints,Exterior weather resistant paint - Beige - National Paints,National Paints,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100078,Protective metal primer - 20 L - Hempel,Protective metal primer - 20 L - Hempel,Hempel,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100079,Concrete curing compound - 200 L - Fosroc,Concrete curing compound - 200 L - Fosroc,Fosroc,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90074,Waterproofing sheet membrane - 4 mm - Sika,Waterproofing sheet membrane - 4 mm - Sika,Sika,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90075,Liquid applied waterproofing coating - 25 kg - Fosroc,Liquid applied waterproofing coating - 25 kg - Fosroc,Fosroc,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90076,Thermal insulation board - 100 mm - Rockwool,Thermal insulation board - 100 mm - Rockwool,Rockwool,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90077,Construction joint sealant - Beige - Dow,Construction joint sealant - Beige - Dow,Dow,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80074,Galvanized steel duct section - 500 mm - Lindab,Galvanized steel duct section - 500 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80075,HVAC duct insulation - 50 mm - K-Flex,HVAC duct insulation - 50 mm - K-Flex,K-Flex,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80076,Supply air diffuser - 600 x 600 mm - Price Industries,Supply air diffuser - 600 x 600 mm - Price Industries,Price Industries,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80077,ACR copper tube - 1-5/8 in - KME,ACR copper tube - 1-5/8 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70086,Copper power cable - 16 mm2 - Riyadh Cables,Copper power cable - 16 mm2 - Riyadh Cables,Riyadh Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70087,Electrical conduit - 50 mm - Schneider Electric,Electrical conduit - 50 mm - Schneider Electric,Schneider Electric,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70088,Metal cable tray - 600 mm - Legrand,Metal cable tray - 600 mm - Legrand,Legrand,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70089,Wiring accessory - Double 13 A socket - Legrand,Wiring accessory - Double 13 A socket - Legrand,Legrand,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60078,uPVC drainage pipe - 110 mm - Marley,uPVC drainage pipe - 110 mm - Marley,Marley,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60079,PPR water supply pipe - 50 mm - Wavin,PPR water supply pipe - 50 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60080,HDPE pressure pipe - 110 mm - Wavin,HDPE pressure pipe - 110 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60081,Water system valve - DN100 - AVK,Water system valve - DN100 - AVK,AVK,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50074,Porcelain floor tile - 800 x 800 mm - Saudi Ceramics,Porcelain floor tile - 800 x 800 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50075,Ceramic wall tile - 400 x 800 mm - Kajaria,Ceramic wall tile - 400 x 800 mm - Kajaria,Kajaria,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50076,Natural marble slab - 20 mm brushed - Levantina,Natural marble slab - 20 mm brushed - Levantina,Levantina,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50077,Tile installation compound - Beige grout - Weber,Tile installation compound - Beige grout - Weber,Weber,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40076,Hollow concrete masonry block - 250 mm - Masa,Hollow concrete masonry block - 250 mm - Masa,Masa,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40077,Solid concrete masonry block - 250 mm - Al Manaratain,Solid concrete masonry block - 250 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40078,Autoclaved aerated concrete block - 250 mm - H+H,Autoclaved aerated concrete block - 250 mm - H+H,H+H,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40079,Premixed cement mortar - M25 - Sika,Premixed cement mortar - M25 - Sika,Sika,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30074,Washed construction sand - 0-4 mm - RAK Rock,Washed construction sand - 0-4 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30075,Crushed stone aggregate - 40 mm - RAK Rock,Crushed stone aggregate - 40 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30076,Graded crushed road base - 0-50 mm - RAK Rock,Graded crushed road base - 0-50 mm - RAK Rock,RAK Rock,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30077,Selected granular fill - 0-75 mm - Al Jaber,Selected granular fill - 0-75 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20078,Deformed reinforcement bar - 20 mm - Hadeed,Deformed reinforcement bar - 20 mm - Hadeed,Hadeed,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20079,Structural steel section - HEB 200 - Hadeed,Structural steel section - HEB 200 - Hadeed,Hadeed,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20080,Carbon steel pipe - DN100 - Tenaris,Carbon steel pipe - DN100 - Tenaris,Tenaris,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20081,Aluminium extrusion profile - 100 x 50 mm - Gulf Extrusions,Aluminium extrusion profile - 100 x 50 mm - Gulf Extrusions,Gulf Extrusions,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10057,Bagged hydraulic cement - Blended cement - Saudi Cement,Bagged hydraulic cement - Blended cement - Saudi Cement,Saudi Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10058,Ready mix concrete - C40/50 - CEMEX,Ready mix concrete - C40/50 - CEMEX,CEMEX,,Pieces,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10059,Concrete admixture - Air entrainer - Fosroc,Concrete admixture - Air entrainer - Fosroc,Fosroc,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10049,Black annealed tying wire - 3.0 mm - Bekaert,Black annealed tying wire - 3.0 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10050,Galvanized steel wire - 4.0 mm - Bekaert,Galvanized steel wire - 4.0 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10136,Material handling forklift - 3.5 tonne - Jungheinrich,Material handling forklift - 3.5 tonne - Jungheinrich,Jungheinrich,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10137,Vertical multistage jockey pump - 6 m3/h - KSB,Vertical multistage jockey pump - 6 m3/h - KSB,KSB,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10138,Fire hose reel assembly - 25 mm x 30 m - NAFFCO - cabinet mounted,Fire hose reel assembly - 25 mm x 30 m - NAFFCO - cabinet mounted,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10139,ABC dry powder extinguisher 6 kg - 6 kg - Gloria - weatherproof cabinet kit,ABC dry powder extinguisher 6 kg - 6 kg - Gloria - weatherproof cabinet kit,Gloria,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-117,Firestop mortar - 30 kg - Sika,Firestop mortar - 30 kg - Sika,Sika,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-118,Firestop joint sealant - 1 L - Sika,Firestop joint sealant - 1 L - Sika,Sika,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-119,Intumescent pipe collar - 200 mm - Hilti,Intumescent pipe collar - 200 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-120,Intumescent pipe wrap strip - 150 mm - 3M,Intumescent pipe wrap strip - 150 mm - 3M,3M,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-121,Firestop electrical box putty pad - 230 x 230 mm - Promat,Firestop electrical box putty pad - 230 x 230 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100080,Interior emulsion paint - Beige - Dulux,Interior emulsion paint - Beige - Dulux,Dulux,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100081,Exterior weather resistant paint - Beige - Dulux,Exterior weather resistant paint - Beige - Dulux,Dulux,,Pieces,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100082,Protective metal primer - 20 L - International,Protective metal primer - 20 L - International,International,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100083,Concrete curing compound - 200 L - Mapei,Concrete curing compound - 200 L - Mapei,Mapei,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90078,Waterproofing sheet membrane - 4 mm - Index,Waterproofing sheet membrane - 4 mm - Index,Index,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90079,Liquid applied waterproofing coating - 25 kg - Mapei,Liquid applied waterproofing coating - 25 kg - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90080,Thermal insulation board - 100 mm - Knauf Insulation,Thermal insulation board - 100 mm - Knauf Insulation,Knauf Insulation,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90081,Construction joint sealant - Beige - Bostik,Construction joint sealant - Beige - Bostik,Bostik,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80078,Galvanized steel duct section - 630 mm - Ductmate,Galvanized steel duct section - 630 mm - Ductmate,Ductmate,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80079,HVAC duct insulation - 50 mm - Knauf Insulation,HVAC duct insulation - 50 mm - Knauf Insulation,Knauf Insulation,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80080,Supply air diffuser - 600 x 600 mm - Nailor,Supply air diffuser - 600 x 600 mm - Nailor,Nailor,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80081,ACR copper tube - 2-1/8 in - Mueller Streamline,ACR copper tube - 2-1/8 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70090,Copper power cable - 16 mm2 - Elsewedy Electric,Copper power cable - 16 mm2 - Elsewedy Electric,Elsewedy Electric,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70091,Electrical conduit - 50 mm - Atkore,Electrical conduit - 50 mm - Atkore,Atkore,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70092,Metal cable tray - 600 mm - Eaton,Metal cable tray - 600 mm - Eaton,Eaton,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70093,Wiring accessory - Double 13 A socket - ABB,Wiring accessory - Double 13 A socket - ABB,ABB,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60082,uPVC drainage pipe - 110 mm - National Plastic,uPVC drainage pipe - 110 mm - National Plastic,National Plastic,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60083,PPR water supply pipe - 50 mm - FV Plast,PPR water supply pipe - 50 mm - FV Plast,FV Plast,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60084,HDPE pressure pipe - 110 mm - Aliaxis,HDPE pressure pipe - 110 mm - Aliaxis,Aliaxis,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60085,Water system valve - DN100 - KITZ,Water system valve - DN100 - KITZ,KITZ,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50078,Porcelain floor tile - 800 x 800 mm - Marazzi,Porcelain floor tile - 800 x 800 mm - Marazzi,Marazzi,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50079,Ceramic wall tile - 400 x 800 mm - Saudi Ceramics,Ceramic wall tile - 400 x 800 mm - Saudi Ceramics,Saudi Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50080,Natural marble slab - 20 mm brushed - Margraf,Natural marble slab - 20 mm brushed - Margraf,Margraf,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50081,Tile installation compound - Beige grout - Laticrete,Tile installation compound - Beige grout - Laticrete,Laticrete,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40080,Hollow concrete masonry block - 250 mm - Al Manaratain,Hollow concrete masonry block - 250 mm - Al Manaratain,Al Manaratain,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40081,Solid concrete masonry block - 250 mm - Emirates Blocks,Solid concrete masonry block - 250 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40082,Autoclaved aerated concrete block - 250 mm - ACICO,Autoclaved aerated concrete block - 250 mm - ACICO,ACICO,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40083,Premixed cement mortar - M25 - Mapei,Premixed cement mortar - M25 - Mapei,Mapei,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30078,Washed construction sand - 0-4 mm - Al Jaber,Washed construction sand - 0-4 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30079,Crushed stone aggregate - 40 mm - Al Jaber,Crushed stone aggregate - 40 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30080,Graded crushed road base - 0-50 mm - Al Jaber,Graded crushed road base - 0-50 mm - Al Jaber,Al Jaber,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30081,Selected granular fill - 0-75 mm - Qatar Primary Materials Company,Selected granular fill - 0-75 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20082,Deformed reinforcement bar - 20 mm - Qatar Steel,Deformed reinforcement bar - 20 mm - Qatar Steel,Qatar Steel,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20083,Structural steel section - HEB 200 - ArcelorMittal,Structural steel section - HEB 200 - ArcelorMittal,ArcelorMittal,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20084,Carbon steel pipe - DN100 - Vallourec,Carbon steel pipe - DN100 - Vallourec,Vallourec,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20085,Aluminium extrusion profile - 100 x 50 mm - Balexco,Aluminium extrusion profile - 100 x 50 mm - Balexco,Balexco,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10060,Bagged hydraulic cement - Blended cement - Raysut Cement,Bagged hydraulic cement - Blended cement - Raysut Cement,Raysut Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10061,Ready mix concrete - C40/50 - Readymix Abu Dhabi,Ready mix concrete - C40/50 - Readymix Abu Dhabi,Readymix Abu Dhabi,,Pieces,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10062,Concrete admixture - Air entrainer - Mapei,Concrete admixture - Air entrainer - Mapei,Mapei,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10051,Black annealed tying wire - 3.0 mm - Tata Wiron,Black annealed tying wire - 3.0 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10052,Galvanized steel wire - 4.0 mm - Tata Wiron,Galvanized steel wire - 4.0 mm - Tata Wiron,Tata Wiron,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10140,Material handling forklift - 3.5 tonne - Crown,Material handling forklift - 3.5 tonne - Crown,Crown,,Pieces,Vehicles & Equipment,Material Handling,0,0.00
+VE-10141,Vertical multistage jockey pump - 6 m3/h - Lowara,Vertical multistage jockey pump - 6 m3/h - Lowara,Lowara,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10142,Fire hose reel assembly - 25 mm x 30 m - SFFECO - cabinet mounted,Fire hose reel assembly - 25 mm x 30 m - SFFECO - cabinet mounted,SFFECO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10143,ABC dry powder extinguisher 6 kg - 6 kg - Gloria - vehicle bracket kit,ABC dry powder extinguisher 6 kg - 6 kg - Gloria - vehicle bracket kit,Gloria,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-122,Firestop mortar - 30 kg - Fosroc,Firestop mortar - 30 kg - Fosroc,Fosroc,,Bag,Fire Stopping,Firestop Mortar,0,0.00
+FS-123,Firestop joint sealant - 1 L - Promat,Firestop joint sealant - 1 L - Promat,Promat,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-124,Intumescent pipe collar - 200 mm - Promat,Intumescent pipe collar - 200 mm - Promat,Promat,,Pieces,Fire Stopping,Firestop Intumescent Collar,0,0.00
+FS-125,Intumescent pipe wrap strip - 150 mm - Rockwool,Intumescent pipe wrap strip - 150 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+FS-126,Firestop electrical box putty pad - 230 x 230 mm - Rockwool,Firestop electrical box putty pad - 230 x 230 mm - Rockwool,Rockwool,,Pieces,Fire Stopping,Firestop Putty Pads,0,0.00
+PC-100084,Interior emulsion paint - Beige - Asian Paints,Interior emulsion paint - Beige - Asian Paints,Asian Paints,,Pieces,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100085,Exterior weather resistant paint - Beige - Asian Paints,Exterior weather resistant paint - Beige - Asian Paints,Asian Paints,,Numbers,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100086,Protective metal primer - 20 L - PPG,Protective metal primer - 20 L - PPG,PPG,,Pieces,Paints & Chemicals,Metal Primer,0,0.00
+PC-100087,Concrete curing compound - 200 L - Master Builders Solutions,Concrete curing compound - 200 L - Master Builders Solutions,Master Builders Solutions,,Pieces,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90082,Waterproofing sheet membrane - 4 mm - Polybit,Waterproofing sheet membrane - 4 mm - Polybit,Polybit,,Pieces,Waterproofing & Insulation,Waterproofing Membrane,0,0.00
+WI-90083,Liquid applied waterproofing coating - 25 kg - Weber,Liquid applied waterproofing coating - 25 kg - Weber,Weber,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90084,Thermal insulation board - 100 mm - Owens Corning,Thermal insulation board - 100 mm - Owens Corning,Owens Corning,,Pieces,Waterproofing & Insulation,Thermal Insulation Boards,0,0.00
+WI-90085,Construction joint sealant - Beige - Mapei,Construction joint sealant - Beige - Mapei,Mapei,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80082,Galvanized steel duct section - 630 mm - Lindab,Galvanized steel duct section - 630 mm - Lindab,Lindab,,Meters,HVAC Materials,GI Ducts,0,0.00
+HV-80083,HVAC duct insulation - 50 mm - Rockwool,HVAC duct insulation - 50 mm - Rockwool,Rockwool,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80084,Supply air diffuser - 600 x 600 mm - Systemair,Supply air diffuser - 600 x 600 mm - Systemair,Systemair,,Pieces,HVAC Materials,Air Diffusers & Grilles,0,0.00
+HV-80085,ACR copper tube - 2-1/8 in - KME,ACR copper tube - 2-1/8 in - KME,KME,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70094,Copper power cable - 16 mm2 - Oman Cables,Copper power cable - 16 mm2 - Oman Cables,Oman Cables,,Meters,Electrical Materials,Copper Power Cables,0,0.00
+EM-70095,Electrical conduit - 50 mm - Hager,Electrical conduit - 50 mm - Hager,Hager,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70096,Metal cable tray - 600 mm - Atkore,Metal cable tray - 600 mm - Atkore,Atkore,,Meters,Electrical Materials,Cable Trays,0,0.00
+EM-70097,Wiring accessory - Double 13 A socket - MK Electric,Wiring accessory - Double 13 A socket - MK Electric,MK Electric,,Pieces,Electrical Materials,Switches & Sockets,0,0.00
+PD-60086,uPVC drainage pipe - 110 mm - Hepworth,uPVC drainage pipe - 110 mm - Hepworth,Hepworth,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60087,PPR water supply pipe - 50 mm - Banninger,PPR water supply pipe - 50 mm - Banninger,Banninger,,Meters,Plumbing & Drainage,PPR Pipes,0,0.00
+PD-60088,HDPE pressure pipe - 110 mm - Borouge,HDPE pressure pipe - 110 mm - Borouge,Borouge,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+PD-60089,Water system valve - DN100 - Victaulic,Water system valve - DN100 - Victaulic,Victaulic,,Pieces,Plumbing & Drainage,Valves & Pipe Fittings,0,0.00
+FF-50082,Porcelain floor tile - 800 x 800 mm - Atlas Concorde,Porcelain floor tile - 800 x 800 mm - Atlas Concorde,Atlas Concorde,,Pieces,Finishes & Flooring,Porcelain Floor Tiles,0,0.00
+FF-50083,Ceramic wall tile - 400 x 800 mm - Porcelanosa,Ceramic wall tile - 400 x 800 mm - Porcelanosa,Porcelanosa,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50084,Natural marble slab - 20 mm brushed - Marmi Bruno Zanet,Natural marble slab - 20 mm brushed - Marmi Bruno Zanet,Marmi Bruno Zanet,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+FF-50085,Tile installation compound - Beige grout - Sika,Tile installation compound - Beige grout - Sika,Sika,,Bag,Finishes & Flooring,Tile Adhesive & Grout,0,0.00
+MB-40084,Hollow concrete masonry block - 250 mm - Emirates Blocks,Hollow concrete masonry block - 250 mm - Emirates Blocks,Emirates Blocks,,Pieces,Masonry & Blocks,Hollow Concrete Blocks,0,0.00
+MB-40085,Solid concrete masonry block - 250 mm - Al Amaar,Solid concrete masonry block - 250 mm - Al Amaar,Al Amaar,,Pieces,Masonry & Blocks,Solid Concrete Blocks,0,0.00
+MB-40086,Autoclaved aerated concrete block - 250 mm - Biltech,Autoclaved aerated concrete block - 250 mm - Biltech,Biltech,,Pieces,Masonry & Blocks,AAC Blocks,0,0.00
+MB-40087,Premixed cement mortar - M25 - Fosroc,Premixed cement mortar - M25 - Fosroc,Fosroc,,Bag,Masonry & Blocks,Cement Mortar,0,0.00
+AE-30082,Washed construction sand - 0-4 mm - Qatar Primary Materials Company,Washed construction sand - 0-4 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Washed Sand,0,0.00
+AE-30083,Crushed stone aggregate - 40 mm - Qatar Primary Materials Company,Crushed stone aggregate - 40 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Coarse Aggregate,0,0.00
+AE-30084,Graded crushed road base - 0-50 mm - Qatar Primary Materials Company,Graded crushed road base - 0-50 mm - Qatar Primary Materials Company,Qatar Primary Materials Company,,Bag,Aggregates & Earthworks,Road Base Material,0,0.00
+AE-30085,Selected granular fill - 0-75 mm - Al Rashed,Selected granular fill - 0-75 mm - Al Rashed,Al Rashed,,Bag,Aggregates & Earthworks,Backfilling Material,0,0.00
+SM-20086,Deformed reinforcement bar - 20 mm - Tata Tiscon,Deformed reinforcement bar - 20 mm - Tata Tiscon,Tata Tiscon,,Meters,Steel & Metal,Reinforcement Steel Bars,0,0.00
+SM-20087,Structural steel section - HEB 200 - Tata Steel,Structural steel section - HEB 200 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Structural Steel,0,0.00
+SM-20088,Carbon steel pipe - DN100 - Tata Steel,Carbon steel pipe - DN100 - Tata Steel,Tata Steel,,Meters,Steel & Metal,Steel Pipes,0,0.00
+SM-20089,Aluminium extrusion profile - 100 x 50 mm - Emirates Extrusion,Aluminium extrusion profile - 100 x 50 mm - Emirates Extrusion,Emirates Extrusion,,Meters,Steel & Metal,Aluminium Sections,0,0.00
+CC-10063,Bagged hydraulic cement - Blended cement - Union Cement,Bagged hydraulic cement - Blended cement - Union Cement,Union Cement,,Bag,Cement & Concrete,Cement,0,0.00
+CC-10064,Ready mix concrete - C40/50 - Saudi Readymix,Ready mix concrete - C40/50 - Saudi Readymix,Saudi Readymix,,Pieces,Cement & Concrete,Ready-Mix Concrete,0,0.00
+CC-10065,Concrete admixture - Air entrainer - Master Builders Solutions,Concrete admixture - Air entrainer - Master Builders Solutions,Master Builders Solutions,,Pieces,Cement & Concrete,Concrete Admixtures,0,0.00
+BW-10013,Black annealed tying wire - 0.9 mm - Bekaert,Black annealed tying wire - 0.9 mm - Bekaert,Bekaert,,Meters,Binding Wires,Black Annealed Wire,0,0.00
+BW-10014,Galvanized steel wire - 0.8 mm - Bekaert,Galvanized steel wire - 0.8 mm - Bekaert,Bekaert,,Meters,Binding Wires,Galvanized Iron (GI) Wire,0,0.00
+VE-10065,Vertical multistage jockey pump - 2 m3/h - Grundfos,Vertical multistage jockey pump - 2 m3/h - Grundfos,Grundfos,,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,0.00
+VE-10066,Fire hose reel assembly - 19 mm x 20 m - NAFFCO,Fire hose reel assembly - 19 mm x 20 m - NAFFCO,NAFFCO,,Pieces,Vehicles & Equipment,Fire Hose Reel Assembly,0,0.00
+VE-10067,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO,ABC dry powder extinguisher 6 kg - 6 kg - NAFFCO,NAFFCO,,Pieces,Vehicles & Equipment,Portable Fire Extinguisher – 6 kg ABC,0,0.00
+FS-28,Firestop joint sealant - 300 mL - Hilti,Firestop joint sealant - 300 mL - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Sealant,0,0.00
+FS-30,Intumescent pipe wrap strip - 40 mm - Hilti,Intumescent pipe wrap strip - 40 mm - Hilti,Hilti,,Pieces,Fire Stopping,Firestop Wrap Strip,0,0.00
+PC-100008,Interior emulsion paint - White - Jotun,Interior emulsion paint - White - Jotun,Jotun,,Bag,Paints & Chemicals,Interior Emulsion Paint,0,0.00
+PC-100009,Exterior weather resistant paint - White - Jotun,Exterior weather resistant paint - White - Jotun,Jotun,,Bag,Paints & Chemicals,Exterior Weatherproof Paint,0,0.00
+PC-100011,Concrete curing compound - 5 L - Sika,Concrete curing compound - 5 L - Sika,Sika,,Litre,Paints & Chemicals,Concrete Curing Compound,0,0.00
+WI-90007,Liquid applied waterproofing coating - 5 kg - Sika,Liquid applied waterproofing coating - 5 kg - Sika,Sika,,Pieces,Waterproofing & Insulation,Liquid Waterproofing Coating,0,0.00
+WI-90009,Construction joint sealant - White - Sika,Construction joint sealant - White - Sika,Sika,,Pieces,Waterproofing & Insulation,Sealants,0,0.00
+HV-80007,HVAC duct insulation - 13 mm - Armacell,HVAC duct insulation - 13 mm - Armacell,Armacell,,Pieces,HVAC Materials,Duct Insulation,0,0.00
+HV-80009,ACR copper tube - 1/4 in - Mueller Streamline,ACR copper tube - 1/4 in - Mueller Streamline,Mueller Streamline,,Meters,HVAC Materials,Copper Refrigerant Pipes,0,0.00
+EM-70019,Electrical conduit - 20 mm - Legrand,Electrical conduit - 20 mm - Legrand,Legrand,,Meters,Electrical Materials,Electrical Conduits,0,0.00
+EM-70020,Metal cable tray - 100 mm - OBO Bettermann,Metal cable tray - 100 mm - OBO Bettermann,OBO Bettermann,,Meters,Electrical Materials,Cable Trays,0,0.00
+PD-60010,uPVC drainage pipe - 32 mm - Wavin,uPVC drainage pipe - 32 mm - Wavin,Wavin,,Meters,Plumbing & Drainage,uPVC Pipes,0,0.00
+PD-60012,HDPE pressure pipe - 32 mm - GF Piping Systems,HDPE pressure pipe - 32 mm - GF Piping Systems,GF Piping Systems,,Meters,Plumbing & Drainage,HDPE Pipes,0,0.00
+FF-50007,Ceramic wall tile - 200 x 300 mm - RAK Ceramics,Ceramic wall tile - 200 x 300 mm - RAK Ceramics,RAK Ceramics,,Pieces,Finishes & Flooring,Ceramic Wall Tiles,0,0.00
+FF-50008,Natural marble slab - 20 mm polished - Antolini,Natural marble slab - 20 mm polished - Antolini,Antolini,,Pieces,Finishes & Flooring,Natural Marble,0,0.00
+BW-10054,Cement 002,High quality cement for construction use,JSW,JSW-Cement-2,Bag,Binding Wires,Galvanized Iron (GI) Wire,0,120.86
+VE-10144,Brick 003,High quality brick for construction use,Ultratech,Ultratech-Brick-3,Pieces,Vehicles & Equipment,Material Handling,0,414.97
+BW-10053,Steel Bar 001,High quality steel bar for construction use,Tata,Tata-SteelBar-1,Pieces,Binding Wires,Black Annealed Wire,0,503.39
+VE-10145,Pipe 004,High quality pipe for construction use,ACC,ACC-Pipe-4,Pieces,Vehicles & Equipment,Fire Water Jockey Pump,0,399.40
+FS-128,TEST Tax Default Material,,N/A,N/A,Kilogram,Fire Stopping,Firestop Mortar,0,

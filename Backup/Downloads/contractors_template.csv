@@ -1,0 +1,2 @@
+﻿name,email,phone,address,city,country_state,zip,website,industry_type
+"Acme Corp",contact@acmecorp.com,9876543210,"123 Main St","New York",NY,10001,https://www.acmecorp.com,Manufacturing

@@ -1,0 +1,2 @@
+﻿name,email,phone,address_line1,address_line2,city,state,postal_code,country,contact_person,contact_person_role
+"John Enterprises",contact@johnent.com,4561237890,"789 Birch St","Suite 12",Denver,CO,80201,USA,"Jane Doe","Procurement Manager"
